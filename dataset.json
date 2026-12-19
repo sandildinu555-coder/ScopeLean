@@ -1,0 +1,248 @@
+{
+  "phrases": {
+    "for all": "∀",
+    "for any": "∀",
+    "for each": "∀",
+    "for every": "∀",
+    "there are": "∃",
+    "there exist": "∃",
+    "there exists": "∃",
+    "every": "∀",
+    "each": "∀",
+    "any": "∀",
+    "given any": "∀",
+    "for arbitrary": "∀",
+    "some": "∃",
+    "there is": "∃",
+    "there is some": "∃",
+    "for some": "∃"
+  },
+  "counts": {
+    "for all": 5,
+    "for any": 3,
+    "for each": 5,
+    "for every": 2,
+    "there are": 5,
+    "there exist": 1,
+    "there exists": 5
+  },
+  "records": [
+    {
+      "number": 406197,
+      "key": "O76141_conjecture",
+      "group": "controlled",
+      "input": "For every natural number n, a(n) is at most 1",
+      "type": "Nat",
+      "math": "∀ n : ℕ, a(n) ≤ 1",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ n : Nat, (a n) ≤ 1"
+    },
+    {
+      "number": 406197,
+      "key": "O76141_conjecture",
+      "group": "short",
+      "input": "Is a(n) ≤ 1 for all n?",
+      "type": "Nat",
+      "math": "∀ n : ℕ, a(n) ≤ 1",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ n : Nat, (a n) ≤ 1"
+    },
+    {
+      "number": 406072,
+      "key": "O100800_conjecture",
+      "group": "controlled",
+      "input": "For all natural n != 0, a(n) != 0",
+      "type": "Nat",
+      "math": "∀ n : ℕ, n ≠ 0 → a(n) ≠ 0",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ n : Nat, n ≠ 0 → (a n) ≠ 0"
+    },
+    {
+      "number": 406072,
+      "key": "O100800_conjecture",
+      "group": "short",
+      "input": "No term is zero.",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Does the sequence start at n = 0 or n = 1? State the lower bound."
+    },
+    {
+      "number": 406078,
+      "key": "O104320_conjecture",
+      "group": "controlled",
+      "input": "For each natural n > 15, a(n) is greater than 0",
+      "type": "Nat",
+      "math": "∀ n : ℕ, 15 < n → a(n) > 0",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ n : Nat, 15 < n → (a n) > 0"
+    },
+    {
+      "number": 406078,
+      "key": "O104320_conjecture",
+      "group": "short",
+      "input": "a(n) > 0 for n > 15.",
+      "type": "Nat",
+      "math": "∀ n : ℕ, 15 < n → a(n) > 0",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ n : Nat, 15 < n → (a n) > 0"
+    },
+    {
+      "number": 406092,
+      "key": "O109671_conjecture_prove",
+      "group": "controlled",
+      "input": "For each positive natural m, there exists a positive natural n such that a(n) equals m",
+      "type": "Nat",
+      "math": "∀ m : ℕ, 0 < m → ∃ n : ℕ, 0 < n ∧ a(n) = m",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ m : Nat, 0 < m → ∃ n : Nat, 0 < n ∧ (a n) = m"
+    },
+    {
+      "number": 406092,
+      "key": "O109671_conjecture_prove",
+      "group": "short",
+      "input": "Does every positive integer occur?",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Can the witness index be zero? Specify the index domain."
+    },
+    {
+      "number": 406210,
+      "key": "O92243_conjecture1_prove",
+      "group": "controlled",
+      "input": "There exists a natural n > 250000 such that a(n) > 0",
+      "type": "Int",
+      "math": "∃ n : ℕ, 250000 < n ∧ a(n) > 0",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Int) : Prop := ∃ n : Nat, 250000 < n ∧ (a n) > 0"
+    },
+    {
+      "number": 406210,
+      "key": "O92243_conjecture1_prove",
+      "group": "short",
+      "input": "Can a(n) be positive for some n above 250000?",
+      "type": "Int",
+      "status": "review",
+      "reason": "Which variables are quantified, in which order and over which domains?"
+    },
+    {
+      "number": 406210,
+      "key": "O92243_conjecture2_prove",
+      "group": "controlled",
+      "input": "There is an integer B, for every natural n, B <= a(n)",
+      "type": "Int",
+      "math": "∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, B ≤ (a n)"
+    },
+    {
+      "number": 406210,
+      "key": "O92243_conjecture2_prove",
+      "group": "short",
+      "input": "Is a(n) bounded below?",
+      "type": "Int",
+      "math": "∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, B ≤ (a n)"
+    },
+    {
+      "number": 406210,
+      "key": "O92243_conjecture3_prove",
+      "group": "controlled",
+      "input": "There exists an integer B, for each natural number n, a(n) <= B",
+      "type": "Int",
+      "math": "∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, (a n) ≤ B"
+    },
+    {
+      "number": 406210,
+      "key": "O92243_conjecture3_prove",
+      "group": "short",
+      "input": "Is a(n) bounded above?",
+      "type": "Int",
+      "math": "∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, (a n) ≤ B"
+    },
+    {
+      "number": 406212,
+      "key": "O96535_conjecture",
+      "group": "controlled",
+      "input": "For every natural k, for any natural N, there exists a natural i such that i > N and a(i) = k",
+      "type": "Nat",
+      "math": "∀ k : ℕ, ∀ N : ℕ, ∃ i : ℕ, i > N ∧ a(i) = k",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ k : Nat, ∀ N : Nat, ∃ i : Nat, i > N ∧ (a i) = k"
+    },
+    {
+      "number": 406212,
+      "key": "O96535_conjecture",
+      "group": "short",
+      "input": "Every number occurs infinitely often.",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Which values must recur? Give a threshold and a later index."
+    },
+    {
+      "number": 406106,
+      "key": "O113019_conjecture",
+      "group": "controlled",
+      "input": "For all natural n, a(n) = n implies n = 1 or n = 32",
+      "type": "Nat",
+      "math": "∀ n : ℕ, a(n) = n → n = 1 ∨ n = 32",
+      "status": "draft",
+      "lean": "def claim (a : Nat → Nat) : Prop := ∀ n : Nat, (a n) = n → n = 1 ∨ n = 32"
+    },
+    {
+      "number": 406106,
+      "key": "O113019_conjecture",
+      "group": "short",
+      "input": "Are 1 and 32 the only fixed points?",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Do you mean every fixed point belongs to the list, or also the converse?"
+    },
+    {
+      "group": "stress",
+      "input": "For every number x, x = x",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Which domain applies? Specify natural number or integer."
+    },
+    {
+      "group": "stress",
+      "input": "For all natural x, x > y",
+      "type": "Nat",
+      "status": "review",
+      "reason": "What binds y?"
+    },
+    {
+      "group": "stress",
+      "input": "For all natural x, there exists a natural x, x = x",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Use fresh variable names. The name a is reserved for a sequence."
+    },
+    {
+      "group": "stress",
+      "input": "For all natural n, there exists a distinct integer x, x > n",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Is distinctness or uniqueness required? This constraint needs an extension."
+    },
+    {
+      "group": "stress",
+      "input": "Some integer B works for all natural n, a(n) <= B",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Is the witness fixed or may it depend on the other variable? Put binders first."
+    },
+    {
+      "group": "stress",
+      "input": "For evry natural x, x = x",
+      "type": "Nat",
+      "status": "review",
+      "reason": "Check the binder. Did you mean \"for every\" (∀)? IMO model suggests ∀. Confirm the intended scope?"
+    }
+  ]
+}
