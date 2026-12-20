@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScopeLean · Second review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1030px;padding:24px 4%;background:#f5f5ef;color:#173033;font:16px/1.55 system-ui,sans-serif}
+header,footer,.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+h1,h2{font:normal 2rem/1.2 Georgia,serif;margin:12px 0}h2{font-size:1.45rem;margin:8px 0 14px}
+strong,label,summary{font-weight:600}small,.muted{color:#49645d;font-size:.9rem}
+button,select,textarea{font:inherit;color:inherit;border:1px solid #afbfba;border-radius:7px;background:white;padding:8px 12px}
+button,select,summary{cursor:pointer}button:disabled{opacity:.5;cursor:default}button:hover:enabled{border-color:#125e55}
+.primary,nav button[aria-current=true]{background:#11584f;color:white}nav{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;margin:14px 0}
+nav button{font-size:.9rem;padding:7px 0}nav button.done{background:#c6e6d6;border-color:#39715e}
+article{background:white;padding:clamp(16px,4vw,38px);border-radius:14px;border:1px solid #d5ded6}
+pre{font:1.05rem/1.6 Consolas,monospace;background:#f0f5f2;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 16px;border-radius:6px}
+details{padding:10px 0;border-top:1px solid #e0e8e3}details p{margin:8px 0}textarea{display:block;width:100%;resize:vertical;margin:8px 0 16px}
+#context{color:#714513}#assessment{padding:10px 14px;background:#fff6df;border-radius:6px}
+footer{margin:18px 0}select{max-width:100%}#status{min-height:1.5em}
+@media(max-width:760px){nav{grid-template-columns:repeat(8,1fr)}body{padding:14px}h1{font-size:1.75rem}}
+</style></head><body>
+<header><strong>ScopeLean &nbsp; / &nbsp; Phase 1.5</strong><div>
+<input hidden id="file" type="file" accept=".json"><button id="load">Resume JSON</button>
+<button id="save" class="primary">Export decisions</button></div></header>
+<h1>Second translation review</h1>
+<p>Does the formula preserve the English meaning, even if the claim is false? Check the domain, witness order and boundaries. Read “or” inclusively unless the wording excludes both.</p>
+<div class="bar"><strong id="progress"></strong><small>Export before closing or refreshing. Resume from your saved file.</small></div>
+<nav aria-label="Jump to example" id="jump"></nav>
+<article>
+<div class="bar muted"><span id="meta"></span><span id="identity"></span></div>
+<h2 id="english"></h2><p id="context"></p>
+<details id="original"><summary>Compare original wording</summary><p id="before"></p></details>
+<strong>Mathematics</strong><pre id="math"></pre>
+<div class="bar"><strong>Lean proposition</strong><small id="compiled"></small></div><pre id="lean"></pre>
+<details id="hint"><summary>Show separate mathematical assessment</summary>
+<p class="muted">AI-assisted reasoning. This is separate from translation accuracy and Lean elaboration.</p>
+<p id="assessment"></p><section id="simple"><strong id="reason"></strong><p>Optional equivalent form checked in Lean</p><pre id="simplified"></pre></section>
+</details>
+<div class="bar"><label for="decision">Your assessment</label>
+<select id="decision"><option value="">Pending</option><option>Faithful</option><option>Revise wording</option><option>Ambiguous</option><option>Translation error</option><option>Discuss</option></select></div>
+<label for="notes">Reviewer notes</label><textarea id="notes" rows="2" placeholder="Record an explanation or a proposed edit"></textarea>
+<div class="bar"><button id="prev">← Previous</button><button id="pending">Next pending</button><button id="next" class="primary">Next →</button></div>
+</article>
+<footer><small id="status" role="status">All decisions start blank. Data stays in this tab until you export.</small></footer>
+<script type="application/json" id="data">__SAMPLE__</script>
+<script>
+const el = id => document.getElementById(id);
+const rows = JSON.parse(el("data").textContent);
+let index = 0, dirty = false;
+let answers = rows.map(r => ({record_id:r.record_id, decision:"", notes:""}));
+const buttons = rows.map((row,i)=>{
+  const b=document.createElement("button");
+  b.textContent=i+1;
+  b.onclick=()=>show(i);
+  el("jump").append(b);
+  return b;
+});
+function progress(){
+  el("progress").textContent=answers.filter(a=>a.decision).length+" of "+rows.length+" assessed";
+  buttons.forEach((b,i)=>{
+    b.setAttribute("aria-current",String(i===index));
+    b.classList.toggle("done",Boolean(answers[i].decision));
+    b.title="Template "+rows[i].template_index+" · "+(answers[i].decision||"Pending");
+  });
+}
+function show(i){
+  index=i;
+  const r=rows[i];
+  const fields={meta:"Template "+r.template_index+" · "+r.split+" · Level "+r.difficulty,
+    identity:r.record_id,english:r.refined_english,before:r.original_english,context:r.context,
+    math:r.mathematical_statement,lean:r.lean_statement,compiled:r.lean_status,
+    assessment:(r.validity_warning||"Assessed as "+r.truth_assessment)+". "+r.evidence,
+    reason:r.redundancy,simplified:r.simplified_math+"\n"+r.simplified_lean};
+  for(const [id,value] of Object.entries(fields)) el(id).textContent=value;
+  el("context").hidden=!r.context;
+  el("original").hidden=r.original_english===r.refined_english;
+  el("simple").hidden=!r.redundancy;
+  el("original").open=el("hint").open=false;
+  el("notes").value=answers[i].notes;
+  el("decision").value=answers[i].decision;
+  el("prev").disabled=i===0;
+  el("next").disabled=i===rows.length-1;
+  progress();
+}
+el("decision").onchange=el("notes").oninput=()=>{
+  answers[index].decision=el("decision").value;
+  answers[index].notes=el("notes").value;
+  dirty=true;
+  el("status").textContent="Changes in this tab only. Export to keep them.";
+  progress();
+};
+el("prev").onclick=()=>show(index-1);
+el("next").onclick=()=>show(index+1);
+el("pending").onclick=()=>{
+  for(let k=1;k<=rows.length;k++){
+    const i=(index+k)%rows.length;
+    if(!answers[i].decision)return show(i);
+  }
+  el("status").textContent="All rows assessed. Export your decisions.";
+};
+el("save").onclick=()=>{
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(answers,null,2)],{type:"application/json"}));
+  a.download="scopelean-review-2.json";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+  dirty=false;
+  el("status").textContent="Export requested. Check your downloads before closing.";
+};
+el("load").onclick=()=>el("file").click();
+el("file").onchange=async e=>{
+  const file=e.target.files[0];
+  if(!file)return;
+  e.target.value="";
+  try {
+    const saved=JSON.parse(await file.text());
+    const valid=Array.from(el("decision").options,o=>o.value);
+    if(!Array.isArray(saved)||saved.length!==rows.length||saved.some((a,i)=>
+        a.record_id!==rows[i].record_id||!valid.includes(a.decision)||typeof a.notes!=="string"))throw Error();
+    if(dirty&&!confirm("Replace your unexported edits with the selected file?"))return;
+    answers=saved;
+    dirty=false;
+    show(Math.max(0,answers.findIndex(a=>!a.decision)));
+    el("status").textContent="Saved decisions loaded.";
+  } catch {el("status").textContent="Could not read this file. Choose a JSON export from this review."}
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue="";}};
+show(0);
+</script></body></html>

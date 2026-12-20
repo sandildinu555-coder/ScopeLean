@@ -1,0 +1,26 @@
+﻿record_id,english_statement
+S8b6ab2bb70bb84d3,A single rational number x can be fixed so that each rational number y is strictly below x.
+S6e8d0eb14a63d501,A single rational number x can be fixed so that each rational number y exceeds x.
+Se7ae01eef5452dad,A single rational number x can be fixed so that each rational number y coincides with x.
+Sf0478d991dd17fe3,A single real number x can be fixed so that each real number y coincides with x.
+S9ffb3cf7b7c4321f,An integer x can be fixed so that each integer y coincides with x.
+S4bea48d22d27762c,A single natural number (zero included) x can be fixed so that each natural number (zero included) y is no smaller than x.
+S415ce4a203727fa1,An integer x can be fixed so that each integer y is no smaller than x.
+S75a4494d668e5f18,A single positive natural number x can be fixed so that each positive natural number y does not exceed x.
+S13408cb17d412b52,A single positive natural number x can be fixed so that each positive natural number y exceeds x.
+S492fe4493c2458b7,A single natural number (zero included) x can be fixed so that each natural number (zero included) y coincides with x.
+Sb3b60f1935229a71,A single real number x can be fixed so that each real number y exceeds x.
+S647599e6d2e9ab1e,A single natural number (zero included) x can be fixed so that each natural number (zero included) y is strictly below x.
+Sf8ea851c44e2475f,A single natural number (zero included) x can be fixed so that each natural number (zero included) y exceeds x.
+S7c04f79340765aa6,A single positive natural number x can be fixed so that each positive natural number y is strictly below x.
+S3e69ddf5aede6b23,A single natural number (zero included) x can be fixed so that each natural number (zero included) y does not exceed x.
+S6a8eea62b167fbe6,A single positive natural number x can be fixed so that each positive natural number y coincides with x.
+Sbc52636bfbf29650,A single real number x can be fixed so that each real number y does not exceed x.
+S3fd8e3e6a9e6f5bd,A single real number x can be fixed so that each real number y is no smaller than x.
+S58fcc2c7e33f681b,An integer x can be fixed so that each integer y is strictly below x.
+Secf88ba4e46aa89a,An integer x can be fixed so that each integer y exceeds x.
+Sa6ec7fd967215496,A single positive natural number x can be fixed so that each positive natural number y is no smaller than x.
+Sabd0eb647ec86254,A single rational number x can be fixed so that each rational number y is no smaller than x.
+S8248207811b14b8a,An integer x can be fixed so that each integer y does not exceed x.
+Sbbe841e5e0b15315,A single rational number x can be fixed so that each rational number y does not exceed x.
+S12d3e9b9f3e71458,A single real number x can be fixed so that each real number y is strictly below x.

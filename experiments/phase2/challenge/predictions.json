@@ -1,0 +1,956 @@
+[
+  {
+    "position": 0,
+    "engine": "current",
+    "status": "translated",
+    "text": "For all integer k, k > 6 implies k > 2",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ k ∈ ℤ, ((k > 6) → (k > 2))",
+    "reason": "",
+    "tree": [
+      "all",
+      "k",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "k",
+          6
+        ],
+        [
+          ">",
+          "k",
+          2
+        ]
+      ]
+    ],
+    "median_ns": 443500
+  },
+  {
+    "position": 0,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For all integer k, k > 6 implies k > 2",
+    "context": {},
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ k : ℤ, k > 6 → k > 2",
+    "reason": "",
+    "tree": null,
+    "median_ns": 139300
+  },
+  {
+    "position": 1,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Any integer k above six must exceed two.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 58400
+  },
+  {
+    "position": 1,
+    "engine": "current",
+    "status": "clarify",
+    "text": "Any integer k above six must exceed two.",
+    "context": {},
+    "task": "proposition",
+    "category": "binding_conflict",
+    "question": "Which expression should refer to k?",
+    "math": "",
+    "reason": "Unused variable k.",
+    "tree": null,
+    "median_ns": 56800
+  },
+  {
+    "position": 2,
+    "engine": "current",
+    "status": "translated",
+    "text": "There exists an integer m such that m > 6 and m < 9",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃ m ∈ ℤ, ((m > 6) ∧ (m < 9))",
+    "reason": "",
+    "tree": [
+      "some",
+      "m",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "m",
+          6
+        ],
+        [
+          "<",
+          "m",
+          9
+        ]
+      ]
+    ],
+    "median_ns": 613200
+  },
+  {
+    "position": 2,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "There exists an integer m such that m > 6 and m < 9",
+    "context": {},
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∃ m : ℤ, m > 6 ∧ m < 9",
+    "reason": "",
+    "tree": null,
+    "median_ns": 395300
+  },
+  {
+    "position": 3,
+    "engine": "legacy",
+    "status": "review",
+    "text": "There is an integer strictly between six and nine.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 186900
+  },
+  {
+    "position": 3,
+    "engine": "current",
+    "status": "translated",
+    "text": "There is an integer strictly between six and nine.",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃ x ∈ ℤ, ((x > 6) ∧ (x < 9))",
+    "reason": "",
+    "tree": [
+      "some",
+      "x",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "x",
+          6
+        ],
+        [
+          "<",
+          "x",
+          9
+        ]
+      ]
+    ],
+    "median_ns": 525600
+  },
+  {
+    "position": 4,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every natural t, there exists a natural u such that u = t + 2",
+    "context": {
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ t ∈ ℕ, ∃ u ∈ ℕ, (u = (t + 2))",
+    "reason": "",
+    "tree": [
+      "all",
+      "t",
+      "Nat",
+      [
+        "some",
+        "u",
+        "Nat",
+        [
+          "=",
+          "u",
+          [
+            "+",
+            "t",
+            2
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 445200
+  },
+  {
+    "position": 4,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For every natural t, there exists a natural u such that u = t + 2",
+    "context": {
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "",
+    "math": "",
+    "reason": "Unsupported predicate. Use a comparison such as a(n) ≤ 1.",
+    "tree": null,
+    "median_ns": 406700
+  },
+  {
+    "position": 5,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Each natural number has a natural number two greater than it.",
+    "context": {
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 163400
+  },
+  {
+    "position": 5,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Each natural number has a natural number two greater than it.",
+    "context": {
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "tree": null,
+    "median_ns": 170400
+  },
+  {
+    "position": 6,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every integer j, j ≤ 3 or j ≥ 7",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ j ∈ ℤ, ((j ≤ 3) ∨ (j ≥ 7))",
+    "reason": "",
+    "tree": [
+      "all",
+      "j",
+      "Int",
+      [
+        "or",
+        [
+          "≤",
+          "j",
+          3
+        ],
+        [
+          "≥",
+          "j",
+          7
+        ]
+      ]
+    ],
+    "median_ns": 430000
+  },
+  {
+    "position": 6,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For every integer j, j ≤ 3 or j ≥ 7",
+    "context": {},
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ j : ℤ, j ≤ 3 ∨ j ≥ 7",
+    "reason": "",
+    "tree": null,
+    "median_ns": 294300
+  },
+  {
+    "position": 7,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Every integer is at most three or at least seven.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 171800
+  },
+  {
+    "position": 7,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Every integer is at most three or at least seven.",
+    "context": {},
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "tree": null,
+    "median_ns": 457600
+  },
+  {
+    "position": 8,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every real z, if z < 0, then z² > 0",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ z ∈ ℝ, ((z < 0) → ((z^2) > 0))",
+    "reason": "",
+    "tree": [
+      "all",
+      "z",
+      "Real",
+      [
+        "if",
+        [
+          "<",
+          "z",
+          0
+        ],
+        [
+          ">",
+          [
+            "^",
+            "z",
+            2
+          ],
+          0
+        ]
+      ]
+    ],
+    "median_ns": 615200
+  },
+  {
+    "position": 8,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For every real z, if z < 0, then z² > 0",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "",
+    "math": "",
+    "reason": "Specify a quantifier, domain and one variable per comma.",
+    "tree": null,
+    "median_ns": 1986500
+  },
+  {
+    "position": 9,
+    "engine": "legacy",
+    "status": "review",
+    "text": "The square of every negative real number is positive.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 188200
+  },
+  {
+    "position": 9,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "The square of every negative real number is positive.",
+    "context": {},
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "tree": null,
+    "median_ns": 465100
+  },
+  {
+    "position": 10,
+    "engine": "current",
+    "status": "translated",
+    "text": "There is a rational number b, for every rational number v, b + 3 ≥ v",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃ b ∈ ℚ, ∀ v ∈ ℚ, ((b + 3) ≥ v)",
+    "reason": "",
+    "tree": [
+      "some",
+      "b",
+      "Rat",
+      [
+        "all",
+        "v",
+        "Rat",
+        [
+          "≥",
+          [
+            "+",
+            "b",
+            3
+          ],
+          "v"
+        ]
+      ]
+    ],
+    "median_ns": 617400
+  },
+  {
+    "position": 10,
+    "engine": "legacy",
+    "status": "review",
+    "text": "There is a rational number b, for every rational number v, b + 3 ≥ v",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which domain applies? Specify natural number or integer.",
+    "math": "",
+    "reason": "Which domain applies? Specify natural number or integer.",
+    "tree": null,
+    "median_ns": 64500
+  },
+  {
+    "position": 11,
+    "engine": "legacy",
+    "status": "review",
+    "text": "A rational b can be chosen so that b plus three bounds all rationals from above.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 213000
+  },
+  {
+    "position": 11,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "A rational b can be chosen so that b plus three bounds all rationals from above.",
+    "context": {},
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "tree": null,
+    "median_ns": 746100
+  },
+  {
+    "position": 12,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every integer k, k > 7 only if k > 5",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ k ∈ ℤ, ((k > 7) → (k > 5))",
+    "reason": "",
+    "tree": [
+      "all",
+      "k",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "k",
+          7
+        ],
+        [
+          ">",
+          "k",
+          5
+        ]
+      ]
+    ],
+    "median_ns": 526500
+  },
+  {
+    "position": 12,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For every integer k, k > 7 only if k > 5",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "",
+    "math": "",
+    "reason": "Unsupported predicate. Use a comparison such as a(n) ≤ 1.",
+    "tree": null,
+    "median_ns": 361000
+  },
+  {
+    "position": 13,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For each integer k, k > 5 is necessary for k > 7.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "",
+    "math": "",
+    "reason": "Unsupported predicate. Use a comparison such as a(n) ≤ 1.",
+    "tree": null,
+    "median_ns": 364700
+  },
+  {
+    "position": 13,
+    "engine": "current",
+    "status": "translated",
+    "text": "For each integer k, k > 5 is necessary for k > 7.",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ k ∈ ℤ, ((k > 7) → (k > 5))",
+    "reason": "",
+    "tree": [
+      "all",
+      "k",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "k",
+          7
+        ],
+        [
+          ">",
+          "k",
+          5
+        ]
+      ]
+    ],
+    "median_ns": 531600
+  },
+  {
+    "position": 14,
+    "engine": "current",
+    "status": "translated",
+    "text": "There exists exactly one integer t such that t + 3 = 8",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃! t ∈ ℤ, ((t + 3) = 8)",
+    "reason": "",
+    "tree": [
+      "unique",
+      "t",
+      "Int",
+      [
+        "=",
+        [
+          "+",
+          "t",
+          3
+        ],
+        8
+      ]
+    ],
+    "median_ns": 434800
+  },
+  {
+    "position": 14,
+    "engine": "legacy",
+    "status": "review",
+    "text": "There exists exactly one integer t such that t + 3 = 8",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "math": "",
+    "reason": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "tree": null,
+    "median_ns": 31900
+  },
+  {
+    "position": 15,
+    "engine": "legacy",
+    "status": "review",
+    "text": "The equation t + 3 = 8 has a unique integer solution.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "math": "",
+    "reason": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "tree": null,
+    "median_ns": 36200
+  },
+  {
+    "position": 15,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "The equation t + 3 = 8 has a unique integer solution.",
+    "context": {},
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "tree": null,
+    "median_ns": 579000
+  },
+  {
+    "position": 16,
+    "engine": "current",
+    "status": "translated",
+    "text": "For all natural n > 8, a(n) ≤ 4",
+    "context": {
+      "natural_start": 0,
+      "sequence_domain": "Int",
+      "sequence_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, ((n > 8) → (a(n) ≤ 4))",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          8
+        ],
+        [
+          "≤",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          4
+        ]
+      ]
+    ],
+    "median_ns": 506100
+  },
+  {
+    "position": 16,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For all natural n > 8, a(n) ≤ 4",
+    "context": {
+      "natural_start": 0,
+      "sequence_domain": "Int",
+      "sequence_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, 8 < n → a(n) ≤ 4",
+    "reason": "",
+    "tree": null,
+    "median_ns": 281300
+  },
+  {
+    "position": 17,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Every term of a at index nine or higher is at most four.",
+    "context": {
+      "natural_start": 0,
+      "sequence_domain": "Int",
+      "sequence_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 153700
+  },
+  {
+    "position": 17,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Every term of a at index nine or higher is at most four.",
+    "context": {
+      "natural_start": 0,
+      "sequence_domain": "Int",
+      "sequence_start": 0
+    },
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "tree": null,
+    "median_ns": 140600
+  },
+  {
+    "position": 18,
+    "engine": "current",
+    "status": "translated",
+    "text": "For each number r, r + r ≥ r",
+    "context": {
+      "default_domain": "Rat"
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ r ∈ ℚ, ((r + r) ≥ r)",
+    "reason": "",
+    "tree": [
+      "all",
+      "r",
+      "Rat",
+      [
+        "≥",
+        [
+          "+",
+          "r",
+          "r"
+        ],
+        "r"
+      ]
+    ],
+    "median_ns": 456100
+  },
+  {
+    "position": 18,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For each number r, r + r ≥ r",
+    "context": {
+      "default_domain": "Rat"
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which domain applies? Specify natural number or integer.",
+    "math": "",
+    "reason": "Which domain applies? Specify natural number or integer.",
+    "tree": null,
+    "median_ns": 36900
+  },
+  {
+    "position": 19,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Doubling a rational never makes it smaller.",
+    "context": {
+      "default_domain": "Rat"
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 140800
+  },
+  {
+    "position": 19,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Doubling a rational never makes it smaller.",
+    "context": {
+      "default_domain": "Rat"
+    },
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "tree": null,
+    "median_ns": 440000
+  },
+  {
+    "position": 20,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every integer b, for every integer c, there is an integer d such that d > b and d > c",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ b ∈ ℤ, ∀ c ∈ ℤ, ∃ d ∈ ℤ, ((d > b) ∧ (d > c))",
+    "reason": "",
+    "tree": [
+      "all",
+      "b",
+      "Int",
+      [
+        "all",
+        "c",
+        "Int",
+        [
+          "some",
+          "d",
+          "Int",
+          [
+            "and",
+            [
+              ">",
+              "d",
+              "b"
+            ],
+            [
+              ">",
+              "d",
+              "c"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 797900
+  },
+  {
+    "position": 20,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For every integer b, for every integer c, there is an integer d such that d > b and d > c",
+    "context": {},
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ b : ℤ, ∀ c : ℤ, ∃ d : ℤ, d > b ∧ d > c",
+    "reason": "",
+    "tree": null,
+    "median_ns": 643100
+  },
+  {
+    "position": 21,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Any pair of integers has a common strict upper bound in the integers.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 224700
+  },
+  {
+    "position": 21,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Any pair of integers has a common strict upper bound in the integers.",
+    "context": {},
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "tree": null,
+    "median_ns": 236600
+  },
+  {
+    "position": 22,
+    "engine": "current",
+    "status": "translated",
+    "text": "For each integer n, n > 2 or n < 5, but not both",
+    "context": {},
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℤ, ((n > 2) ⊻ (n < 5))",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Int",
+      [
+        "xor",
+        [
+          ">",
+          "n",
+          2
+        ],
+        [
+          "<",
+          "n",
+          5
+        ]
+      ]
+    ],
+    "median_ns": 670500
+  },
+  {
+    "position": 22,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For each integer n, n > 2 or n < 5, but not both",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "",
+    "math": "",
+    "reason": "Specify a quantifier, domain and one variable per comma.",
+    "tree": null,
+    "median_ns": 1954300
+  },
+  {
+    "position": 23,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Every integer n satisfies exactly one of the inequalities n > 2 and n < 5.",
+    "context": {},
+    "task": "",
+    "category": "legacy_review",
+    "question": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "math": "",
+    "reason": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "tree": null,
+    "median_ns": 33400
+  },
+  {
+    "position": 23,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Every integer n satisfies exactly one of the inequalities n > 2 and n < 5.",
+    "context": {},
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "tree": null,
+    "median_ns": 185300
+  }
+]

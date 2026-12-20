@@ -1,0 +1,1115 @@
+[
+  {
+    "position": 0,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every natural number n, a(n) is at most 1",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, (a(n) ≤ 1)",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "≤",
+        [
+          "apply",
+          "a",
+          "n"
+        ],
+        1
+      ]
+    ],
+    "median_ns": 160000
+  },
+  {
+    "position": 0,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For every natural number n, a(n) is at most 1",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, a(n) ≤ 1",
+    "reason": "",
+    "tree": null,
+    "median_ns": 126300
+  },
+  {
+    "position": 1,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "Is a(n) ≤ 1 for all n?",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, a(n) ≤ 1",
+    "reason": "",
+    "tree": null,
+    "median_ns": 125200
+  },
+  {
+    "position": 1,
+    "engine": "current",
+    "status": "translated",
+    "text": "Is a(n) ≤ 1 for all n?",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "decision",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, (a(n) ≤ 1)",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "≤",
+        [
+          "apply",
+          "a",
+          "n"
+        ],
+        1
+      ]
+    ],
+    "median_ns": 117300
+  },
+  {
+    "position": 2,
+    "engine": "current",
+    "status": "translated",
+    "text": "For all natural n != 0, a(n) != 0",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, ((n ≠ 0) → (a(n) ≠ 0))",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          "≠",
+          "n",
+          0
+        ],
+        [
+          "≠",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "median_ns": 211700
+  },
+  {
+    "position": 2,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For all natural n != 0, a(n) != 0",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, n ≠ 0 → a(n) ≠ 0",
+    "reason": "",
+    "tree": null,
+    "median_ns": 110500
+  },
+  {
+    "position": 3,
+    "engine": "legacy",
+    "status": "review",
+    "text": "No term is zero.",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Does the sequence start at n = 0 or n = 1? State the lower bound.",
+    "math": "",
+    "reason": "Does the sequence start at n = 0 or n = 1? State the lower bound.",
+    "tree": null,
+    "median_ns": 9900
+  },
+  {
+    "position": 3,
+    "engine": "current",
+    "status": "clarify",
+    "text": "No term is zero.",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "missing_context",
+    "question": "Does the sequence begin at n = 0 or n = 1?",
+    "math": "",
+    "reason": "Sequence start missing.",
+    "tree": null,
+    "median_ns": 22300
+  },
+  {
+    "position": 4,
+    "engine": "current",
+    "status": "translated",
+    "text": "For each natural n > 15, a(n) is greater than 0",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, ((n > 15) → (a(n) > 0))",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          15
+        ],
+        [
+          ">",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "median_ns": 211100
+  },
+  {
+    "position": 4,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For each natural n > 15, a(n) is greater than 0",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, 15 < n → a(n) > 0",
+    "reason": "",
+    "tree": null,
+    "median_ns": 113900
+  },
+  {
+    "position": 5,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "a(n) > 0 for n > 15.",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, 15 < n → a(n) > 0",
+    "reason": "",
+    "tree": null,
+    "median_ns": 108200
+  },
+  {
+    "position": 5,
+    "engine": "current",
+    "status": "translated",
+    "text": "a(n) > 0 for n > 15.",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, ((n > 15) → (a(n) > 0))",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          15
+        ],
+        [
+          ">",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "median_ns": 155400
+  },
+  {
+    "position": 6,
+    "engine": "current",
+    "status": "translated",
+    "text": "For each positive natural m, there exists a positive natural n such that a(n) equals m",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ m ∈ ℕ, ((m > 0) → ∃ n ∈ ℕ, ((n > 0) ∧ (a(n) = m)))",
+    "reason": "",
+    "tree": [
+      "all",
+      "m",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "m",
+          0
+        ],
+        [
+          "some",
+          "n",
+          "Nat",
+          [
+            "and",
+            [
+              ">",
+              "n",
+              0
+            ],
+            [
+              "=",
+              [
+                "apply",
+                "a",
+                "n"
+              ],
+              "m"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 213200
+  },
+  {
+    "position": 6,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For each positive natural m, there exists a positive natural n such that a(n) equals m",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ m : ℕ, 0 < m → ∃ n : ℕ, 0 < n ∧ a(n) = m",
+    "reason": "",
+    "tree": null,
+    "median_ns": 178200
+  },
+  {
+    "position": 7,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Does every positive integer occur?",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Can the witness index be zero? Specify the index domain.",
+    "math": "",
+    "reason": "Can the witness index be zero? Specify the index domain.",
+    "tree": null,
+    "median_ns": 13000
+  },
+  {
+    "position": 7,
+    "engine": "current",
+    "status": "clarify",
+    "text": "Does every positive integer occur?",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "decision",
+    "category": "missing_context",
+    "question": "Does the sequence begin at n = 0 or n = 1?",
+    "math": "",
+    "reason": "Sequence start missing.",
+    "tree": null,
+    "median_ns": 26600
+  },
+  {
+    "position": 8,
+    "engine": "current",
+    "status": "translated",
+    "text": "There exists a natural n > 250000 such that a(n) > 0",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃ n ∈ ℕ, ((n > 250000) ∧ (a(n) > 0))",
+    "reason": "",
+    "tree": [
+      "some",
+      "n",
+      "Nat",
+      [
+        "and",
+        [
+          ">",
+          "n",
+          250000
+        ],
+        [
+          ">",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "median_ns": 205400
+  },
+  {
+    "position": 8,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "There exists a natural n > 250000 such that a(n) > 0",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∃ n : ℕ, 250000 < n ∧ a(n) > 0",
+    "reason": "",
+    "tree": null,
+    "median_ns": 118200
+  },
+  {
+    "position": 9,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Can a(n) be positive for some n above 250000?",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which variables are quantified, in which order and over which domains?",
+    "math": "",
+    "reason": "Which variables are quantified, in which order and over which domains?",
+    "tree": null,
+    "median_ns": 71200
+  },
+  {
+    "position": 9,
+    "engine": "current",
+    "status": "translated",
+    "text": "Can a(n) be positive for some n above 250000?",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "decision",
+    "category": "",
+    "question": "",
+    "math": "∃ n ∈ ℕ, ((n > 250000) ∧ (a(n) > 0))",
+    "reason": "",
+    "tree": [
+      "some",
+      "n",
+      "Nat",
+      [
+        "and",
+        [
+          ">",
+          "n",
+          250000
+        ],
+        [
+          ">",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "median_ns": 107000
+  },
+  {
+    "position": 10,
+    "engine": "current",
+    "status": "translated",
+    "text": "There is an integer B, for every natural n, B <= a(n)",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃ B ∈ ℤ, ∀ n ∈ ℕ, (B ≤ a(n))",
+    "reason": "",
+    "tree": [
+      "some",
+      "B",
+      "Int",
+      [
+        "all",
+        "n",
+        "Nat",
+        [
+          "≤",
+          "B",
+          [
+            "apply",
+            "a",
+            "n"
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 434900
+  },
+  {
+    "position": 10,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "There is an integer B, for every natural n, B <= a(n)",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",
+    "reason": "",
+    "tree": null,
+    "median_ns": 220800
+  },
+  {
+    "position": 11,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "Is a(n) bounded below?",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",
+    "reason": "",
+    "tree": null,
+    "median_ns": 160800
+  },
+  {
+    "position": 11,
+    "engine": "current",
+    "status": "translated",
+    "text": "Is a(n) bounded below?",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "decision",
+    "category": "",
+    "question": "",
+    "math": "∃ B ∈ ℤ, ∀ n ∈ ℕ, (B ≤ a(n))",
+    "reason": "",
+    "tree": [
+      "some",
+      "B",
+      "Int",
+      [
+        "all",
+        "n",
+        "Nat",
+        [
+          "≤",
+          "B",
+          [
+            "apply",
+            "a",
+            "n"
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 51600
+  },
+  {
+    "position": 12,
+    "engine": "current",
+    "status": "translated",
+    "text": "There exists an integer B, for each natural number n, a(n) <= B",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∃ B ∈ ℤ, ∀ n ∈ ℕ, (a(n) ≤ B)",
+    "reason": "",
+    "tree": [
+      "some",
+      "B",
+      "Int",
+      [
+        "all",
+        "n",
+        "Nat",
+        [
+          "≤",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          "B"
+        ]
+      ]
+    ],
+    "median_ns": 166200
+  },
+  {
+    "position": 12,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "There exists an integer B, for each natural number n, a(n) <= B",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",
+    "reason": "",
+    "tree": null,
+    "median_ns": 177500
+  },
+  {
+    "position": 13,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "Is a(n) bounded above?",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",
+    "reason": "",
+    "tree": null,
+    "median_ns": 161000
+  },
+  {
+    "position": 13,
+    "engine": "current",
+    "status": "translated",
+    "text": "Is a(n) bounded above?",
+    "context": {
+      "sequence_domain": "Int",
+      "natural_start": 0
+    },
+    "task": "decision",
+    "category": "",
+    "question": "",
+    "math": "∃ B ∈ ℤ, ∀ n ∈ ℕ, (a(n) ≤ B)",
+    "reason": "",
+    "tree": [
+      "some",
+      "B",
+      "Int",
+      [
+        "all",
+        "n",
+        "Nat",
+        [
+          "≤",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          "B"
+        ]
+      ]
+    ],
+    "median_ns": 52700
+  },
+  {
+    "position": 14,
+    "engine": "current",
+    "status": "translated",
+    "text": "For every natural k, for any natural N, there exists a natural i such that i > N and a(i) = k",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ k ∈ ℕ, ∀ N ∈ ℕ, ∃ i ∈ ℕ, ((i > N) ∧ (a(i) = k))",
+    "reason": "",
+    "tree": [
+      "all",
+      "k",
+      "Nat",
+      [
+        "all",
+        "N",
+        "Nat",
+        [
+          "some",
+          "i",
+          "Nat",
+          [
+            "and",
+            [
+              ">",
+              "i",
+              "N"
+            ],
+            [
+              "=",
+              [
+                "apply",
+                "a",
+                "i"
+              ],
+              "k"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 272600
+  },
+  {
+    "position": 14,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For every natural k, for any natural N, there exists a natural i such that i > N and a(i) = k",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ k : ℕ, ∀ N : ℕ, ∃ i : ℕ, i > N ∧ a(i) = k",
+    "reason": "",
+    "tree": null,
+    "median_ns": 487700
+  },
+  {
+    "position": 15,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Every number occurs infinitely often.",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which values must recur? Give a threshold and a later index.",
+    "math": "",
+    "reason": "Which values must recur? Give a threshold and a later index.",
+    "tree": null,
+    "median_ns": 31500
+  },
+  {
+    "position": 15,
+    "engine": "current",
+    "status": "clarify",
+    "text": "Every number occurs infinitely often.",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "missing_context",
+    "question": "Which values must recur at arbitrarily large indices?",
+    "math": "",
+    "reason": "The range of values is unspecified.",
+    "tree": null,
+    "median_ns": 54100
+  },
+  {
+    "position": 16,
+    "engine": "current",
+    "status": "translated",
+    "text": "For all natural n, a(n) = n implies n = 1 or n = 32",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "",
+    "question": "",
+    "math": "∀ n ∈ ℕ, ((a(n) = n) → ((n = 1) ∨ (n = 32)))",
+    "reason": "",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          "=",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          "n"
+        ],
+        [
+          "or",
+          [
+            "=",
+            "n",
+            1
+          ],
+          [
+            "=",
+            "n",
+            32
+          ]
+        ]
+      ]
+    ],
+    "median_ns": 568600
+  },
+  {
+    "position": 16,
+    "engine": "legacy",
+    "status": "translated",
+    "text": "For all natural n, a(n) = n implies n = 1 or n = 32",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "",
+    "question": "",
+    "math": "∀ n : ℕ, a(n) = n → n = 1 ∨ n = 32",
+    "reason": "",
+    "tree": null,
+    "median_ns": 148200
+  },
+  {
+    "position": 17,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Are 1 and 32 the only fixed points?",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Do you mean every fixed point belongs to the list, or also the converse?",
+    "math": "",
+    "reason": "Do you mean every fixed point belongs to the list, or also the converse?",
+    "tree": null,
+    "median_ns": 14900
+  },
+  {
+    "position": 17,
+    "engine": "current",
+    "status": "clarify",
+    "text": "Are 1 and 32 the only fixed points?",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "decision",
+    "category": "ambiguity",
+    "question": "Must every listed value also be a fixed point?",
+    "math": "",
+    "reason": "‘Only’ can express necessity or an exact list.",
+    "tree": null,
+    "median_ns": 23300
+  },
+  {
+    "position": 18,
+    "engine": "current",
+    "status": "clarify",
+    "text": "For every number x, x = x",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "missing_context",
+    "question": "Should the variable range over naturals, integers, rationals or reals?",
+    "math": "",
+    "reason": "Unspecified number domain.",
+    "tree": null,
+    "median_ns": 40800
+  },
+  {
+    "position": 18,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For every number x, x = x",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Which domain applies? Specify natural number or integer.",
+    "math": "",
+    "reason": "Which domain applies? Specify natural number or integer.",
+    "tree": null,
+    "median_ns": 11100
+  },
+  {
+    "position": 19,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For all natural x, x > y",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "What binds y?",
+    "math": "",
+    "reason": "What binds y?",
+    "tree": null,
+    "median_ns": 133900
+  },
+  {
+    "position": 19,
+    "engine": "current",
+    "status": "clarify",
+    "text": "For all natural x, x > y",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "missing_context",
+    "question": "What binds y, and over which domain?",
+    "math": "",
+    "reason": "y is unbound.",
+    "tree": null,
+    "median_ns": 219100
+  },
+  {
+    "position": 20,
+    "engine": "current",
+    "status": "clarify",
+    "text": "For all natural x, there exists a natural x, x = x",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "binding_conflict",
+    "question": "Which fresh name should distinguish the second x?",
+    "math": "",
+    "reason": "Repeated binder x.",
+    "tree": null,
+    "median_ns": 163200
+  },
+  {
+    "position": 20,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For all natural x, there exists a natural x, x = x",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "",
+    "math": "",
+    "reason": "Use fresh variable names. The name a is reserved for a sequence.",
+    "tree": null,
+    "median_ns": 179300
+  },
+  {
+    "position": 21,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For all natural n, there exists a distinct integer x, x > n",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "math": "",
+    "reason": "Is distinctness or uniqueness required? This constraint needs an extension.",
+    "tree": null,
+    "median_ns": 34000
+  },
+  {
+    "position": 21,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "For all natural n, there exists a distinct integer x, x > n",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Explicit distinctness constraints are outside the current binder grammar.",
+    "tree": null,
+    "median_ns": 61600
+  },
+  {
+    "position": 22,
+    "engine": "current",
+    "status": "unsupported",
+    "text": "Some integer B works for all natural n, a(n) <= B",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "unsupported_syntax",
+    "question": "",
+    "math": "",
+    "reason": "Unsupported trailing quantifier. State the binders in order before the condition.",
+    "tree": null,
+    "median_ns": 81100
+  },
+  {
+    "position": 22,
+    "engine": "legacy",
+    "status": "review",
+    "text": "Some integer B works for all natural n, a(n) <= B",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Is the witness fixed or may it depend on the other variable? Put binders first.",
+    "math": "",
+    "reason": "Is the witness fixed or may it depend on the other variable? Put binders first.",
+    "tree": null,
+    "median_ns": 11400
+  },
+  {
+    "position": 23,
+    "engine": "legacy",
+    "status": "review",
+    "text": "For evry natural x, x = x",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "",
+    "category": "legacy_review",
+    "question": "Check the binder. Did you mean \"for every\" (∀)? IMO model suggests ∀. Confirm the intended scope?",
+    "math": "",
+    "reason": "Check the binder. Did you mean \"for every\" (∀)? IMO model suggests ∀. Confirm the intended scope?",
+    "tree": null,
+    "median_ns": 541200
+  },
+  {
+    "position": 23,
+    "engine": "current",
+    "status": "clarify",
+    "text": "For evry natural x, x = x",
+    "context": {
+      "sequence_domain": "Nat",
+      "natural_start": 0
+    },
+    "task": "proposition",
+    "category": "uncertain_wording",
+    "question": "Did you mean ‘for every’? Please confirm the binder.",
+    "math": "",
+    "reason": "Unrecognized quantifier spelling.",
+    "tree": null,
+    "median_ns": 263100
+  }
+]

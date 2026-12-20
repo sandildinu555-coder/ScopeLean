@@ -1,0 +1,2976 @@
+[
+  {
+    "position": 0,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ j ∈ ℤ, ((j > 11) → (j > 8))",
+    "tree": [
+      "all",
+      "j",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "j",
+          11
+        ],
+        [
+          ">",
+          "j",
+          8
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1019000,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 0,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ j ∈ ℤ, ((j > 11) → (j > 8))",
+    "tree": [
+      "all",
+      "j",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "j",
+          11
+        ],
+        [
+          ">",
+          "j",
+          8
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 486800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 1,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "binding_conflict",
+    "lexical": "clear",
+    "median_ns": 158700,
+    "reason": "Unused variable j.",
+    "question": "Which expression should refer to j?",
+    "status": "clarify"
+  },
+  {
+    "position": 1,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ j ∈ ℤ, ((j > 11) → (j > 8))",
+    "tree": [
+      "all",
+      "j",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "j",
+          11
+        ],
+        [
+          ">",
+          "j",
+          8
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1002900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 2,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃ r ∈ ℚ, ((r ≥ 5) ∧ (r ≤ 12))",
+    "tree": [
+      "some",
+      "r",
+      "Rat",
+      [
+        "and",
+        [
+          "≥",
+          "r",
+          5
+        ],
+        [
+          "≤",
+          "r",
+          12
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1000900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 2,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∃ r ∈ ℚ, ((r ≥ 5) ∧ (r ≤ 12))",
+    "tree": [
+      "some",
+      "r",
+      "Rat",
+      [
+        "and",
+        [
+          "≥",
+          "r",
+          5
+        ],
+        [
+          "≤",
+          "r",
+          12
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 444500,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 3,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 520300,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 3,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃ x ∈ ℚ, ((x ≥ 5) ∧ (x ≤ 12))",
+    "tree": [
+      "some",
+      "x",
+      "Rat",
+      [
+        "and",
+        [
+          "≥",
+          "x",
+          5
+        ],
+        [
+          "≤",
+          "x",
+          12
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 555900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 4,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ r ∈ ℝ, ((r < 0) → ((r^2) > 2))",
+    "tree": [
+      "all",
+      "r",
+      "Real",
+      [
+        "if",
+        [
+          "<",
+          "r",
+          0
+        ],
+        [
+          ">",
+          [
+            "^",
+            "r",
+            2
+          ],
+          2
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 696800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 4,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ r ∈ ℝ, ((r < 0) → ((r^2) > 2))",
+    "tree": [
+      "all",
+      "r",
+      "Real",
+      [
+        "if",
+        [
+          "<",
+          "r",
+          0
+        ],
+        [
+          ">",
+          [
+            "^",
+            "r",
+            2
+          ],
+          2
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 300800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 5,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 172700,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 5,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℝ, ((x < 0) → ((x^2) > 2))",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "if",
+        [
+          "<",
+          "x",
+          0
+        ],
+        [
+          ">",
+          [
+            "^",
+            "x",
+            2
+          ],
+          2
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 569500,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 6,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃ t ∈ ℤ, ∀ n ∈ ℤ, (n < (t + 6))",
+    "tree": [
+      "some",
+      "t",
+      "Int",
+      [
+        "all",
+        "n",
+        "Int",
+        [
+          "<",
+          "n",
+          [
+            "+",
+            "t",
+            6
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1224100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 6,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∃ t ∈ ℤ, ∀ n ∈ ℤ, (n < (t + 6))",
+    "tree": [
+      "some",
+      "t",
+      "Int",
+      [
+        "all",
+        "n",
+        "Int",
+        [
+          "<",
+          "n",
+          [
+            "+",
+            "t",
+            6
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 460800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 7,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 438700,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 7,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃ t ∈ ℤ, ∀ n ∈ ℤ, (n < (t + 6))",
+    "tree": [
+      "some",
+      "t",
+      "Int",
+      [
+        "all",
+        "n",
+        "Int",
+        [
+          "<",
+          "n",
+          [
+            "+",
+            "t",
+            6
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1266900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 8,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ q ∈ ℚ, ∃ p ∈ ℚ, (p = (q + 7))",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "some",
+        "p",
+        "Rat",
+        [
+          "=",
+          "p",
+          [
+            "+",
+            "q",
+            7
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 734900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 8,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ q ∈ ℚ, ∃ p ∈ ℚ, (p = (q + 7))",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "some",
+        "p",
+        "Rat",
+        [
+          "=",
+          "p",
+          [
+            "+",
+            "q",
+            7
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 551000,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 9,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 177800,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 9,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℚ, ∃ y ∈ ℚ, (y = (x + 7))",
+    "tree": [
+      "all",
+      "x",
+      "Rat",
+      [
+        "some",
+        "y",
+        "Rat",
+        [
+          "=",
+          "y",
+          [
+            "+",
+            "x",
+            7
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 656600,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 10,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ m ∈ ℤ, ((m < 5) ∨ (m ≥ 13))",
+    "tree": [
+      "all",
+      "m",
+      "Int",
+      [
+        "or",
+        [
+          "<",
+          "m",
+          5
+        ],
+        [
+          "≥",
+          "m",
+          13
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 466100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 10,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ m ∈ ℤ, ((m < 5) ∨ (m ≥ 13))",
+    "tree": [
+      "all",
+      "m",
+      "Int",
+      [
+        "or",
+        [
+          "<",
+          "m",
+          5
+        ],
+        [
+          "≥",
+          "m",
+          13
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 499200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 11,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 251300,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 11,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℤ, ((x < 5) ∨ (x ≥ 13))",
+    "tree": [
+      "all",
+      "x",
+      "Int",
+      [
+        "or",
+        [
+          "<",
+          "x",
+          5
+        ],
+        [
+          "≥",
+          "x",
+          13
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1036500,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 12,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ q ∈ ℚ, ∀ r ∈ ℚ, ∃ s ∈ ℚ, ((s ≤ q) ∧ (s ≤ r))",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "all",
+        "r",
+        "Rat",
+        [
+          "some",
+          "s",
+          "Rat",
+          [
+            "and",
+            [
+              "≤",
+              "s",
+              "q"
+            ],
+            [
+              "≤",
+              "s",
+              "r"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1225800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 12,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ q ∈ ℚ, ∀ r ∈ ℚ, ∃ s ∈ ℚ, ((s ≤ q) ∧ (s ≤ r))",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "all",
+        "r",
+        "Rat",
+        [
+          "some",
+          "s",
+          "Rat",
+          [
+            "and",
+            [
+              "≤",
+              "s",
+              "q"
+            ],
+            [
+              "≤",
+              "s",
+              "r"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 630400,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 13,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 57300,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 13,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℚ, ∀ y ∈ ℚ, ∃ z ∈ ℚ, ((z ≤ x) ∧ (z ≤ y))",
+    "tree": [
+      "all",
+      "x",
+      "Rat",
+      [
+        "all",
+        "y",
+        "Rat",
+        [
+          "some",
+          "z",
+          "Rat",
+          [
+            "and",
+            [
+              "≤",
+              "z",
+              "x"
+            ],
+            [
+              "≤",
+              "z",
+              "y"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 929200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 14,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃! x ∈ ℝ, ((3 · x) = 18)",
+    "tree": [
+      "unique",
+      "x",
+      "Real",
+      [
+        "=",
+        [
+          "*",
+          3,
+          "x"
+        ],
+        18
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 504900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 14,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∃! x ∈ ℝ, ((3 · x) = 18)",
+    "tree": [
+      "unique",
+      "x",
+      "Real",
+      [
+        "=",
+        [
+          "*",
+          3,
+          "x"
+        ],
+        18
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 253600,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 15,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 266500,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 15,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃! z ∈ ℝ, ((3 · z) = 18)",
+    "tree": [
+      "unique",
+      "z",
+      "Real",
+      [
+        "=",
+        [
+          "*",
+          3,
+          "z"
+        ],
+        18
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 522900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 16,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ u ∈ ℤ, ((u^3) ≥ u)",
+    "tree": [
+      "all",
+      "u",
+      "Int",
+      [
+        "≥",
+        [
+          "^",
+          "u",
+          3
+        ],
+        "u"
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 555200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 16,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ u ∈ ℤ, ((u^3) ≥ u)",
+    "tree": [
+      "all",
+      "u",
+      "Int",
+      [
+        "≥",
+        [
+          "^",
+          "u",
+          3
+        ],
+        "u"
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 174800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 17,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 54200,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 17,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ u ∈ ℤ, ((u^3) ≥ u)",
+    "tree": [
+      "all",
+      "u",
+      "Int",
+      [
+        "≥",
+        [
+          "^",
+          "u",
+          3
+        ],
+        "u"
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 394700,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 18,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ n ∈ ℕ, ((n > 13) → (a(n) ≠ 0))",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          13
+        ],
+        [
+          "≠",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "natural_start",
+    "median_ns": 451100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 18,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ n ∈ ℕ, ((n > 13) → (a(n) ≠ 0))",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          13
+        ],
+        [
+          "≠",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "natural_start",
+    "median_ns": 394400,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 19,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "sequence_start",
+    "median_ns": 276800,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 19,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ n ∈ ℕ, ((n > 13) → (a(n) ≠ 0))",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          13
+        ],
+        [
+          "≠",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "sequence_start",
+    "median_ns": 334100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 20,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℝ, (((x + 4) ≥ 7) → (x ≥ 3))",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "if",
+        [
+          "≥",
+          [
+            "+",
+            "x",
+            4
+          ],
+          7
+        ],
+        [
+          "≥",
+          "x",
+          3
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "division",
+    "median_ns": 467900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 20,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ x ∈ ℝ, (((x + 4) ≥ 7) → (x ≥ 3))",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "if",
+        [
+          "≥",
+          [
+            "+",
+            "x",
+            4
+          ],
+          7
+        ],
+        [
+          "≥",
+          "x",
+          3
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "division",
+    "median_ns": 573300,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 21,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 549500,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 21,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 557900,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 22,
+    "engine": "stage25",
+    "task": "solutions",
+    "math": "{k ∈ ℤ | ((k > 3) ∧ (k < 11))}",
+    "tree": [
+      "solutions",
+      "k",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "k",
+          3
+        ],
+        [
+          "<",
+          "k",
+          11
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 407600,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 22,
+    "engine": "stage1",
+    "task": "solutions",
+    "math": "{k ∈ ℤ | ((k > 3) ∧ (k < 11))}",
+    "tree": [
+      "solutions",
+      "k",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "k",
+          3
+        ],
+        [
+          "<",
+          "k",
+          11
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 311500,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 23,
+    "engine": "stage1",
+    "task": "solutions",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 39800,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 23,
+    "engine": "stage25",
+    "task": "solutions",
+    "math": "{x ∈ ℤ | ((x > 3) ∧ (x < 11))}",
+    "tree": [
+      "solutions",
+      "x",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "x",
+          3
+        ],
+        [
+          "<",
+          "x",
+          11
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 507500,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 24,
+    "engine": "stage25",
+    "task": "proof",
+    "math": "∀ z ∈ ℤ, ((z · z) ≥ 0)",
+    "tree": [
+      "all",
+      "z",
+      "Int",
+      [
+        "≥",
+        [
+          "*",
+          "z",
+          "z"
+        ],
+        0
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 383500,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 24,
+    "engine": "stage1",
+    "task": "proof",
+    "math": "∀ z ∈ ℤ, ((z · z) ≥ 0)",
+    "tree": [
+      "all",
+      "z",
+      "Int",
+      [
+        "≥",
+        [
+          "*",
+          "z",
+          "z"
+        ],
+        0
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 165400,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 25,
+    "engine": "stage1",
+    "task": "proof",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 280400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 25,
+    "engine": "stage25",
+    "task": "proof",
+    "math": "∀ z ∈ ℤ, ((z · z) ≥ 0)",
+    "tree": [
+      "all",
+      "z",
+      "Int",
+      [
+        "≥",
+        [
+          "*",
+          "z",
+          "z"
+        ],
+        0
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 522600,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 26,
+    "engine": "stage25",
+    "task": "witness",
+    "math": "∃ n ∈ ℤ, ((n > 0) ∧ ((n + 2) = 14))",
+    "tree": [
+      "some",
+      "n",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "n",
+          0
+        ],
+        [
+          "=",
+          [
+            "+",
+            "n",
+            2
+          ],
+          14
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 376800,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 26,
+    "engine": "stage1",
+    "task": "witness",
+    "math": "∃ n ∈ ℤ, ((n > 0) ∧ ((n + 2) = 14))",
+    "tree": [
+      "some",
+      "n",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "n",
+          0
+        ],
+        [
+          "=",
+          [
+            "+",
+            "n",
+            2
+          ],
+          14
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 173700,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 27,
+    "engine": "stage1",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 42200,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 27,
+    "engine": "stage25",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 211600,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 28,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "∃ b ∈ ℤ, ∀ r ∈ ℤ, (b ≥ (r + 1))",
+    "tree": [
+      "some",
+      "b",
+      "Int",
+      [
+        "all",
+        "r",
+        "Int",
+        [
+          "≥",
+          "b",
+          [
+            "+",
+            "r",
+            1
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 658100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 28,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "∃ b ∈ ℤ, ∀ r ∈ ℤ, (b ≥ (r + 1))",
+    "tree": [
+      "some",
+      "b",
+      "Int",
+      [
+        "all",
+        "r",
+        "Int",
+        [
+          "≥",
+          "b",
+          [
+            "+",
+            "r",
+            1
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 291700,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 29,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 282000,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 29,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 830200,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 30,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ r ∈ ℚ, ((r ≤ 2) ⊻ (r ≥ 9))",
+    "tree": [
+      "all",
+      "r",
+      "Rat",
+      [
+        "xor",
+        [
+          "≤",
+          "r",
+          2
+        ],
+        [
+          "≥",
+          "r",
+          9
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 967100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 30,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ r ∈ ℚ, ((r ≤ 2) ⊻ (r ≥ 9))",
+    "tree": [
+      "all",
+      "r",
+      "Rat",
+      [
+        "xor",
+        [
+          "≤",
+          "r",
+          2
+        ],
+        [
+          "≥",
+          "r",
+          9
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 412300,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 31,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 77000,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 31,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ t ∈ ℚ, ((t ≤ 2) ⊻ (t ≥ 9))",
+    "tree": [
+      "all",
+      "t",
+      "Rat",
+      [
+        "xor",
+        [
+          "≤",
+          "t",
+          2
+        ],
+        [
+          "≥",
+          "t",
+          9
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 483700,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 32,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ r ∈ ℤ, ((r = 0) ↔ ((r · r) = 0))",
+    "tree": [
+      "all",
+      "r",
+      "Int",
+      [
+        "iff",
+        [
+          "=",
+          "r",
+          0
+        ],
+        [
+          "=",
+          [
+            "*",
+            "r",
+            "r"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 440200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 32,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ r ∈ ℤ, ((r = 0) ↔ ((r · r) = 0))",
+    "tree": [
+      "all",
+      "r",
+      "Int",
+      [
+        "iff",
+        [
+          "=",
+          "r",
+          0
+        ],
+        [
+          "=",
+          [
+            "*",
+            "r",
+            "r"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 246900,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 33,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 373500,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 33,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 1284400,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 34,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∃ x ∈ ℝ, ((x > 8) ∧ ((x^2) < 100))",
+    "tree": [
+      "some",
+      "x",
+      "Real",
+      [
+        "and",
+        [
+          ">",
+          "x",
+          8
+        ],
+        [
+          "<",
+          [
+            "^",
+            "x",
+            2
+          ],
+          100
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 950100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 34,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∃ x ∈ ℝ, ((x > 8) ∧ ((x^2) < 100))",
+    "tree": [
+      "some",
+      "x",
+      "Real",
+      [
+        "and",
+        [
+          ">",
+          "x",
+          8
+        ],
+        [
+          "<",
+          [
+            "^",
+            "x",
+            2
+          ],
+          100
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 568200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 35,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 156400,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 35,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 542400,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 36,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℝ, ∀ y ∈ ℝ, ((x + y) = (y + x))",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "all",
+        "y",
+        "Real",
+        [
+          "=",
+          [
+            "+",
+            "x",
+            "y"
+          ],
+          [
+            "+",
+            "y",
+            "x"
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "division",
+    "median_ns": 399200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 36,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ x ∈ ℝ, ∀ y ∈ ℝ, ((x + y) = (y + x))",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "all",
+        "y",
+        "Real",
+        [
+          "=",
+          [
+            "+",
+            "x",
+            "y"
+          ],
+          [
+            "+",
+            "y",
+            "x"
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "division",
+    "median_ns": 214200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 37,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 262300,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 37,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 480100,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 38,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ n ∈ ℤ, ((n ≠ 0) → ((n^2) ≥ 1))",
+    "tree": [
+      "all",
+      "n",
+      "Int",
+      [
+        "if",
+        [
+          "≠",
+          "n",
+          0
+        ],
+        [
+          "≥",
+          [
+            "^",
+            "n",
+            2
+          ],
+          1
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 447300,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 38,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "∀ n ∈ ℤ, ((n ≠ 0) → ((n^2) ≥ 1))",
+    "tree": [
+      "all",
+      "n",
+      "Int",
+      [
+        "if",
+        [
+          "≠",
+          "n",
+          0
+        ],
+        [
+          "≥",
+          [
+            "^",
+            "n",
+            2
+          ],
+          1
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 282200,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 39,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 50600,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 39,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "∀ x ∈ ℤ, ((x ≠ 0) → ((x^2) ≥ 1))",
+    "tree": [
+      "all",
+      "x",
+      "Int",
+      [
+        "if",
+        [
+          "≠",
+          "x",
+          0
+        ],
+        [
+          "≥",
+          [
+            "^",
+            "x",
+            2
+          ],
+          1
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 529100,
+    "reason": "",
+    "question": "",
+    "status": "translated"
+  },
+  {
+    "position": 40,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "sequence_start",
+    "lexical": "negation",
+    "median_ns": 39100,
+    "reason": "Sequence index convention missing.",
+    "question": "Does the sequence begin at index 0 or index 1?",
+    "status": "clarify"
+  },
+  {
+    "position": 40,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "negation",
+    "median_ns": 151800,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 41,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "sequence_start",
+    "median_ns": 363200,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 41,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "sequence_start",
+    "lexical": "sequence_start",
+    "median_ns": 62300,
+    "reason": "Sequence index convention missing.",
+    "question": "Does the sequence begin at index 0 or index 1?",
+    "status": "clarify"
+  },
+  {
+    "position": 42,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "natural_start",
+    "lexical": "natural_start",
+    "median_ns": 33100,
+    "reason": "Natural-number convention missing.",
+    "question": "Does this source include zero among the natural numbers?",
+    "status": "clarify"
+  },
+  {
+    "position": 42,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "natural_start",
+    "median_ns": 53400,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 43,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "natural_start",
+    "median_ns": 173600,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 43,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "natural_start",
+    "lexical": "natural_start",
+    "median_ns": 34000,
+    "reason": "Natural-number convention missing.",
+    "question": "Does this source include zero among the natural numbers?",
+    "status": "clarify"
+  },
+  {
+    "position": 44,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "default_domain",
+    "lexical": "default_domain",
+    "median_ns": 30300,
+    "reason": "No scalar domain is specified.",
+    "question": "Which domain applies to the unknowns, for example real or complex numbers?",
+    "status": "clarify"
+  },
+  {
+    "position": 44,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "default_domain",
+    "median_ns": 135900,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 45,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "default_domain",
+    "median_ns": 175900,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 45,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "default_domain",
+    "median_ns": 446400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 46,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "angle_unit",
+    "lexical": "angle_unit",
+    "median_ns": 34600,
+    "reason": "The angle has no unit.",
+    "question": "Are the numerical angles in degrees or radians?",
+    "status": "clarify"
+  },
+  {
+    "position": 46,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 280400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 47,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "negation",
+    "median_ns": 176900,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 47,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "angle_unit",
+    "lexical": "negation",
+    "median_ns": 31500,
+    "reason": "The angle has no unit.",
+    "question": "Are the numerical angles in degrees or radians?",
+    "status": "clarify"
+  },
+  {
+    "position": 48,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "log_base",
+    "lexical": "log_base",
+    "median_ns": 35900,
+    "reason": "The logarithm base is unspecified.",
+    "question": "Which logarithm base should be used here?",
+    "status": "clarify"
+  },
+  {
+    "position": 48,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 137600,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 49,
+    "engine": "stage1",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 39300,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 49,
+    "engine": "stage25",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "log_base",
+    "lexical": "log_base",
+    "median_ns": 20400,
+    "reason": "The logarithm base is unspecified.",
+    "question": "Which logarithm base should be used here?",
+    "status": "clarify"
+  },
+  {
+    "position": 50,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "increasing",
+    "lexical": "increasing",
+    "median_ns": 25600,
+    "reason": "Increasing can allow or exclude ties.",
+    "question": "Does increasing mean strictly increasing or nondecreasing?",
+    "status": "clarify"
+  },
+  {
+    "position": 50,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "increasing",
+    "median_ns": 165000,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 51,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "increasing",
+    "median_ns": 384300,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 51,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "increasing",
+    "lexical": "increasing",
+    "median_ns": 66700,
+    "reason": "Increasing can allow or exclude ties.",
+    "question": "Does increasing mean strictly increasing or nondecreasing?",
+    "status": "clarify"
+  },
+  {
+    "position": 52,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "parallel_edges",
+    "lexical": "parallel_edges",
+    "median_ns": 82600,
+    "reason": "The graph convention affects edge counts.",
+    "question": "Can parallel edges connect the same pair of vertices?",
+    "status": "clarify"
+  },
+  {
+    "position": 52,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "parallel_edges",
+    "median_ns": 365800,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 53,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "parallel_edges",
+    "median_ns": 605000,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 53,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "parallel_edges",
+    "lexical": "parallel_edges",
+    "median_ns": 63600,
+    "reason": "The graph convention affects edge counts.",
+    "question": "Can parallel edges connect the same pair of vertices?",
+    "status": "clarify"
+  },
+  {
+    "position": 54,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "division",
+    "lexical": "division",
+    "median_ns": 56600,
+    "reason": "A denominator might be zero.",
+    "question": "Is zero excluded from the denominator's domain, or is inversion defined at zero?",
+    "status": "clarify"
+  },
+  {
+    "position": 54,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "division",
+    "median_ns": 149000,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 55,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 679200,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 55,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "division",
+    "lexical": "angle_unit",
+    "median_ns": 108100,
+    "reason": "A denominator might be zero.",
+    "question": "Is zero excluded from the denominator's domain, or is inversion defined at zero?",
+    "status": "clarify"
+  },
+  {
+    "position": 56,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "dependency",
+    "lexical": "dependency",
+    "median_ns": 17800,
+    "reason": "Two witness scopes are plausible.",
+    "question": "Can the choice depend on each input, or must one fixed choice work for all inputs?",
+    "status": "clarify"
+  },
+  {
+    "position": 56,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "dependency",
+    "median_ns": 181000,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 57,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "clear",
+    "median_ns": 187900,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 57,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "dependency",
+    "lexical": "clear",
+    "median_ns": 18900,
+    "reason": "Two witness scopes are plausible.",
+    "question": "Can the choice depend on each input, or must one fixed choice work for all inputs?",
+    "status": "clarify"
+  },
+  {
+    "position": 58,
+    "engine": "stage25",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "endpoints",
+    "lexical": "grouping",
+    "median_ns": 18400,
+    "reason": "The interval endpoints are unspecified.",
+    "question": "Are the endpoints excluded or included? For a half-open interval give explicit inequalities.",
+    "status": "clarify"
+  },
+  {
+    "position": 58,
+    "engine": "stage1",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "endpoints",
+    "lexical": "grouping",
+    "median_ns": 22400,
+    "reason": "Unspecified interval endpoints.",
+    "question": "Are the endpoints included? Use strict inequalities or explicit bounds.",
+    "status": "clarify"
+  },
+  {
+    "position": 59,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "endpoints",
+    "lexical": "clear",
+    "median_ns": 22800,
+    "reason": "Unspecified interval endpoints.",
+    "question": "Are the endpoints included? Use strict inequalities or explicit bounds.",
+    "status": "clarify"
+  },
+  {
+    "position": 59,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "endpoints",
+    "lexical": "clear",
+    "median_ns": 47300,
+    "reason": "The interval endpoints are unspecified.",
+    "question": "Are the endpoints excluded or included? For a half-open interval give explicit inequalities.",
+    "status": "clarify"
+  },
+  {
+    "position": 60,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "grouping",
+    "lexical": "grouping",
+    "median_ns": 13100,
+    "reason": "The arithmetic grouping is unclear.",
+    "question": "Does the multiplier apply to the entire sum or just its first term?",
+    "status": "clarify"
+  },
+  {
+    "position": 60,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "grouping",
+    "median_ns": 146600,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 61,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "negation",
+    "median_ns": 145300,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 61,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "negation",
+    "lexical": "negation",
+    "median_ns": 15000,
+    "reason": "Negation may apply to the quantifier or its predicate.",
+    "question": "Do you mean none satisfy the condition, or only that not all satisfy it?",
+    "status": "clarify"
+  },
+  {
+    "position": 62,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "alternatives",
+    "lexical": "alternatives",
+    "median_ns": 145800,
+    "reason": "The selection instruction leaves the number of choices unclear.",
+    "question": "May both alternatives be selected, or must exactly one be chosen?",
+    "status": "clarify"
+  },
+  {
+    "position": 62,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "alternatives",
+    "median_ns": 323100,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 63,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "alternatives",
+    "median_ns": 376300,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 63,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "alternatives",
+    "lexical": "alternatives",
+    "median_ns": 38600,
+    "reason": "The selection instruction leaves the number of choices unclear.",
+    "question": "May both alternatives be selected, or must exactly one be chosen?",
+    "status": "clarify"
+  },
+  {
+    "position": 64,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 780000,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 64,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 393200,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 65,
+    "engine": "stage1",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 57400,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 65,
+    "engine": "stage25",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 183300,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 66,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "parallel_edges",
+    "median_ns": 766400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 66,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "parallel_edges",
+    "median_ns": 418600,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 67,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "increasing",
+    "median_ns": 254400,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 67,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "increasing",
+    "median_ns": 517300,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 68,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 446400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 68,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 277500,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 69,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "default_domain",
+    "median_ns": 191500,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 69,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "default_domain",
+    "median_ns": 514000,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 70,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 213300,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 70,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "angle_unit",
+    "median_ns": 92400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 71,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 84400,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 71,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 195600,
+    "reason": "Expected a comparison or a supported sign predicate.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 72,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "increasing",
+    "median_ns": 735300,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 72,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "increasing",
+    "median_ns": 233700,
+    "reason": "A numeric operand is missing.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 73,
+    "engine": "stage1",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "sequence_start",
+    "median_ns": 147300,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 73,
+    "engine": "stage25",
+    "task": "decision",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "sequence_start",
+    "median_ns": 269800,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 74,
+    "engine": "stage25",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 326500,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 74,
+    "engine": "stage1",
+    "task": "proposition",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "log_base",
+    "median_ns": 167400,
+    "reason": "Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 75,
+    "engine": "stage1",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "grouping",
+    "median_ns": 38800,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  },
+  {
+    "position": 75,
+    "engine": "stage25",
+    "task": "witness",
+    "math": "",
+    "tree": null,
+    "topic": "clear",
+    "lexical": "grouping",
+    "median_ns": 336700,
+    "reason": "Expected a domain followed by one variable, for example ‘real number x’.",
+    "question": "",
+    "status": "unsupported"
+  }
+]

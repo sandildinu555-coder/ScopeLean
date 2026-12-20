@@ -1,0 +1,216 @@
+﻿phrase_id,english_phrase,normalized_phrase,mathematical_symbol,lean_syntax,category,required_context,ambiguity_notes,source_id,verification_status
+V001,for all,for all,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V002,for any,for any,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V003,for each,for each,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V004,for every,for every,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V005,every,every,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V006,each,each,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V007,any,any,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V008,given any,given any,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V009,for arbitrary,for arbitrary,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,pilot,unreviewed
+V010,given an arbitrary,given an arbitrary,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V011,let x be arbitrary,let x be arbitrary,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V012,for every possible value of,for every possible value of,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V013,regardless of the choice of,regardless of the choice of,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V014,for an arbitrary element,for an arbitrary element,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V015,whatever the value of,whatever the value of,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V016,no matter which,no matter which,∀,"∀ x, P x",universal,arbitrary member of a specified domain,Check scope and restrictions,synthetic,unreviewed
+V017,there are,there are,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V018,there exist,there exist,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V019,there exists,there exists,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V020,some,some,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V021,there is,there is,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V022,there is some,there is some,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V023,for some,for some,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,pilot,unreviewed
+V024,at least one x exists,at least one x exists,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V025,we can find an,we can find an,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V026,there is at least one value of,there is at least one value of,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V027,one can choose,one can choose,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V028,admits a solution,admits a solution,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V029,has a witness,has a witness,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V030,for at least one,for at least one,∃,"∃ x, P x",existential,witness in a declared domain,Plural counts may add cardinality restrictions,synthetic,unreviewed
+V031,there exists a unique,there exists a unique,∃!,"∃! x, P x",unique existence,one witness satisfying predicate,At most one permits none,synthetic,unreviewed
+V032,there is exactly one,there is exactly one,∃!,"∃! x, P x",unique existence,one witness satisfying predicate,At most one permits none,synthetic,unreviewed
+V033,has a unique solution,has a unique solution,∃!,"∃! x, P x",unique existence,one witness satisfying predicate,At most one permits none,synthetic,unreviewed
+V034,one and only one,one and only one,∃!,"∃! x, P x",unique existence,one witness satisfying predicate,At most one permits none,synthetic,unreviewed
+V035,equals,equals,=,x = y,equality,same type,Distinguish definitions from claims,synthetic,unreviewed
+V036,is equal to,is equal to,=,x = y,equality,same type,Distinguish definitions from claims,synthetic,unreviewed
+V037,coincides with,coincides with,=,x = y,equality,same type,Distinguish definitions from claims,synthetic,unreviewed
+V038,has the same value as,has the same value as,=,x = y,equality,same type,Distinguish definitions from claims,synthetic,unreviewed
+V039,is identical to,is identical to,=,x = y,equality,same type,Distinguish definitions from claims,synthetic,unreviewed
+V040,is unequal to,is unequal to,≠,x ≠ y,inequality,two comparable objects,For lists check pairwise scope,synthetic,unreviewed
+V041,differs from,differs from,≠,x ≠ y,inequality,two comparable objects,For lists check pairwise scope,synthetic,unreviewed
+V042,is distinct from,is distinct from,≠,x ≠ y,inequality,two comparable objects,For lists check pairwise scope,synthetic,unreviewed
+V043,is not equal to,is not equal to,≠,x ≠ y,inequality,two comparable objects,For lists check pairwise scope,synthetic,unreviewed
+V044,does not equal,does not equal,≠,x ≠ y,inequality,two comparable objects,For lists check pairwise scope,synthetic,unreviewed
+V045,is less than,is less than,<,x < y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V046,is strictly smaller than,is strictly smaller than,<,x < y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V047,falls below,falls below,<,x < y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V048,is strictly below,is strictly below,<,x < y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V049,exceeds,exceeds,>,x > y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V050,is greater than,is greater than,>,x > y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V051,is strictly larger than,is strictly larger than,>,x > y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V052,is strictly above,is strictly above,>,x > y,strict inequality,ordered domain,Endpoint excluded,synthetic,unreviewed
+V053,is at most,is at most,≤,x ≤ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V054,is no greater than,is no greater than,≤,x ≤ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V055,does not exceed,does not exceed,≤,x ≤ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V056,is less than or equal to,is less than or equal to,≤,x ≤ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V057,is bounded above by,is bounded above by,≤,x ≤ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V058,is at least,is at least,≥,x ≥ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V059,is no smaller than,is no smaller than,≥,x ≥ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V060,is greater than or equal to,is greater than or equal to,≥,x ≥ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V061,is bounded below by,is bounded below by,≥,x ≥ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V062,is no less than,is no less than,≥,x ≥ y,non-strict inequality,ordered domain,Endpoint included,synthetic,unreviewed
+V063,P implies Q,p implies q,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V064,if P then Q,if p then q,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V065,Q follows from P,q follows from p,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V066,Q whenever P,q whenever p,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V067,P only if Q,p only if q,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V068,Q if P,q if p,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V069,Q provided that P,q provided that p,→,P → Q,implication,P premise and Q conclusion,Preserve direction,synthetic,unreviewed
+V070,Q is necessary for P,q is necessary for p,→,P → Q,necessary and sufficient conditions,P antecedent,Check which condition is required,synthetic,unreviewed
+V071,P is sufficient for Q,p is sufficient for q,→,P → Q,necessary and sufficient conditions,P antecedent,Check which condition is required,synthetic,unreviewed
+V072,P requires Q,p requires q,→,P → Q,necessary and sufficient conditions,P antecedent,Check which condition is required,synthetic,unreviewed
+V073,P suffices for Q,p suffices for q,→,P → Q,necessary and sufficient conditions,P antecedent,Check which condition is required,synthetic,unreviewed
+V074,P is necessary and sufficient for Q,p is necessary and sufficient for q,↔,P ↔ Q,necessary and sufficient conditions,both directions,Both implications required,synthetic,unreviewed
+V075,P is a necessary and sufficient condition for Q,p is a necessary and sufficient condition for q,↔,P ↔ Q,necessary and sufficient conditions,both directions,Both implications required,synthetic,unreviewed
+V076,if and only if,if and only if,↔,P ↔ Q,equivalence,propositions,Check both directions,synthetic,unreviewed
+V077,is equivalent to,is equivalent to,↔,P ↔ Q,equivalence,propositions,Check both directions,synthetic,unreviewed
+V078,holds exactly when,holds exactly when,↔,P ↔ Q,equivalence,propositions,Check both directions,synthetic,unreviewed
+V079,holds precisely when,holds precisely when,↔,P ↔ Q,equivalence,propositions,Check both directions,synthetic,unreviewed
+V080,it is false that,it is false that,¬,¬ P,negation,proposition,Determine negated span,synthetic,unreviewed
+V081,it is not the case that,it is not the case that,¬,¬ P,negation,proposition,Determine negated span,synthetic,unreviewed
+V082,the negation of,the negation of,¬,¬ P,negation,proposition,Determine negated span,synthetic,unreviewed
+V083,does not hold,does not hold,¬,¬ P,negation,proposition,Determine negated span,synthetic,unreviewed
+V084,not,not,¬,¬ P,negation,proposition,Determine negated span,synthetic,unreviewed
+V085,and,and,∧,P ∧ Q,conjunction,two propositions,Noun lists need separate analysis,synthetic,unreviewed
+V086,both P and Q,both p and q,∧,P ∧ Q,conjunction,two propositions,Noun lists need separate analysis,synthetic,unreviewed
+V087,as well as,as well as,∧,P ∧ Q,conjunction,two propositions,Noun lists need separate analysis,synthetic,unreviewed
+V088,but also,but also,∧,P ∧ Q,conjunction,two propositions,Noun lists need separate analysis,synthetic,unreviewed
+V089,together with,together with,∧,P ∧ Q,conjunction,two propositions,Noun lists need separate analysis,synthetic,unreviewed
+V090,or,or,∨,P ∨ Q,disjunction,inclusive alternatives,Both allowed,synthetic,unreviewed
+V091,either P or Q,either p or q,∨,P ∨ Q,disjunction,inclusive alternatives,Both allowed,synthetic,unreviewed
+V092,at least one of P and Q,at least one of p and q,∨,P ∨ Q,disjunction,inclusive alternatives,Both allowed,synthetic,unreviewed
+V093,P or Q or both,p or q or both,∨,P ∨ Q,disjunction,inclusive alternatives,Both allowed,synthetic,unreviewed
+V094,either P or Q,either p or q,⊻,(P ∨ Q) ∧ ¬ (P ∧ Q),disjunction,exclusive alternatives,Exactly one allowed,synthetic,unreviewed
+V095,P or Q but not both,p or q but not both,⊻,(P ∨ Q) ∧ ¬ (P ∧ Q),disjunction,exclusive alternatives,Exactly one allowed,synthetic,unreviewed
+V096,exactly one of P and Q,exactly one of p and q,⊻,(P ∨ Q) ∧ ¬ (P ∧ Q),disjunction,exclusive alternatives,Exactly one allowed,synthetic,unreviewed
+V097,belongs to,belongs to,∈,x ∈ S,membership,element and set,Check element type,synthetic,unreviewed
+V098,is an element of,is an element of,∈,x ∈ S,membership,element and set,Check element type,synthetic,unreviewed
+V099,is a member of,is a member of,∈,x ∈ S,membership,element and set,Check element type,synthetic,unreviewed
+V100,lies in,lies in,∈,x ∈ S,membership,element and set,Check element type,synthetic,unreviewed
+V101,is in,is in,∈,x ∈ S,membership,element and set,Check element type,synthetic,unreviewed
+V102,does not belong to,does not belong to,∉,x ∉ S,membership,element and set,Outside the set,synthetic,unreviewed
+V103,is not a member of,is not a member of,∉,x ∉ S,membership,element and set,Outside the set,synthetic,unreviewed
+V104,lies outside,lies outside,∉,x ∉ S,membership,element and set,Outside the set,synthetic,unreviewed
+V105,is a subset of,is a subset of,⊆,A ⊆ B,subset,sets of same type,Equality permitted,synthetic,unreviewed
+V106,is contained in,is contained in,⊆,A ⊆ B,subset,sets of same type,Equality permitted,synthetic,unreviewed
+V107,is included in,is included in,⊆,A ⊆ B,subset,sets of same type,Equality permitted,synthetic,unreviewed
+V108,is a proper subset of,is a proper subset of,⊂,A ⊂ B,subset,sets of same type,Exclude equality,synthetic,unreviewed
+V109,is strictly contained in,is strictly contained in,⊂,A ⊂ B,subset,sets of same type,Exclude equality,synthetic,unreviewed
+V110,the union of,the union of,∪,A ∪ B,union,sets,Inclusive membership,synthetic,unreviewed
+V111,elements in either set,elements in either set,∪,A ∪ B,union,sets,Inclusive membership,synthetic,unreviewed
+V112,all elements belonging to at least one set,all elements belonging to at least one set,∪,A ∪ B,union,sets,Inclusive membership,synthetic,unreviewed
+V113,the intersection of,the intersection of,∩,A ∩ B,intersection,sets,Both memberships,synthetic,unreviewed
+V114,elements common to,elements common to,∩,A ∩ B,intersection,sets,Both memberships,synthetic,unreviewed
+V115,elements belonging to both sets,elements belonging to both sets,∩,A ∩ B,intersection,sets,Both memberships,synthetic,unreviewed
+V116,the empty set,the empty set,∅,(∅ : Set α),empty set,set type known,Specify ambient type,synthetic,unreviewed
+V117,the set with no elements,the set with no elements,∅,(∅ : Set α),empty set,set type known,Specify ambient type,synthetic,unreviewed
+V118,the null set,the null set,∅,(∅ : Set α),empty set,set type known,Specify ambient type,synthetic,unreviewed
+V119,a function from A to B,a function from a to b,→,α → β,functions,types forming function space,Check domain and codomain,synthetic,unreviewed
+V120,a map from A into B,a map from a into b,→,α → β,functions,types forming function space,Check domain and codomain,synthetic,unreviewed
+V121,a mapping from A to B,a mapping from a to b,→,α → β,functions,types forming function space,Check domain and codomain,synthetic,unreviewed
+V122,the image of x under f,the image of x under f,f(x),f x,functions,function and argument,Avoid implicit multiplication,synthetic,unreviewed
+V123,f evaluated at x,f evaluated at x,f(x),f x,functions,function and argument,Avoid implicit multiplication,synthetic,unreviewed
+V124,the value of f at x,the value of f at x,f(x),f x,functions,function and argument,Avoid implicit multiplication,synthetic,unreviewed
+V125,is injective,is injective,injective,Function.Injective f,functions,function,Check restricted domain,synthetic,unreviewed
+V126,is one-to-one,is one-to-one,injective,Function.Injective f,functions,function,Check restricted domain,synthetic,unreviewed
+V127,maps distinct inputs to distinct outputs,maps distinct inputs to distinct outputs,injective,Function.Injective f,functions,function,Check restricted domain,synthetic,unreviewed
+V128,is onto,is onto,surjective,Function.Surjective f,functions,function,Specify codomain,synthetic,unreviewed
+V129,is surjective,is surjective,surjective,Function.Surjective f,functions,function,Specify codomain,synthetic,unreviewed
+V130,hits every element of the codomain,hits every element of the codomain,surjective,Function.Surjective f,functions,function,Specify codomain,synthetic,unreviewed
+V131,of type,of type,x : α,x : α,domains,type declaration,A subset may require a membership guard,synthetic,unreviewed
+V132,has type,has type,x : α,x : α,domains,type declaration,A subset may require a membership guard,synthetic,unreviewed
+V133,ranges over,ranges over,x : α,x : α,domains,type declaration,A subset may require a membership guard,synthetic,unreviewed
+V134,takes values in,takes values in,x : α,x : α,domains,type declaration,A subset may require a membership guard,synthetic,unreviewed
+V135,natural number,natural number,ℕ,Nat,naturals,counting domain,Confirm whether zero is allowed,synthetic,unreviewed
+V136,natural,natural,ℕ,Nat,naturals,counting domain,Confirm whether zero is allowed,synthetic,unreviewed
+V137,nonnegative integer,nonnegative integer,ℕ,Nat,naturals,counting domain,Confirm whether zero is allowed,synthetic,unreviewed
+V138,whole number,whole number,ℕ,Nat,naturals,counting domain,Confirm whether zero is allowed,synthetic,unreviewed
+V139,integer,integer,ℤ,Int,integers,signed integers,Check sign restrictions,synthetic,unreviewed
+V140,integral value,integral value,ℤ,Int,integers,signed integers,Check sign restrictions,synthetic,unreviewed
+V141,rational integer,rational integer,ℤ,Int,integers,signed integers,Check sign restrictions,synthetic,unreviewed
+V142,rational number,rational number,ℚ,Rat,rationals,exact fractions,Denominator nonzero,synthetic,unreviewed
+V143,rational value,rational value,ℚ,Rat,rationals,exact fractions,Denominator nonzero,synthetic,unreviewed
+V144,ratio of two integers with nonzero denominator,ratio of two integers with nonzero denominator,ℚ,Rat,rationals,exact fractions,Denominator nonzero,synthetic,unreviewed
+V145,real number,real number,ℝ,Real,reals,real scalar,Requires Mathlib,synthetic,unreviewed
+V146,real scalar,real scalar,ℝ,Real,reals,real scalar,Requires Mathlib,synthetic,unreviewed
+V147,real value,real value,ℝ,Real,reals,real scalar,Requires Mathlib,synthetic,unreviewed
+V148,complex number,complex number,ℂ,Complex,complex,complex scalar,No usual linear order,synthetic,unreviewed
+V149,complex scalar,complex scalar,ℂ,Complex,complex,complex scalar,No usual linear order,synthetic,unreviewed
+V150,complex value,complex value,ℂ,Complex,complex,complex scalar,No usual linear order,synthetic,unreviewed
+V151,is positive,is positive,> 0,0 < x,positive,ordered number,Exclude zero,synthetic,unreviewed
+V152,is strictly positive,is strictly positive,> 0,0 < x,positive,ordered number,Exclude zero,synthetic,unreviewed
+V153,is greater than zero,is greater than zero,> 0,0 < x,positive,ordered number,Exclude zero,synthetic,unreviewed
+V154,is above zero,is above zero,> 0,0 < x,positive,ordered number,Exclude zero,synthetic,unreviewed
+V155,is nonnegative,is nonnegative,≥ 0,0 ≤ x,nonnegative,ordered number,Include zero,synthetic,unreviewed
+V156,is not negative,is not negative,≥ 0,0 ≤ x,nonnegative,ordered number,Include zero,synthetic,unreviewed
+V157,is at least zero,is at least zero,≥ 0,0 ≤ x,nonnegative,ordered number,Include zero,synthetic,unreviewed
+V158,is zero or positive,is zero or positive,≥ 0,0 ≤ x,nonnegative,ordered number,Include zero,synthetic,unreviewed
+V159,is negative,is negative,< 0,x < 0,negative,ordered number,Exclude zero,synthetic,unreviewed
+V160,is strictly negative,is strictly negative,< 0,x < 0,negative,ordered number,Exclude zero,synthetic,unreviewed
+V161,is below zero,is below zero,< 0,x < 0,negative,ordered number,Exclude zero,synthetic,unreviewed
+V162,is less than zero,is less than zero,< 0,x < 0,negative,ordered number,Exclude zero,synthetic,unreviewed
+V163,is nonzero,is nonzero,≠ 0,x ≠ 0,nonzero,type with zero,Does not imply positive in general,synthetic,unreviewed
+V164,is different from zero,is different from zero,≠ 0,x ≠ 0,nonzero,type with zero,Does not imply positive in general,synthetic,unreviewed
+V165,does not vanish,does not vanish,≠ 0,x ≠ 0,nonzero,type with zero,Does not imply positive in general,synthetic,unreviewed
+V166,is not zero,is not zero,≠ 0,x ≠ 0,nonzero,type with zero,Does not imply positive in general,synthetic,unreviewed
+V167,a divides b,a divides b,∣,a ∣ b,divisibility,integer or natural arguments,Divisor first,synthetic,unreviewed
+V168,b is divisible by a,b is divisible by a,∣,a ∣ b,divisibility,integer or natural arguments,Divisor first,synthetic,unreviewed
+V169,b is a multiple of a,b is a multiple of a,∣,a ∣ b,divisibility,integer or natural arguments,Divisor first,synthetic,unreviewed
+V170,a is a divisor of b,a is a divisor of b,∣,a ∣ b,divisibility,integer or natural arguments,Divisor first,synthetic,unreviewed
+V171,a is a factor of b,a is a factor of b,∣,a ∣ b,divisibility,integer or natural arguments,Divisor first,synthetic,unreviewed
+V172,is prime,is prime,prime,Nat.Prime p,prime,natural number,Exclude one,synthetic,unreviewed
+V173,is a prime number,is a prime number,prime,Nat.Prime p,prime,natural number,Exclude one,synthetic,unreviewed
+V174,has exactly two positive divisors,has exactly two positive divisors,prime,Nat.Prime p,prime,natural number,Exclude one,synthetic,unreviewed
+V175,is even,is even,2 ∣ n,Even n,parity,integer or natural,Zero is even,synthetic,unreviewed
+V176,is divisible by two,is divisible by two,2 ∣ n,Even n,parity,integer or natural,Zero is even,synthetic,unreviewed
+V177,is a multiple of two,is a multiple of two,2 ∣ n,Even n,parity,integer or natural,Zero is even,synthetic,unreviewed
+V178,is odd,is odd,2 ∤ n,Odd n,parity,integer or natural,Check domain,synthetic,unreviewed
+V179,is not even,is not even,2 ∤ n,Odd n,parity,integer or natural,Check domain,synthetic,unreviewed
+V180,leaves remainder one on division by two,leaves remainder one on division by two,2 ∤ n,Odd n,parity,integer or natural,Check domain,synthetic,unreviewed
+V181,absolute value of,absolute value of,abs(x),abs x,absolute value,ordered ring,For complex numbers consider norm,synthetic,unreviewed
+V182,modulus of,modulus of,abs(x),abs x,absolute value,ordered ring,For complex numbers consider norm,synthetic,unreviewed
+V183,distance from zero,distance from zero,abs(x),abs x,absolute value,ordered ring,For complex numbers consider norm,synthetic,unreviewed
+V184,modulus of,modulus of,mod,x % n,remainder,integer remainder,Check positive divisor and argument order,synthetic,unreviewed
+V185,remainder on division by,remainder on division by,mod,x % n,remainder,integer remainder,Check positive divisor and argument order,synthetic,unreviewed
+V186,modulo,modulo,mod,x % n,remainder,integer remainder,Check positive divisor and argument order,synthetic,unreviewed
+V187,raised to the power of,raised to the power of,xⁿ,x ^ n,powers,natural exponent,Check base and exponent type,synthetic,unreviewed
+V188,to the power of,to the power of,xⁿ,x ^ n,powers,natural exponent,Check base and exponent type,synthetic,unreviewed
+V189,raised to the exponent,raised to the exponent,xⁿ,x ^ n,powers,natural exponent,Check base and exponent type,synthetic,unreviewed
+V190,the square of,the square of,x²,x ^ 2,powers,numeric base,Parenthesize negative bases,synthetic,unreviewed
+V191,squared,squared,x²,x ^ 2,powers,numeric base,Parenthesize negative bases,synthetic,unreviewed
+V192,raised to the second power,raised to the second power,x²,x ^ 2,powers,numeric base,Parenthesize negative bases,synthetic,unreviewed
+V193,square root of,square root of,√x,Real.sqrt x,roots,nonnegative real radicand,Principal root,synthetic,unreviewed
+V194,principal square root of,principal square root of,√x,Real.sqrt x,roots,nonnegative real radicand,Principal root,synthetic,unreviewed
+V195,nonnegative square root of,nonnegative square root of,√x,Real.sqrt x,roots,nonnegative real radicand,Principal root,synthetic,unreviewed
+V196,sum over,sum over,∑,"∑ i ∈ s, f i",summations,finite index set,Check bounds,synthetic,unreviewed
+V197,sum of all terms indexed by,sum of all terms indexed by,∑,"∑ i ∈ s, f i",summations,finite index set,Check bounds,synthetic,unreviewed
+V198,total obtained by adding,total obtained by adding,∑,"∑ i ∈ s, f i",summations,finite index set,Check bounds,synthetic,unreviewed
+V199,product over,product over,∏,"∏ i ∈ s, f i",products,finite index set,Empty product is one,synthetic,unreviewed
+V200,product of all terms indexed by,product of all terms indexed by,∏,"∏ i ∈ s, f i",products,finite index set,Empty product is one,synthetic,unreviewed
+V201,result of multiplying all terms,result of multiplying all terms,∏,"∏ i ∈ s, f i",products,finite index set,Empty product is one,synthetic,unreviewed
+V202,the nth term,the nth term,aₙ,a n,sequences,indexed sequence,Check starting index,synthetic,unreviewed
+V203,the term at index n,the term at index n,aₙ,a n,sequences,indexed sequence,Check starting index,synthetic,unreviewed
+V204,the nth entry,the nth entry,aₙ,a n,sequences,indexed sequence,Check starting index,synthetic,unreviewed
+V205,the value of the sequence at n,the value of the sequence at n,aₙ,a n,sequences,indexed sequence,Check starting index,synthetic,unreviewed
+V206,converges to,converges to,→ L,Filter.Tendsto a Filter.atTop (nhds L),limits,sequence with topology and n tending to infinity,Determine approach filter,synthetic,unreviewed
+V207,tends to,tends to,→ L,Filter.Tendsto a Filter.atTop (nhds L),limits,sequence with topology and n tending to infinity,Determine approach filter,synthetic,unreviewed
+V208,has limit,has limit,→ L,Filter.Tendsto a Filter.atTop (nhds L),limits,sequence with topology and n tending to infinity,Determine approach filter,synthetic,unreviewed
+V209,approaches,approaches,→ L,Filter.Tendsto a Filter.atTop (nhds L),limits,sequence with topology and n tending to infinity,Determine approach filter,synthetic,unreviewed
+V210,the maximum of,the maximum of,max,max x y,extrema,linear order on two values,Ties allowed,synthetic,unreviewed
+V211,the larger of,the larger of,max,max x y,extrema,linear order on two values,Ties allowed,synthetic,unreviewed
+V212,the greater of,the greater of,max,max x y,extrema,linear order on two values,Ties allowed,synthetic,unreviewed
+V213,the minimum of,the minimum of,min,min x y,extrema,linear order on two values,Ties allowed,synthetic,unreviewed
+V214,the smaller of,the smaller of,min,min x y,extrema,linear order on two values,Ties allowed,synthetic,unreviewed
+V215,the lesser of,the lesser of,min,min x y,extrema,linear order on two values,Ties allowed,synthetic,unreviewed

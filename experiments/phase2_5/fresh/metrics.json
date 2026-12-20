@@ -1,0 +1,345 @@
+{
+  "total": {
+    "stage1": {
+      "total": 76,
+      "status": {
+        "translated": 20,
+        "clarify": 3,
+        "unsupported": 53
+      },
+      "scorable": 40,
+      "outcome": {
+        "match": 20,
+        "no_output": 20
+      },
+      "quantifiers": 20,
+      "domains": 20,
+      "task_agreement": 40,
+      "tasks": 40,
+      "routing": {
+        "needed": 24,
+        "right_topic": 2,
+        "requested": 3,
+        "clear": 52,
+        "false_alarms": 1,
+        "wrong_topic": 0,
+        "missed": 22
+      },
+      "lexical": {
+        "needed": 24,
+        "right_topic": 18,
+        "requested": 38,
+        "clear": 52,
+        "false_alarms": 16,
+        "wrong_topic": 4,
+        "missed": 2
+      },
+      "mean_us": 259.5
+    },
+    "stage25": {
+      "total": 76,
+      "status": {
+        "translated": 34,
+        "unsupported": 19,
+        "clarify": 23
+      },
+      "scorable": 40,
+      "outcome": {
+        "match": 34,
+        "no_output": 6
+      },
+      "quantifiers": 34,
+      "domains": 34,
+      "task_agreement": 40,
+      "tasks": 40,
+      "routing": {
+        "needed": 24,
+        "right_topic": 23,
+        "requested": 23,
+        "clear": 52,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 1
+      },
+      "lexical": {
+        "needed": 24,
+        "right_topic": 18,
+        "requested": 38,
+        "clear": 52,
+        "false_alarms": 16,
+        "wrong_topic": 4,
+        "missed": 2
+      },
+      "mean_us": 439.02
+    }
+  },
+  "clear_controls": {
+    "stage1": {
+      "total": 12,
+      "status": {
+        "unsupported": 12
+      },
+      "scorable": 0,
+      "outcome": {},
+      "quantifiers": 0,
+      "domains": 0,
+      "task_agreement": 0,
+      "tasks": 0,
+      "routing": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 0,
+        "clear": 12,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "lexical": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 12,
+        "clear": 12,
+        "false_alarms": 12,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "mean_us": 196.38
+    },
+    "stage25": {
+      "total": 12,
+      "status": {
+        "unsupported": 12
+      },
+      "scorable": 0,
+      "outcome": {},
+      "quantifiers": 0,
+      "domains": 0,
+      "task_agreement": 0,
+      "tasks": 0,
+      "routing": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 0,
+        "clear": 12,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "lexical": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 12,
+        "clear": 12,
+        "false_alarms": 12,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "mean_us": 440.38
+    }
+  },
+  "direct": {
+    "stage1": {
+      "total": 20,
+      "status": {
+        "translated": 20
+      },
+      "scorable": 20,
+      "outcome": {
+        "match": 20
+      },
+      "quantifiers": 20,
+      "domains": 20,
+      "task_agreement": 20,
+      "tasks": 20,
+      "routing": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 0,
+        "clear": 20,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "lexical": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 3,
+        "clear": 20,
+        "false_alarms": 3,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "mean_us": 371.79
+    },
+    "stage25": {
+      "total": 20,
+      "status": {
+        "translated": 20
+      },
+      "scorable": 20,
+      "outcome": {
+        "match": 20
+      },
+      "quantifiers": 20,
+      "domains": 20,
+      "task_agreement": 20,
+      "tasks": 20,
+      "routing": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 0,
+        "clear": 20,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "lexical": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 3,
+        "clear": 20,
+        "false_alarms": 3,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "mean_us": 668.83
+    }
+  },
+  "needs_context": {
+    "stage1": {
+      "total": 24,
+      "status": {
+        "unsupported": 22,
+        "clarify": 2
+      },
+      "scorable": 0,
+      "outcome": {},
+      "quantifiers": 0,
+      "domains": 0,
+      "task_agreement": 0,
+      "tasks": 0,
+      "routing": {
+        "needed": 24,
+        "right_topic": 2,
+        "requested": 2,
+        "clear": 0,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 22
+      },
+      "lexical": {
+        "needed": 24,
+        "right_topic": 18,
+        "requested": 22,
+        "clear": 0,
+        "false_alarms": 0,
+        "wrong_topic": 4,
+        "missed": 2
+      },
+      "mean_us": 226.74
+    },
+    "stage25": {
+      "total": 24,
+      "status": {
+        "clarify": 23,
+        "unsupported": 1
+      },
+      "scorable": 0,
+      "outcome": {},
+      "quantifiers": 0,
+      "domains": 0,
+      "task_agreement": 0,
+      "tasks": 0,
+      "routing": {
+        "needed": 24,
+        "right_topic": 23,
+        "requested": 23,
+        "clear": 0,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 1
+      },
+      "lexical": {
+        "needed": 24,
+        "right_topic": 18,
+        "requested": 22,
+        "clear": 0,
+        "false_alarms": 0,
+        "wrong_topic": 4,
+        "missed": 2
+      },
+      "mean_us": 61.9
+    }
+  },
+  "verbal": {
+    "stage1": {
+      "total": 20,
+      "status": {
+        "clarify": 1,
+        "unsupported": 19
+      },
+      "scorable": 20,
+      "outcome": {
+        "no_output": 20
+      },
+      "quantifiers": 0,
+      "domains": 0,
+      "task_agreement": 20,
+      "tasks": 20,
+      "routing": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 1,
+        "clear": 20,
+        "false_alarms": 1,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "lexical": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 1,
+        "clear": 20,
+        "false_alarms": 1,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "mean_us": 224.4
+    },
+    "stage25": {
+      "total": 20,
+      "status": {
+        "translated": 14,
+        "unsupported": 6
+      },
+      "scorable": 20,
+      "outcome": {
+        "match": 14,
+        "no_output": 6
+      },
+      "quantifiers": 14,
+      "domains": 14,
+      "task_agreement": 20,
+      "tasks": 20,
+      "routing": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 0,
+        "clear": 20,
+        "false_alarms": 0,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "lexical": {
+        "needed": 0,
+        "right_topic": 0,
+        "requested": 1,
+        "clear": 20,
+        "false_alarms": 1,
+        "wrong_topic": 0,
+        "missed": 0
+      },
+      "mean_us": 660.93
+    }
+  }
+}

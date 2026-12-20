@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "T01d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "j",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "j",
+          11
+        ],
+        [
+          ">",
+          "j",
+          8
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T01v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "j",
+      "Int",
+      [
+        "if",
+        [
+          ">",
+          "j",
+          11
+        ],
+        [
+          ">",
+          "j",
+          8
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T02d",
+    "group": "direct",
+    "tree": [
+      "some",
+      "r",
+      "Rat",
+      [
+        "and",
+        [
+          "≥",
+          "r",
+          5
+        ],
+        [
+          "≤",
+          "r",
+          12
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T02v",
+    "group": "verbal",
+    "tree": [
+      "some",
+      "r",
+      "Rat",
+      [
+        "and",
+        [
+          "≥",
+          "r",
+          5
+        ],
+        [
+          "≤",
+          "r",
+          12
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T03d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "r",
+      "Real",
+      [
+        "if",
+        [
+          "<",
+          "r",
+          0
+        ],
+        [
+          ">",
+          [
+            "^",
+            "r",
+            2
+          ],
+          2
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T03v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "r",
+      "Real",
+      [
+        "if",
+        [
+          "<",
+          "r",
+          0
+        ],
+        [
+          ">",
+          [
+            "^",
+            "r",
+            2
+          ],
+          2
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T04d",
+    "group": "direct",
+    "tree": [
+      "some",
+      "t",
+      "Int",
+      [
+        "all",
+        "n",
+        "Int",
+        [
+          "<",
+          "n",
+          [
+            "+",
+            "t",
+            6
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T04v",
+    "group": "verbal",
+    "tree": [
+      "some",
+      "t",
+      "Int",
+      [
+        "all",
+        "n",
+        "Int",
+        [
+          "<",
+          "n",
+          [
+            "+",
+            "t",
+            6
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T05d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "some",
+        "p",
+        "Rat",
+        [
+          "=",
+          "p",
+          [
+            "+",
+            "q",
+            7
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T05v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "some",
+        "p",
+        "Rat",
+        [
+          "=",
+          "p",
+          [
+            "+",
+            "q",
+            7
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T06d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "m",
+      "Int",
+      [
+        "or",
+        [
+          "<",
+          "m",
+          5
+        ],
+        [
+          "≥",
+          "m",
+          13
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T06v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "m",
+      "Int",
+      [
+        "or",
+        [
+          "<",
+          "m",
+          5
+        ],
+        [
+          "≥",
+          "m",
+          13
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T07d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "all",
+        "r",
+        "Rat",
+        [
+          "some",
+          "s",
+          "Rat",
+          [
+            "and",
+            [
+              "≤",
+              "s",
+              "q"
+            ],
+            [
+              "≤",
+              "s",
+              "r"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T07v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "q",
+      "Rat",
+      [
+        "all",
+        "r",
+        "Rat",
+        [
+          "some",
+          "s",
+          "Rat",
+          [
+            "and",
+            [
+              "≤",
+              "s",
+              "q"
+            ],
+            [
+              "≤",
+              "s",
+              "r"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T08d",
+    "group": "direct",
+    "tree": [
+      "unique",
+      "x",
+      "Real",
+      [
+        "=",
+        [
+          "*",
+          3,
+          "x"
+        ],
+        18
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T08v",
+    "group": "verbal",
+    "tree": [
+      "unique",
+      "x",
+      "Real",
+      [
+        "=",
+        [
+          "*",
+          3,
+          "x"
+        ],
+        18
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T09d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "u",
+      "Int",
+      [
+        "≥",
+        [
+          "^",
+          "u",
+          3
+        ],
+        "u"
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T09v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "u",
+      "Int",
+      [
+        "≥",
+        [
+          "^",
+          "u",
+          3
+        ],
+        "u"
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T10d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          13
+        ],
+        [
+          "≠",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T10v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "n",
+      "Nat",
+      [
+        "if",
+        [
+          ">",
+          "n",
+          13
+        ],
+        [
+          "≠",
+          [
+            "apply",
+            "a",
+            "n"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T11d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "if",
+        [
+          "≥",
+          [
+            "+",
+            "x",
+            4
+          ],
+          7
+        ],
+        [
+          "≥",
+          "x",
+          3
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T11v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "if",
+        [
+          "≥",
+          [
+            "+",
+            "x",
+            4
+          ],
+          7
+        ],
+        [
+          "≥",
+          "x",
+          3
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T12d",
+    "group": "direct",
+    "tree": [
+      "solutions",
+      "k",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "k",
+          3
+        ],
+        [
+          "<",
+          "k",
+          11
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "solutions"
+  },
+  {
+    "id": "T12v",
+    "group": "verbal",
+    "tree": [
+      "solutions",
+      "k",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "k",
+          3
+        ],
+        [
+          "<",
+          "k",
+          11
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "solutions"
+  },
+  {
+    "id": "T13d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "z",
+      "Int",
+      [
+        "≥",
+        [
+          "*",
+          "z",
+          "z"
+        ],
+        0
+      ]
+    ],
+    "topic": "clear",
+    "task": "proof"
+  },
+  {
+    "id": "T13v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "z",
+      "Int",
+      [
+        "≥",
+        [
+          "*",
+          "z",
+          "z"
+        ],
+        0
+      ]
+    ],
+    "topic": "clear",
+    "task": "proof"
+  },
+  {
+    "id": "T14d",
+    "group": "direct",
+    "tree": [
+      "some",
+      "n",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "n",
+          0
+        ],
+        [
+          "=",
+          [
+            "+",
+            "n",
+            2
+          ],
+          14
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "witness"
+  },
+  {
+    "id": "T14v",
+    "group": "verbal",
+    "tree": [
+      "some",
+      "n",
+      "Int",
+      [
+        "and",
+        [
+          ">",
+          "n",
+          0
+        ],
+        [
+          "=",
+          [
+            "+",
+            "n",
+            2
+          ],
+          14
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "witness"
+  },
+  {
+    "id": "T15d",
+    "group": "direct",
+    "tree": [
+      "some",
+      "b",
+      "Int",
+      [
+        "all",
+        "r",
+        "Int",
+        [
+          "≥",
+          "b",
+          [
+            "+",
+            "r",
+            1
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "decision"
+  },
+  {
+    "id": "T15v",
+    "group": "verbal",
+    "tree": [
+      "some",
+      "b",
+      "Int",
+      [
+        "all",
+        "r",
+        "Int",
+        [
+          "≥",
+          "b",
+          [
+            "+",
+            "r",
+            1
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "decision"
+  },
+  {
+    "id": "T16d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "r",
+      "Rat",
+      [
+        "xor",
+        [
+          "≤",
+          "r",
+          2
+        ],
+        [
+          "≥",
+          "r",
+          9
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T16v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "r",
+      "Rat",
+      [
+        "xor",
+        [
+          "≤",
+          "r",
+          2
+        ],
+        [
+          "≥",
+          "r",
+          9
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T17d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "r",
+      "Int",
+      [
+        "iff",
+        [
+          "=",
+          "r",
+          0
+        ],
+        [
+          "=",
+          [
+            "*",
+            "r",
+            "r"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T17v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "r",
+      "Int",
+      [
+        "iff",
+        [
+          "=",
+          "r",
+          0
+        ],
+        [
+          "=",
+          [
+            "*",
+            "r",
+            "r"
+          ],
+          0
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T18d",
+    "group": "direct",
+    "tree": [
+      "some",
+      "x",
+      "Real",
+      [
+        "and",
+        [
+          ">",
+          "x",
+          8
+        ],
+        [
+          "<",
+          [
+            "^",
+            "x",
+            2
+          ],
+          100
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T18v",
+    "group": "verbal",
+    "tree": [
+      "some",
+      "x",
+      "Real",
+      [
+        "and",
+        [
+          ">",
+          "x",
+          8
+        ],
+        [
+          "<",
+          [
+            "^",
+            "x",
+            2
+          ],
+          100
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T19d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "all",
+        "y",
+        "Real",
+        [
+          "=",
+          [
+            "+",
+            "x",
+            "y"
+          ],
+          [
+            "+",
+            "y",
+            "x"
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T19v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "x",
+      "Real",
+      [
+        "all",
+        "y",
+        "Real",
+        [
+          "=",
+          [
+            "+",
+            "x",
+            "y"
+          ],
+          [
+            "+",
+            "y",
+            "x"
+          ]
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T20d",
+    "group": "direct",
+    "tree": [
+      "all",
+      "n",
+      "Int",
+      [
+        "if",
+        [
+          "≠",
+          "n",
+          0
+        ],
+        [
+          "≥",
+          [
+            "^",
+            "n",
+            2
+          ],
+          1
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "T20v",
+    "group": "verbal",
+    "tree": [
+      "all",
+      "n",
+      "Int",
+      [
+        "if",
+        [
+          "≠",
+          "n",
+          0
+        ],
+        [
+          "≥",
+          [
+            "^",
+            "n",
+            2
+          ],
+          1
+        ]
+      ]
+    ],
+    "topic": "clear",
+    "task": "proposition"
+  },
+  {
+    "id": "Q1",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "sequence_start",
+    "task": ""
+  },
+  {
+    "id": "Q2",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "sequence_start",
+    "task": ""
+  },
+  {
+    "id": "Q3",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "natural_start",
+    "task": ""
+  },
+  {
+    "id": "Q4",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "natural_start",
+    "task": ""
+  },
+  {
+    "id": "Q5",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "default_domain",
+    "task": ""
+  },
+  {
+    "id": "Q6",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "default_domain",
+    "task": ""
+  },
+  {
+    "id": "Q7",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "angle_unit",
+    "task": ""
+  },
+  {
+    "id": "Q8",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "angle_unit",
+    "task": ""
+  },
+  {
+    "id": "Q9",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "log_base",
+    "task": ""
+  },
+  {
+    "id": "Q10",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "log_base",
+    "task": ""
+  },
+  {
+    "id": "Q11",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "increasing",
+    "task": ""
+  },
+  {
+    "id": "Q12",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "increasing",
+    "task": ""
+  },
+  {
+    "id": "Q13",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "parallel_edges",
+    "task": ""
+  },
+  {
+    "id": "Q14",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "parallel_edges",
+    "task": ""
+  },
+  {
+    "id": "Q15",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "division",
+    "task": ""
+  },
+  {
+    "id": "Q16",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "division",
+    "task": ""
+  },
+  {
+    "id": "Q17",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "dependency",
+    "task": ""
+  },
+  {
+    "id": "Q18",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "dependency",
+    "task": ""
+  },
+  {
+    "id": "Q19",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "endpoints",
+    "task": ""
+  },
+  {
+    "id": "Q20",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "endpoints",
+    "task": ""
+  },
+  {
+    "id": "Q21",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "grouping",
+    "task": ""
+  },
+  {
+    "id": "Q22",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "negation",
+    "task": ""
+  },
+  {
+    "id": "Q23",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "alternatives",
+    "task": ""
+  },
+  {
+    "id": "Q24",
+    "group": "needs_context",
+    "tree": null,
+    "topic": "alternatives",
+    "task": ""
+  },
+  {
+    "id": "U1",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U2",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U3",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U4",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U5",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U6",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U7",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U8",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U9",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U10",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U11",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  },
+  {
+    "id": "U12",
+    "group": "clear_controls",
+    "tree": null,
+    "topic": "clear",
+    "task": ""
+  }
+]

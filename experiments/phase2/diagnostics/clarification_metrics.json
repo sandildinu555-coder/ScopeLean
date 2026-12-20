@@ -1,0 +1,52 @@
+{
+  "missing_context": {
+    "legacy": {
+      "total": 36,
+      "statuses": {
+        "review": 36
+      },
+      "questions": 35
+    },
+    "current": {
+      "total": 36,
+      "statuses": {
+        "unsupported": 36
+      },
+      "questions": 0
+    }
+  },
+  "ambiguity": {
+    "legacy": {
+      "total": 10,
+      "statuses": {
+        "review": 10
+      },
+      "questions": 9
+    },
+    "current": {
+      "total": 10,
+      "statuses": {
+        "unsupported": 9,
+        "clarify": 1
+      },
+      "questions": 1
+    }
+  },
+  "unsupported_syntax": {
+    "legacy": {
+      "total": 4,
+      "statuses": {
+        "review": 4
+      },
+      "questions": 4
+    },
+    "current": {
+      "total": 4,
+      "statuses": {
+        "translated": 1,
+        "unsupported": 3
+      },
+      "questions": 0
+    }
+  }
+}

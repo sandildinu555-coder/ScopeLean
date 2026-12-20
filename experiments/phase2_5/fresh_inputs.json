@@ -1,0 +1,398 @@
+[
+  {
+    "id": "T01d",
+    "text": "For every integer j, if j > 11, then j > 8.",
+    "context": {}
+  },
+  {
+    "id": "T01v",
+    "text": "Each integer j above eleven must exceed eight.",
+    "context": {}
+  },
+  {
+    "id": "T02d",
+    "text": "There exists a rational number r such that r ≥ 5 and r ≤ 12.",
+    "context": {}
+  },
+  {
+    "id": "T02v",
+    "text": "The closed interval [5, 12] contains a rational number.",
+    "context": {}
+  },
+  {
+    "id": "T03d",
+    "text": "For every real r, if r < 0, then r² > 2.",
+    "context": {}
+  },
+  {
+    "id": "T03v",
+    "text": "The square of any negative real exceeds two.",
+    "context": {}
+  },
+  {
+    "id": "T04d",
+    "text": "There exists an integer t such that for all integers n, n < t + 6.",
+    "context": {}
+  },
+  {
+    "id": "T04v",
+    "text": "A fixed integer t can be chosen so that each integer n is strictly below t plus six.",
+    "context": {}
+  },
+  {
+    "id": "T05d",
+    "text": "For all rational numbers q, there exists a rational number p such that p = q + 7.",
+    "context": {}
+  },
+  {
+    "id": "T05v",
+    "text": "Any rational has a rational seven greater than itself.",
+    "context": {}
+  },
+  {
+    "id": "T06d",
+    "text": "For every integer m, m < 5 or m ≥ 13.",
+    "context": {}
+  },
+  {
+    "id": "T06v",
+    "text": "Every integer is less than five or at least thirteen.",
+    "context": {}
+  },
+  {
+    "id": "T07d",
+    "text": "For each rational q, for each rational r, some rational s, s ≤ q and s ≤ r.",
+    "context": {}
+  },
+  {
+    "id": "T07v",
+    "text": "Each pair of rationals has a common lower bound in the rationals.",
+    "context": {}
+  },
+  {
+    "id": "T08d",
+    "text": "There exists exactly one real number x such that 3 * x = 18.",
+    "context": {}
+  },
+  {
+    "id": "T08v",
+    "text": "The equation three times z equals eighteen has a unique real solution.",
+    "context": {}
+  },
+  {
+    "id": "T09d",
+    "text": "For every integer u, u ^ 3 ≥ u.",
+    "context": {}
+  },
+  {
+    "id": "T09v",
+    "text": "For every u in the integers, u cubed is no smaller than u.",
+    "context": {}
+  },
+  {
+    "id": "T10d",
+    "text": "For every natural n > 13, a(n) ≠ 0.",
+    "context": {
+      "sequence_domain": "Rat",
+      "sequence_start": 0,
+      "natural_start": 0
+    }
+  },
+  {
+    "id": "T10v",
+    "text": "From index fourteen onward, every entry of a is nonzero.",
+    "context": {
+      "sequence_domain": "Rat",
+      "sequence_start": 0,
+      "natural_start": 0
+    }
+  },
+  {
+    "id": "T11d",
+    "text": "For each real x, x + 4 ≥ 7 only if x ≥ 3.",
+    "context": {}
+  },
+  {
+    "id": "T11v",
+    "text": "For a real number t, being at least three is necessary for t plus four to reach or exceed seven.",
+    "context": {}
+  },
+  {
+    "id": "T12d",
+    "text": "Find all integers k such that k > 3 and k < 11.",
+    "context": {}
+  },
+  {
+    "id": "T12v",
+    "text": "Determine all integers strictly between three and eleven.",
+    "context": {}
+  },
+  {
+    "id": "T13d",
+    "text": "Show that for every integer z, z * z ≥ 0.",
+    "context": {}
+  },
+  {
+    "id": "T13v",
+    "text": "Prove that for any integer z, the product of z and z is never negative.",
+    "context": {}
+  },
+  {
+    "id": "T14d",
+    "text": "Find a positive integer n such that n + 2 = 14.",
+    "context": {}
+  },
+  {
+    "id": "T14v",
+    "text": "Give a positive integer whose sum with two equals fourteen.",
+    "context": {}
+  },
+  {
+    "id": "T15d",
+    "text": "Decide whether there exists an integer b such that for every integer r, b ≥ r + 1.",
+    "context": {}
+  },
+  {
+    "id": "T15v",
+    "text": "Can a single integer dominate the successor of every integer, allowing equality?",
+    "context": {}
+  },
+  {
+    "id": "T16d",
+    "text": "For every rational r, r ≤ 2 or r ≥ 9, but not both.",
+    "context": {}
+  },
+  {
+    "id": "T16v",
+    "text": "Every rational t satisfies exactly one of the conditions t is at most two and t is at least nine.",
+    "context": {}
+  },
+  {
+    "id": "T17d",
+    "text": "For every integer r, r = 0 if and only if r * r = 0.",
+    "context": {}
+  },
+  {
+    "id": "T17v",
+    "text": "An integer is zero precisely when its product with itself vanishes.",
+    "context": {}
+  },
+  {
+    "id": "T18d",
+    "text": "There exists a real x such that x > 8 and x² < 100.",
+    "context": {}
+  },
+  {
+    "id": "T18v",
+    "text": "Some real greater than eight has square below one hundred.",
+    "context": {}
+  },
+  {
+    "id": "T19d",
+    "text": "For all real x, for all real y, x + y = y + x.",
+    "context": {}
+  },
+  {
+    "id": "T19v",
+    "text": "The sum of two real numbers is independent of the order of the summands.",
+    "context": {}
+  },
+  {
+    "id": "T20d",
+    "text": "For each integer n, if n ≠ 0, then n² ≥ 1.",
+    "context": {}
+  },
+  {
+    "id": "T20v",
+    "text": "Every nonzero integer squared is at least one.",
+    "context": {}
+  },
+  {
+    "id": "Q1",
+    "text": "All entries of a are at least two.",
+    "context": {
+      "sequence_domain": "Int"
+    }
+  },
+  {
+    "id": "Q2",
+    "text": "Does the sequence b contain a negative term?",
+    "context": {}
+  },
+  {
+    "id": "Q3",
+    "text": "Is there a natural number smaller than one?",
+    "context": {}
+  },
+  {
+    "id": "Q4",
+    "text": "Does every natural have a strictly smaller natural?",
+    "context": {}
+  },
+  {
+    "id": "Q5",
+    "text": "Solve t² + 9 = 0.",
+    "context": {}
+  },
+  {
+    "id": "Q6",
+    "text": "How many roots does z² + z + 2 have?",
+    "context": {}
+  },
+  {
+    "id": "Q7",
+    "text": "Calculate the sine of 30.",
+    "context": {}
+  },
+  {
+    "id": "Q8",
+    "text": "Is cos(120) positive?",
+    "context": {}
+  },
+  {
+    "id": "Q9",
+    "text": "Is log 16 larger than three?",
+    "context": {}
+  },
+  {
+    "id": "Q10",
+    "text": "Find the logarithm of 81.",
+    "context": {}
+  },
+  {
+    "id": "Q11",
+    "text": "Is 2, 3, 3, 5 an increasing list?",
+    "context": {}
+  },
+  {
+    "id": "Q12",
+    "text": "Is the constant function on the reals increasing?",
+    "context": {}
+  },
+  {
+    "id": "Q13",
+    "text": "Can a graph on four vertices have eight edges?",
+    "context": {}
+  },
+  {
+    "id": "Q14",
+    "text": "What is the largest possible degree of a vertex in a graph on five vertices?",
+    "context": {}
+  },
+  {
+    "id": "Q15",
+    "text": "For arbitrary real t, simplify t divided by t.",
+    "context": {}
+  },
+  {
+    "id": "Q16",
+    "text": "Evaluate (r + 1)/r at r = 0 using the textbook convention.",
+    "context": {}
+  },
+  {
+    "id": "Q17",
+    "text": "A reviewer is assigned to each manuscript.",
+    "context": {}
+  },
+  {
+    "id": "Q18",
+    "text": "An integer b works for every integer m, b > m.",
+    "context": {}
+  },
+  {
+    "id": "Q19",
+    "text": "Find a real number z between four and eight.",
+    "context": {}
+  },
+  {
+    "id": "Q20",
+    "text": "How many integers are between 12 and 20?",
+    "context": {}
+  },
+  {
+    "id": "Q21",
+    "text": "What is twice a number plus five?",
+    "context": {}
+  },
+  {
+    "id": "Q22",
+    "text": "All the listed integers are not odd.",
+    "context": {}
+  },
+  {
+    "id": "Q23",
+    "text": "Pick a blue or circular token.",
+    "context": {}
+  },
+  {
+    "id": "Q24",
+    "text": "Choose an apple or a pear for lunch.",
+    "context": {}
+  },
+  {
+    "id": "U1",
+    "text": "Calculate the sine of 30 degrees.",
+    "context": {}
+  },
+  {
+    "id": "U2",
+    "text": "Find the logarithm of 81 to base 3.",
+    "context": {}
+  },
+  {
+    "id": "U3",
+    "text": "Can a simple graph on four vertices have eight edges?",
+    "context": {}
+  },
+  {
+    "id": "U4",
+    "text": "Is the sequence of squares of positive integers strictly increasing from index one?",
+    "context": {}
+  },
+  {
+    "id": "U5",
+    "text": "For nonzero real t, compute the reciprocal of t.",
+    "context": {}
+  },
+  {
+    "id": "U6",
+    "text": "How many complex roots does z² + z + 2 have?",
+    "context": {}
+  },
+  {
+    "id": "U7",
+    "text": "Evaluate tan(60).",
+    "context": {
+      "angle_unit": "degrees"
+    }
+  },
+  {
+    "id": "U8",
+    "text": "Compute log 32.",
+    "context": {
+      "log_base": "2"
+    }
+  },
+  {
+    "id": "U9",
+    "text": "Is the list 2, 5, 5, 7 increasing?",
+    "context": {
+      "increasing": "weak"
+    }
+  },
+  {
+    "id": "U10",
+    "text": "Determine whether the number 97 is prime.",
+    "context": {}
+  },
+  {
+    "id": "U11",
+    "text": "Differentiate the real function f(x) = x³.",
+    "context": {}
+  },
+  {
+    "id": "U12",
+    "text": "Find the area of a circle of radius four.",
+    "context": {}
+  }
+]

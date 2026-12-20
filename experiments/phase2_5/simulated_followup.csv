@@ -1,0 +1,41 @@
+﻿id,english,topic,answer,status,math,remaining_issue
+Q1,All entries of a are at least two.,sequence_start,0,translated,"∀ n ∈ ℕ, (a(n) ≥ 2)",
+Q1,All entries of a are at least two.,sequence_start,1,translated,"∀ n ∈ ℕ, ((n > 0) → (a(n) ≥ 2))",
+Q2,Does the sequence b contain a negative term?,sequence_start,0,unsupported,,Expected a comparison or a supported sign predicate.
+Q2,Does the sequence b contain a negative term?,sequence_start,1,unsupported,,Expected a comparison or a supported sign predicate.
+Q3,Is there a natural number smaller than one?,natural_start,0,unsupported,,"Expected a domain followed by one variable, for example ‘real number x’."
+Q3,Is there a natural number smaller than one?,natural_start,1,unsupported,,"Expected a domain followed by one variable, for example ‘real number x’."
+Q4,Does every natural have a strictly smaller natural?,natural_start,0,unsupported,,Expected a comparison or a supported sign predicate.
+Q4,Does every natural have a strictly smaller natural?,natural_start,1,unsupported,,Expected a comparison or a supported sign predicate.
+Q5,Solve t² + 9 = 0.,default_domain,Real,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q5,Solve t² + 9 = 0.,default_domain,Rat,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q7,Calculate the sine of 30.,angle_unit,degrees,unsupported,,Expected a comparison or a supported sign predicate.
+Q7,Calculate the sine of 30.,angle_unit,radians,unsupported,,Expected a comparison or a supported sign predicate.
+Q8,Is cos(120) positive?,angle_unit,degrees,unsupported,,A numeric operand is missing.
+Q8,Is cos(120) positive?,angle_unit,radians,unsupported,,A numeric operand is missing.
+Q9,Is log 16 larger than three?,log_base,e,unsupported,,A numeric operand is missing.
+Q9,Is log 16 larger than three?,log_base,2,unsupported,,A numeric operand is missing.
+Q9,Is log 16 larger than three?,log_base,10,unsupported,,A numeric operand is missing.
+Q10,Find the logarithm of 81.,log_base,e,unsupported,,"Expected a domain followed by one variable, for example ‘real number x’."
+Q10,Find the logarithm of 81.,log_base,2,unsupported,,"Expected a domain followed by one variable, for example ‘real number x’."
+Q10,Find the logarithm of 81.,log_base,10,unsupported,,"Expected a domain followed by one variable, for example ‘real number x’."
+Q11,"Is 2, 3, 3, 5 an increasing list?",increasing,strict,unsupported,,A numeric operand is missing.
+Q11,"Is 2, 3, 3, 5 an increasing list?",increasing,weak,unsupported,,A numeric operand is missing.
+Q12,Is the constant function on the reals increasing?,increasing,strict,unsupported,,A numeric operand is missing.
+Q12,Is the constant function on the reals increasing?,increasing,weak,unsupported,,A numeric operand is missing.
+Q13,Can a graph on four vertices have eight edges?,parallel_edges,allowed,unsupported,,Expected a comparison or a supported sign predicate.
+Q13,Can a graph on four vertices have eight edges?,parallel_edges,forbidden,unsupported,,Expected a comparison or a supported sign predicate.
+Q14,What is the largest possible degree of a vertex in a graph on five vertices?,parallel_edges,allowed,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q14,What is the largest possible degree of a vertex in a graph on five vertices?,parallel_edges,forbidden,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q15,"For arbitrary real t, simplify t divided by t.",division,partial,unsupported,,Expected a comparison or a supported sign predicate.
+Q15,"For arbitrary real t, simplify t divided by t.",division,total,unsupported,,Expected a comparison or a supported sign predicate.
+Q16,Evaluate (r + 1)/r at r = 0 using the textbook convention.,division,partial,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q16,Evaluate (r + 1)/r at r = 0 using the textbook convention.,division,total,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q17,A reviewer is assigned to each manuscript.,dependency,uniform,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q17,A reviewer is assigned to each manuscript.,dependency,per_input,unsupported,,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power."
+Q18,"An integer b works for every integer m, b > m.",dependency,uniform,translated,"∃ b ∈ ℤ, ∀ m ∈ ℤ, (b > m)",
+Q18,"An integer b works for every integer m, b > m.",dependency,per_input,translated,"∀ m ∈ ℤ, ∃ b ∈ ℤ, (b > m)",
+Q19,Find a real number z between four and eight.,endpoints,open,translated,"∃ z ∈ ℝ, ((z > 4) ∧ (z < 8))",
+Q19,Find a real number z between four and eight.,endpoints,closed,translated,"∃ z ∈ ℝ, ((z ≥ 4) ∧ (z ≤ 8))",
+Q20,How many integers are between 12 and 20?,endpoints,open,clarify,,Unspecified interval endpoints.
+Q20,How many integers are between 12 and 20?,endpoints,closed,clarify,,Unspecified interval endpoints.

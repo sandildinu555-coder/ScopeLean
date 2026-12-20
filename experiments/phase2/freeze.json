@@ -1,0 +1,14 @@
+{
+  "files": {
+    "scopelean.py": "46777ca059217fea65bbae471491fd2452b1dd1a5471a70b214d2bc34b9d4928",
+    "scripts/phase2_worker.py": "93143ea972c8533e37f50b7196ceaccf9f52a9905a4e3a35c6b5cd612adb5a0f",
+    "scripts/phase2_benchmark.py": "80395421e8e580ecca4481dbac2687742d2c61be33343f79e65b91d645ae3a30",
+    "stage1/__init__.py": "e111b5dfb2198a5873e120fbcbfade3a781b24290df0f24a6dfc016370b1b73f",
+    "stage1/__main__.py": "ff33049b8be2ee0c7a3ae90823fae985b39731e64c1e0c51381e54112be39c47",
+    "stage1/expressions.py": "a5984b69a7ecc36c9359031fbbfd7ae0c8cb3391659aeb7404b326cb7a96ab75",
+    "stage1/inspect_math.py": "08a0245d66080be5e8c49641948ec344c3f259c89519398f718e48f5edf6b7dc",
+    "stage1/model.py": "9072620eb95656e44782bcbd19c68ec7dcdd03f9eafaadc3302004b73a31dad7",
+    "stage1/parser.py": "ce8e5fd5e2555e3aa826c52b13040df3d8887ccce856e8311f7f6aef30df2148"
+  },
+  "development": "557abba63c1e15639f75c1ae885261a19748b80860348542325931b2e257612d"
+}

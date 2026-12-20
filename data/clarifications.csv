@@ -1,0 +1,51 @@
+﻿record_id,source_context_id,original_statement,ambiguity_type,candidate_interpretation_1,candidate_interpretation_2,clarification_question,expected_response_type,resolved_mathematics,applicable_scope,reusable_clarification,verification_status
+C01,series-A,All entries of a are even.,missing_context,n ≥ 0,n ≥ 1,What is the first index in series A?,index,,source,true,synthetic_unreviewed
+C02,series-A,Every b term is prime.,missing_context,n ≥ 0,n ≥ 1,What is the first index in series A?,index,,source,true,synthetic_unreviewed
+C03,series-A,The c terms are bounded by six.,missing_context,n ≥ 0,n ≥ 1,What is the first index in series A?,index,,source,true,synthetic_unreviewed
+C04,series-A,Sequence d has no negative entry.,missing_context,n ≥ 0,n ≥ 1,What is the first index in series A?,index,,source,true,synthetic_unreviewed
+C05,series-B,Each u term is positive.,missing_context,n ≥ 0,n ≥ 1,Does series B start at zero or one?,index,,source,true,synthetic_unreviewed
+C06,series-B,Every v term is odd.,missing_context,n ≥ 0,n ≥ 1,Does series B start at zero or one?,index,,source,true,synthetic_unreviewed
+C07,series-B,The w terms are nonzero.,missing_context,n ≥ 0,n ≥ 1,Does series B start at zero or one?,index,,source,true,synthetic_unreviewed
+C08,series-B,Sequence z never reaches five.,missing_context,n ≥ 0,n ≥ 1,Does series B start at zero or one?,index,,source,true,synthetic_unreviewed
+C09,counting,Each natural has a natural predecessor.,missing_context,ℕ includes 0,ℕ begins at 1,Does this chapter count zero as natural?,convention,,source,true,synthetic_unreviewed
+C10,counting,A natural has square zero.,missing_context,ℕ includes 0,ℕ begins at 1,Does this chapter count zero as natural?,convention,,source,true,synthetic_unreviewed
+C11,counting,The smallest natural is positive.,missing_context,ℕ includes 0,ℕ begins at 1,Does this chapter count zero as natural?,convention,,source,true,synthetic_unreviewed
+C12,counting,Every natural has a reciprocal in ℚ.,missing_context,ℕ includes 0,ℕ begins at 1,Does this chapter count zero as natural?,convention,,source,true,synthetic_unreviewed
+C13,scalars,Solve x² = −1.,missing_context,x ∈ ℝ,x ∈ ℂ,What scalar field is used for x?,domain,,source,true,synthetic_unreviewed
+C14,scalars,Find the roots of x³ = 1.,missing_context,x ∈ ℝ,x ∈ ℂ,What scalar field is used for x?,domain,,source,true,synthetic_unreviewed
+C15,scalars,How many solutions does x⁴ = 1 have?,missing_context,x ∈ ℝ,x ∈ ℂ,What scalar field is used for x?,domain,,source,true,synthetic_unreviewed
+C16,scalars,Does x² + x + 1 vanish?,missing_context,x ∈ ℝ,x ∈ ℂ,What scalar field is used for x?,domain,,source,true,synthetic_unreviewed
+C17,angles,Evaluate sin(90).,missing_context,degrees,radians,Which angular units apply in this exercise set?,units,,source,true,synthetic_unreviewed
+C18,angles,Compare cos(60) with one half.,missing_context,degrees,radians,Which angular units apply in this exercise set?,units,,source,true,synthetic_unreviewed
+C19,angles,Compute tan(45).,missing_context,degrees,radians,Which angular units apply in this exercise set?,units,,source,true,synthetic_unreviewed
+C20,angles,Determine the sign of sin(180).,missing_context,degrees,radians,Which angular units apply in this exercise set?,units,,source,true,synthetic_unreviewed
+C21,logs,Find log 100.,missing_context,base 10,base e,Which logarithm base is intended?,base,,source,true,synthetic_unreviewed
+C22,logs,Solve log x = 2.,missing_context,base 10,base e,Which logarithm base is intended?,base,,source,true,synthetic_unreviewed
+C23,logs,Differentiate log x for positive real x.,missing_context,base 10,base e,Which logarithm base is intended?,base,,source,true,synthetic_unreviewed
+C24,logs,Compare log 8 and two.,missing_context,base 10,base e,Which logarithm base is intended?,base,,source,true,synthetic_unreviewed
+C25,order,Is a constant sequence increasing?,missing_context,increasing means strict,increasing means nondecreasing,Can consecutive values be equal?,convention,,source,true,synthetic_unreviewed
+C26,order,"Is the list 1,1,2 increasing?",missing_context,increasing means strict,increasing means nondecreasing,Can consecutive values be equal?,convention,,source,true,synthetic_unreviewed
+C27,order,Prove the partial sums of a nonnegative series are increasing.,missing_context,increasing means strict,increasing means nondecreasing,Can consecutive values be equal?,convention,,source,true,synthetic_unreviewed
+C28,order,Is the floor function increasing on ℝ?,missing_context,increasing means strict,increasing means nondecreasing,Can consecutive values be equal?,convention,,source,true,synthetic_unreviewed
+C29,graphs,How many edges can join two vertices?,missing_context,simple undirected graph,undirected multigraph without loops,Are parallel edges allowed in this section?,convention,,source,true,synthetic_unreviewed
+C30,graphs,Is degree bounded by the number of other vertices?,missing_context,simple undirected graph,undirected multigraph without loops,Are parallel edges allowed in this section?,convention,,source,true,synthetic_unreviewed
+C31,graphs,Can three vertices support five edges?,missing_context,simple undirected graph,undirected multigraph without loops,Are parallel edges allowed in this section?,convention,,source,true,synthetic_unreviewed
+C32,graphs,Can a connected graph on two vertices have degree three at each vertex?,missing_context,simple undirected graph,undirected multigraph without loops,Are parallel edges allowed in this section?,convention,,source,true,synthetic_unreviewed
+C33,scope,A tutor is assigned to every student.,ambiguity,∀ x ∃ y,∃ y ∀ x,May the chosen object depend on each input?,dependency,,item,false,synthetic_unreviewed
+C34,scope,A bound is chosen for every sequence.,ambiguity,∀ x ∃ y,∃ y ∀ x,May the chosen object depend on each input?,dependency,,item,false,synthetic_unreviewed
+C35,scope,A representative is selected for each group.,ambiguity,∀ x ∃ y,∃ y ∀ x,May the chosen object depend on each input?,dependency,,item,false,synthetic_unreviewed
+C36,scope,A prime divides every number in the list.,ambiguity,∀ x ∃ y,∃ y ∀ x,May the chosen object depend on each input?,dependency,,item,false,synthetic_unreviewed
+C37,logic,Choose a multiple of two or three.,ambiguity,inclusive or,exclusive or,Are both options allowed together?,choice,,item,false,synthetic_unreviewed
+C38,logic,Accept a value if it is positive or integral.,ambiguity,inclusive or,exclusive or,Are both options allowed together?,choice,,item,false,synthetic_unreviewed
+C39,logic,Select a red or square tile.,ambiguity,inclusive or,exclusive or,Are both options allowed together?,choice,,item,false,synthetic_unreviewed
+C40,logic,"Take a subset containing one or two, where one and two denote elements.",ambiguity,inclusive or,exclusive or,Are both options allowed together?,choice,,item,false,synthetic_unreviewed
+C41,restriction,For real x simplify x divided by x.,missing_context,x ≠ 0,x arbitrary with a total inverse,How is division at zero treated here?,restriction,,item,false,synthetic_unreviewed
+C42,restriction,For real x evaluate x times its inverse.,missing_context,x ≠ 0,x arbitrary with a total inverse,How is division at zero treated here?,restriction,,item,false,synthetic_unreviewed
+C43,restriction,For real x is one over x defined everywhere?,missing_context,x ≠ 0,x arbitrary with a total inverse,How is division at zero treated here?,restriction,,item,false,synthetic_unreviewed
+C44,restriction,For real x solve x divided by x equals one.,missing_context,x ≠ 0,x arbitrary with a total inverse,How is division at zero treated here?,restriction,,item,false,synthetic_unreviewed
+C45,grouping,Find twice a number plus one.,ambiguity,twice (x + 1),twice x then add one,Is one added before doubling?,grouping,,item,false,synthetic_unreviewed
+C46,negation,All of the entries are not positive.,ambiguity,¬∀ x P(x),∀ x ¬P(x),Are you denying universality or excluding every case?,scope,,item,false,synthetic_unreviewed
+C47,grammar,Every real square is nonnegative.,unsupported_syntax,"∀ x ∈ ℝ, x² ≥ 0",,,no_question,"∀ x ∈ ℝ, x² ≥ 0",item,false,synthetic_unreviewed
+C48,grammar,Two divides the integer four.,unsupported_syntax,2 ∣ (4 : ℤ),,,no_question,2 ∣ (4 : ℤ),item,false,synthetic_unreviewed
+C49,grammar,Exactly one natural equals seven.,unsupported_syntax,"∃! n ∈ ℕ, n = 7",,,no_question,"∃! n ∈ ℕ, n = 7",item,false,synthetic_unreviewed
+C50,grammar,The empty set is contained in every set of integers.,unsupported_syntax,"∀ S ⊆ ℤ, ∅ ⊆ S",,,no_question,"∀ S ⊆ ℤ, ∅ ⊆ S",item,false,synthetic_unreviewed

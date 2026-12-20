@@ -1,0 +1,15 @@
+﻿phrase,example,counterexample,explanation
+any,Any integer has a successor.,Is there any even prime?,Free choice versus an existence question.
+if,Q if P means P → Q.,Q only if P means Q → P.,Read the clause after if as a premise unless modified.
+only if,P only if Q requires Q for P.,P if Q makes Q sufficient.,Necessity reverses the direction relative to if.
+there exists,There exists a prime.,There exists exactly one prime.,Two and three both qualify.
+positive,One is positive.,Zero is nonnegative but not positive.,The boundary matters.
+nonnegative,Zero is nonnegative.,Negative one is not nonnegative.,An ordered domain is needed.
+either P or Q,At least one may hold.,Exactly one must hold.,P and Q both true separates these readings.
+modulo,Seven modulo three gives one.,Seven is congruent to four modulo three.,A remainder is a number and congruence a proposition.
+the null set,The empty set has no members.,A singleton in ℝ has Lebesgue measure zero.,Measure zero does not imply empty.
+not every,Not every integer is positive.,No integer is positive.,One violates the second assertion.
+eventually,aₙ is zero from index ten onward.,aₙ vanishes only at even indices.,Infinite recurrence need not contain a full tail.
+y may depend on x,Each integer x admits y=x+1.,A single y equals x+1 for all integers x.,Two different inputs need distinct outputs.
+there are,There are primes.,There are exactly two primes.,Bare existence does not encode cardinality.
+whole number,Counting includes zero by convention here.,Counting begins at one in another text.,Consult the source definition.

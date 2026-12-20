@@ -1,0 +1,162 @@
+[
+  {
+    "id": "C1",
+    "family": "bounds",
+    "text": "For all integer k, k > 6 implies k > 2",
+    "context": {}
+  },
+  {
+    "id": "C2",
+    "family": "bounds",
+    "text": "Any integer k above six must exceed two.",
+    "context": {}
+  },
+  {
+    "id": "C3",
+    "family": "interval",
+    "text": "There exists an integer m such that m > 6 and m < 9",
+    "context": {}
+  },
+  {
+    "id": "C4",
+    "family": "interval",
+    "text": "There is an integer strictly between six and nine.",
+    "context": {}
+  },
+  {
+    "id": "C5",
+    "family": "successor",
+    "text": "For every natural t, there exists a natural u such that u = t + 2",
+    "context": {
+      "natural_start": 0
+    }
+  },
+  {
+    "id": "C6",
+    "family": "successor",
+    "text": "Each natural number has a natural number two greater than it.",
+    "context": {
+      "natural_start": 0
+    }
+  },
+  {
+    "id": "C7",
+    "family": "gap",
+    "text": "For every integer j, j ≤ 3 or j ≥ 7",
+    "context": {}
+  },
+  {
+    "id": "C8",
+    "family": "gap",
+    "text": "Every integer is at most three or at least seven.",
+    "context": {}
+  },
+  {
+    "id": "C9",
+    "family": "sign",
+    "text": "For every real z, if z < 0, then z² > 0",
+    "context": {}
+  },
+  {
+    "id": "C10",
+    "family": "sign",
+    "text": "The square of every negative real number is positive.",
+    "context": {}
+  },
+  {
+    "id": "C11",
+    "family": "common",
+    "text": "There is a rational number b, for every rational number v, b + 3 ≥ v",
+    "context": {}
+  },
+  {
+    "id": "C12",
+    "family": "common",
+    "text": "A rational b can be chosen so that b plus three bounds all rationals from above.",
+    "context": {}
+  },
+  {
+    "id": "C13",
+    "family": "necessary",
+    "text": "For every integer k, k > 7 only if k > 5",
+    "context": {}
+  },
+  {
+    "id": "C14",
+    "family": "necessary",
+    "text": "For each integer k, k > 5 is necessary for k > 7.",
+    "context": {}
+  },
+  {
+    "id": "C15",
+    "family": "unique",
+    "text": "There exists exactly one integer t such that t + 3 = 8",
+    "context": {}
+  },
+  {
+    "id": "C16",
+    "family": "unique",
+    "text": "The equation t + 3 = 8 has a unique integer solution.",
+    "context": {}
+  },
+  {
+    "id": "C17",
+    "family": "tail",
+    "text": "For all natural n > 8, a(n) ≤ 4",
+    "context": {
+      "natural_start": 0,
+      "sequence_domain": "Int",
+      "sequence_start": 0
+    }
+  },
+  {
+    "id": "C18",
+    "family": "tail",
+    "text": "Every term of a at index nine or higher is at most four.",
+    "context": {
+      "natural_start": 0,
+      "sequence_domain": "Int",
+      "sequence_start": 0
+    }
+  },
+  {
+    "id": "C19",
+    "family": "context",
+    "text": "For each number r, r + r ≥ r",
+    "context": {
+      "default_domain": "Rat"
+    }
+  },
+  {
+    "id": "C20",
+    "family": "context",
+    "text": "Doubling a rational never makes it smaller.",
+    "context": {
+      "default_domain": "Rat"
+    }
+  },
+  {
+    "id": "C21",
+    "family": "scope",
+    "text": "For every integer b, for every integer c, there is an integer d such that d > b and d > c",
+    "context": {}
+  },
+  {
+    "id": "C22",
+    "family": "scope",
+    "text": "Any pair of integers has a common strict upper bound in the integers.",
+    "context": {}
+  },
+  {
+    "id": "C23",
+    "family": "exclusion",
+    "text": "For each integer n, n > 2 or n < 5, but not both",
+    "context": {}
+  },
+  {
+    "id": "C24",
+    "family": "exclusion",
+    "text": "Every integer n satisfies exactly one of the inequalities n > 2 and n < 5.",
+    "context": {}
+  }
+]

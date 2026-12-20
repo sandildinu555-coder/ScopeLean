@@ -1,0 +1,158 @@
+{
+  "total": {
+    "legacy": {
+      "total": 24,
+      "references": 18,
+      "emitted": 13,
+      "scored_outputs": 13,
+      "matches": 13,
+      "quantifiers": 13,
+      "domains": 13,
+      "inconclusive": 0,
+      "questions": 10,
+      "referrals": 11,
+      "unsupported": 0,
+      "mean_us": 137.0,
+      "median_us": 121.7,
+      "reasons": {
+        "legacy_review": 11
+      }
+    },
+    "current": {
+      "total": 24,
+      "references": 18,
+      "emitted": 14,
+      "scored_outputs": 14,
+      "matches": 14,
+      "quantifiers": 14,
+      "domains": 14,
+      "inconclusive": 0,
+      "questions": 8,
+      "referrals": 8,
+      "unsupported": 2,
+      "mean_us": 161.79,
+      "median_us": 157.7,
+      "reasons": {
+        "missing_context": 5,
+        "ambiguity": 1,
+        "binding_conflict": 1,
+        "unsupported_syntax": 2,
+        "uncertain_wording": 1
+      }
+    }
+  },
+  "controlled": {
+    "legacy": {
+      "total": 9,
+      "references": 9,
+      "emitted": 9,
+      "scored_outputs": 9,
+      "matches": 9,
+      "quantifiers": 9,
+      "domains": 9,
+      "inconclusive": 0,
+      "questions": 0,
+      "referrals": 0,
+      "unsupported": 0,
+      "mean_us": 186.81,
+      "median_us": 148.2,
+      "reasons": {}
+    },
+    "current": {
+      "total": 9,
+      "references": 9,
+      "emitted": 9,
+      "scored_outputs": 9,
+      "matches": 9,
+      "quantifiers": 9,
+      "domains": 9,
+      "inconclusive": 0,
+      "questions": 0,
+      "referrals": 0,
+      "unsupported": 0,
+      "mean_us": 271.52,
+      "median_us": 211.7,
+      "reasons": {}
+    }
+  },
+  "short": {
+    "legacy": {
+      "total": 9,
+      "references": 9,
+      "emitted": 4,
+      "scored_outputs": 4,
+      "matches": 4,
+      "quantifiers": 4,
+      "domains": 4,
+      "inconclusive": 0,
+      "questions": 5,
+      "referrals": 5,
+      "unsupported": 0,
+      "mean_us": 77.3,
+      "median_us": 71.2,
+      "reasons": {
+        "legacy_review": 5
+      }
+    },
+    "current": {
+      "total": 9,
+      "references": 9,
+      "emitted": 5,
+      "scored_outputs": 5,
+      "matches": 5,
+      "quantifiers": 5,
+      "domains": 5,
+      "inconclusive": 0,
+      "questions": 4,
+      "referrals": 4,
+      "unsupported": 0,
+      "mean_us": 67.81,
+      "median_us": 52.7,
+      "reasons": {
+        "missing_context": 3,
+        "ambiguity": 1
+      }
+    }
+  },
+  "stress": {
+    "legacy": {
+      "total": 6,
+      "references": 0,
+      "emitted": 0,
+      "scored_outputs": 0,
+      "matches": 0,
+      "quantifiers": 0,
+      "domains": 0,
+      "inconclusive": 0,
+      "questions": 5,
+      "referrals": 6,
+      "unsupported": 0,
+      "mean_us": 151.82,
+      "median_us": 83.95,
+      "reasons": {
+        "legacy_review": 6
+      }
+    },
+    "current": {
+      "total": 6,
+      "references": 0,
+      "emitted": 0,
+      "scored_outputs": 0,
+      "matches": 0,
+      "quantifiers": 0,
+      "domains": 0,
+      "inconclusive": 0,
+      "questions": 4,
+      "referrals": 4,
+      "unsupported": 2,
+      "mean_us": 138.15,
+      "median_us": 122.15,
+      "reasons": {
+        "missing_context": 2,
+        "binding_conflict": 1,
+        "unsupported_syntax": 2,
+        "uncertain_wording": 1
+      }
+    }
+  }
+}

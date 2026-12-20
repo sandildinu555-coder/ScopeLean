@@ -1,0 +1,49 @@
+﻿record_id,group,engine,text,status,math,task,category,reason,question,match,quantifiers,domains,median_ns
+C1,bounds,current,"For all integer k, k > 6 implies k > 2",translated,"∀ k ∈ ℤ, ((k > 6) → (k > 2))",proposition,,,,match,True,True,443500
+C1,bounds,legacy,"For all integer k, k > 6 implies k > 2",translated,"∀ k : ℤ, k > 6 → k > 2",,,,,match,True,True,139300
+C2,bounds,legacy,Any integer k above six must exceed two.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,58400
+C2,bounds,current,Any integer k above six must exceed two.,clarify,,proposition,binding_conflict,Unused variable k.,Which expression should refer to k?,deferred,,,56800
+C3,interval,current,There exists an integer m such that m > 6 and m < 9,translated,"∃ m ∈ ℤ, ((m > 6) ∧ (m < 9))",proposition,,,,match,True,True,613200
+C3,interval,legacy,There exists an integer m such that m > 6 and m < 9,translated,"∃ m : ℤ, m > 6 ∧ m < 9",,,,,match,True,True,395300
+C4,interval,legacy,There is an integer strictly between six and nine.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,186900
+C4,interval,current,There is an integer strictly between six and nine.,translated,"∃ x ∈ ℤ, ((x > 6) ∧ (x < 9))",proposition,,,,match,True,True,525600
+C5,successor,current,"For every natural t, there exists a natural u such that u = t + 2",translated,"∀ t ∈ ℕ, ∃ u ∈ ℕ, (u = (t + 2))",proposition,,,,match,True,True,445200
+C5,successor,legacy,"For every natural t, there exists a natural u such that u = t + 2",review,,,legacy_review,Unsupported predicate. Use a comparison such as a(n) ≤ 1.,,deferred,,,406700
+C6,successor,legacy,Each natural number has a natural number two greater than it.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,163400
+C6,successor,current,Each natural number has a natural number two greater than it.,unsupported,,proposition,unsupported_syntax,"Expected a domain followed by one variable, for example ‘real number x’.",,deferred,,,170400
+C7,gap,current,"For every integer j, j ≤ 3 or j ≥ 7",translated,"∀ j ∈ ℤ, ((j ≤ 3) ∨ (j ≥ 7))",proposition,,,,match,True,True,430000
+C7,gap,legacy,"For every integer j, j ≤ 3 or j ≥ 7",translated,"∀ j : ℤ, j ≤ 3 ∨ j ≥ 7",,,,,match,True,True,294300
+C8,gap,legacy,Every integer is at most three or at least seven.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,171800
+C8,gap,current,Every integer is at most three or at least seven.,unsupported,,proposition,unsupported_syntax,Expected a comparison or a supported sign predicate.,,deferred,,,457600
+C9,sign,current,"For every real z, if z < 0, then z² > 0",translated,"∀ z ∈ ℝ, ((z < 0) → ((z^2) > 0))",proposition,,,,match,True,True,615200
+C9,sign,legacy,"For every real z, if z < 0, then z² > 0",review,,,legacy_review,"Specify a quantifier, domain and one variable per comma.",,deferred,,,1986500
+C10,sign,legacy,The square of every negative real number is positive.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,188200
+C10,sign,current,The square of every negative real number is positive.,unsupported,,proposition,unsupported_syntax,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",,deferred,,,465100
+C11,common,current,"There is a rational number b, for every rational number v, b + 3 ≥ v",translated,"∃ b ∈ ℚ, ∀ v ∈ ℚ, ((b + 3) ≥ v)",proposition,,,,match,True,True,617400
+C11,common,legacy,"There is a rational number b, for every rational number v, b + 3 ≥ v",review,,,legacy_review,Which domain applies? Specify natural number or integer.,Which domain applies? Specify natural number or integer.,deferred,,,64500
+C12,common,legacy,A rational b can be chosen so that b plus three bounds all rationals from above.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,213000
+C12,common,current,A rational b can be chosen so that b plus three bounds all rationals from above.,unsupported,,proposition,unsupported_syntax,Expected a comparison or a supported sign predicate.,,deferred,,,746100
+C13,necessary,current,"For every integer k, k > 7 only if k > 5",translated,"∀ k ∈ ℤ, ((k > 7) → (k > 5))",proposition,,,,match,True,True,526500
+C13,necessary,legacy,"For every integer k, k > 7 only if k > 5",review,,,legacy_review,Unsupported predicate. Use a comparison such as a(n) ≤ 1.,,deferred,,,361000
+C14,necessary,legacy,"For each integer k, k > 5 is necessary for k > 7.",review,,,legacy_review,Unsupported predicate. Use a comparison such as a(n) ≤ 1.,,deferred,,,364700
+C14,necessary,current,"For each integer k, k > 5 is necessary for k > 7.",translated,"∀ k ∈ ℤ, ((k > 7) → (k > 5))",proposition,,,,match,True,True,531600
+C15,unique,current,There exists exactly one integer t such that t + 3 = 8,translated,"∃! t ∈ ℤ, ((t + 3) = 8)",proposition,,,,match,True,True,434800
+C15,unique,legacy,There exists exactly one integer t such that t + 3 = 8,review,,,legacy_review,Is distinctness or uniqueness required? This constraint needs an extension.,Is distinctness or uniqueness required? This constraint needs an extension.,deferred,,,31900
+C16,unique,legacy,The equation t + 3 = 8 has a unique integer solution.,review,,,legacy_review,Is distinctness or uniqueness required? This constraint needs an extension.,Is distinctness or uniqueness required? This constraint needs an extension.,deferred,,,36200
+C16,unique,current,The equation t + 3 = 8 has a unique integer solution.,unsupported,,proposition,unsupported_syntax,"Unsupported arithmetic. Use literals, variables, a(n), +, * or a natural power.",,deferred,,,579000
+C17,tail,current,"For all natural n > 8, a(n) ≤ 4",translated,"∀ n ∈ ℕ, ((n > 8) → (a(n) ≤ 4))",proposition,,,,match,True,True,506100
+C17,tail,legacy,"For all natural n > 8, a(n) ≤ 4",translated,"∀ n : ℕ, 8 < n → a(n) ≤ 4",,,,,match,True,True,281300
+C18,tail,legacy,Every term of a at index nine or higher is at most four.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,153700
+C18,tail,current,Every term of a at index nine or higher is at most four.,unsupported,,proposition,unsupported_syntax,"Expected a domain followed by one variable, for example ‘real number x’.",,deferred,,,140600
+C19,context,current,"For each number r, r + r ≥ r",translated,"∀ r ∈ ℚ, ((r + r) ≥ r)",proposition,,,,match,True,True,456100
+C19,context,legacy,"For each number r, r + r ≥ r",review,,,legacy_review,Which domain applies? Specify natural number or integer.,Which domain applies? Specify natural number or integer.,deferred,,,36900
+C20,context,legacy,Doubling a rational never makes it smaller.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,140800
+C20,context,current,Doubling a rational never makes it smaller.,unsupported,,proposition,unsupported_syntax,Expected a comparison or a supported sign predicate.,,deferred,,,440000
+C21,scope,current,"For every integer b, for every integer c, there is an integer d such that d > b and d > c",translated,"∀ b ∈ ℤ, ∀ c ∈ ℤ, ∃ d ∈ ℤ, ((d > b) ∧ (d > c))",proposition,,,,match,True,True,797900
+C21,scope,legacy,"For every integer b, for every integer c, there is an integer d such that d > b and d > c",translated,"∀ b : ℤ, ∀ c : ℤ, ∃ d : ℤ, d > b ∧ d > c",,,,,match,True,True,643100
+C22,scope,legacy,Any pair of integers has a common strict upper bound in the integers.,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,224700
+C22,scope,current,Any pair of integers has a common strict upper bound in the integers.,unsupported,,proposition,unsupported_syntax,"Expected a domain followed by one variable, for example ‘real number x’.",,deferred,,,236600
+C23,exclusion,current,"For each integer n, n > 2 or n < 5, but not both",translated,"∀ n ∈ ℤ, ((n > 2) ⊻ (n < 5))",proposition,,,,match,True,True,670500
+C23,exclusion,legacy,"For each integer n, n > 2 or n < 5, but not both",review,,,legacy_review,"Specify a quantifier, domain and one variable per comma.",,deferred,,,1954300
+C24,exclusion,legacy,Every integer n satisfies exactly one of the inequalities n > 2 and n < 5.,review,,,legacy_review,Is distinctness or uniqueness required? This constraint needs an extension.,Is distinctness or uniqueness required? This constraint needs an extension.,deferred,,,33400
+C24,exclusion,current,Every integer n satisfies exactly one of the inequalities n > 2 and n < 5.,unsupported,,proposition,unsupported_syntax,"Expected a domain followed by one variable, for example ‘real number x’.",,deferred,,,185300

@@ -1,0 +1,19 @@
+2026-12-19 Windows x64 | fe0b07995540f8569a25f9cc4e64385b2a2aca0c
+Python 3.12.10 -X utf8 | Lean 4.19.0 6caaee842e94
+dataset.json SHA256 (local bytes) 3F47A63F543033A3E9724D1F50F7EB5558B1EFC2E6310BD0B5F434A9B8688CFE
+--dataset decoded JSON equality passed
+--pilot
+controlled auto {'draft': 9}
+controlled selective {'draft': 9}
+controlled full {'review': 9}
+short auto {'draft': 4, 'abstain': 5}
+short selective {'draft': 4, 'review': 5}
+short full {'review': 9}
+stress auto {'abstain': 6}
+stress selective {'review': 6}
+stress full {'review': 6}
+--audit <pinned MathDB subset> --imo <pinned Archive/Imo subset>
+Short comparisons attempted 4
+Lean accepted 9 reference comparisons and 3 changed declarations.
+All 3 changes failed rfl as expected.
+IMO files 12 phrase counts Counter({'for all': 5, 'there exists': 5, 'for each': 5, 'there are': 5, 'for any': 3, 'for every': 2, 'there exist': 1})

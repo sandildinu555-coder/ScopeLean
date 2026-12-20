@@ -1,0 +1,201 @@
+﻿record_id,english_statement
+S53e76060568a5ce7-7,We may select a natural number (zero included) x such that (x + 1) ≠ 3.
+S53e76060568a5ce7-5,There is at least one natural number (zero included) x such that (x + 1) ≠ 3.
+S53e76060568a5ce7-2,We can find a natural number (zero included) x such that (x + 1) differs from 3.
+S53e76060568a5ce7-6,There exists some natural number (zero included) x such that (x + 1) differs from 3.
+S53e76060568a5ce7-3,There is some natural number (zero included) x such that (x + 1) ≠ 3.
+S53e76060568a5ce7-4,One can choose a natural number (zero included) x such that (x + 1) differs from 3.
+S53e76060568a5ce7-0,There exists a natural number (zero included) x such that (x + 1) differs from 3.
+S53e76060568a5ce7-1,There is a natural number (zero included) x such that (x + 1) ≠ 3.
+S25b4f2c19eedacc3-7,We may select a positive natural number x such that (2 * x) > 5.
+S25b4f2c19eedacc3-2,We can find a positive natural number x such that (2 * x) is greater than 5.
+S25b4f2c19eedacc3-5,There is at least one positive natural number x such that (2 * x) > 5.
+S25b4f2c19eedacc3-0,There exists a positive natural number x such that (2 * x) is greater than 5.
+S25b4f2c19eedacc3-1,There is a positive natural number x such that (2 * x) > 5.
+S25b4f2c19eedacc3-6,There exists some positive natural number x such that (2 * x) is greater than 5.
+S25b4f2c19eedacc3-4,One can choose a positive natural number x such that (2 * x) is greater than 5.
+S25b4f2c19eedacc3-3,There is some positive natural number x such that (2 * x) > 5.
+S493cd12b2a6fd7e3-2,We can find a rational number x such that (x is greater than 1) or (x is less than 4).
+S493cd12b2a6fd7e3-1,There is a rational number x such that (x > 1) or (x < 4).
+S493cd12b2a6fd7e3-5,There is at least one rational number x such that (x > 1) or (x < 4).
+S493cd12b2a6fd7e3-4,One can choose a rational number x such that (x is greater than 1) or (x is less than 4).
+S493cd12b2a6fd7e3-6,There exists some rational number x such that (x is greater than 1) or (x is less than 4).
+S493cd12b2a6fd7e3-7,We may select a rational number x such that (x > 1) or (x < 4).
+S493cd12b2a6fd7e3-3,There is some rational number x such that (x > 1) or (x < 4).
+S493cd12b2a6fd7e3-0,There exists a rational number x such that (x is greater than 1) or (x is less than 4).
+S15ce3c187328ccbc-3,There is some integer x such that x² ≤ 9.
+S15ce3c187328ccbc-4,One can choose an integer x such that the square of x is at most 9.
+S15ce3c187328ccbc-1,There is an integer x such that x² ≤ 9.
+S15ce3c187328ccbc-0,There exists an integer x such that the square of x is at most 9.
+S15ce3c187328ccbc-7,We may select an integer x such that x² ≤ 9.
+S15ce3c187328ccbc-6,There exists some integer x such that the square of x is at most 9.
+S15ce3c187328ccbc-5,There is at least one integer x such that x² ≤ 9.
+S15ce3c187328ccbc-2,We can find an integer x such that the square of x is at most 9.
+S296aa11ab51cf4bf-6,There exists some real number x such that (x + 1) differs from 3.
+S296aa11ab51cf4bf-2,We can find a real number x such that (x + 1) differs from 3.
+S296aa11ab51cf4bf-0,There exists a real number x such that (x + 1) differs from 3.
+S296aa11ab51cf4bf-7,We may select a real number x such that (x + 1) ≠ 3.
+S296aa11ab51cf4bf-5,There is at least one real number x such that (x + 1) ≠ 3.
+S296aa11ab51cf4bf-4,One can choose a real number x such that (x + 1) differs from 3.
+S296aa11ab51cf4bf-1,There is a real number x such that (x + 1) ≠ 3.
+S296aa11ab51cf4bf-3,There is some real number x such that (x + 1) ≠ 3.
+S35e1f8f43ed50bea-7,We may select a natural number (zero included) x such that (x > 1) or (x < 4).
+S35e1f8f43ed50bea-1,There is a natural number (zero included) x such that (x > 1) or (x < 4).
+S35e1f8f43ed50bea-3,There is some natural number (zero included) x such that (x > 1) or (x < 4).
+S35e1f8f43ed50bea-2,We can find a natural number (zero included) x such that (x is greater than 1) or (x is less than 4).
+S35e1f8f43ed50bea-0,There exists a natural number (zero included) x such that (x is greater than 1) or (x is less than 4).
+S35e1f8f43ed50bea-6,There exists some natural number (zero included) x such that (x is greater than 1) or (x is less than 4).
+S35e1f8f43ed50bea-4,One can choose a natural number (zero included) x such that (x is greater than 1) or (x is less than 4).
+S35e1f8f43ed50bea-5,There is at least one natural number (zero included) x such that (x > 1) or (x < 4).
+S98facdba5c842dd7-7,We may select a real number x such that (x > 1) or (x < 4).
+S98facdba5c842dd7-2,We can find a real number x such that (x is greater than 1) or (x is less than 4).
+S98facdba5c842dd7-3,There is some real number x such that (x > 1) or (x < 4).
+S98facdba5c842dd7-5,There is at least one real number x such that (x > 1) or (x < 4).
+S98facdba5c842dd7-0,There exists a real number x such that (x is greater than 1) or (x is less than 4).
+S98facdba5c842dd7-6,There exists some real number x such that (x is greater than 1) or (x is less than 4).
+S98facdba5c842dd7-1,There is a real number x such that (x > 1) or (x < 4).
+S98facdba5c842dd7-4,One can choose a real number x such that (x is greater than 1) or (x is less than 4).
+S9f0976ffe5af81ca-3,There is some real number x such that x² ≤ 9.
+S9f0976ffe5af81ca-7,We may select a real number x such that x² ≤ 9.
+S9f0976ffe5af81ca-6,There exists some real number x such that the square of x is at most 9.
+S9f0976ffe5af81ca-5,There is at least one real number x such that x² ≤ 9.
+S9f0976ffe5af81ca-2,We can find a real number x such that the square of x is at most 9.
+S9f0976ffe5af81ca-1,There is a real number x such that x² ≤ 9.
+S9f0976ffe5af81ca-0,There exists a real number x such that the square of x is at most 9.
+S9f0976ffe5af81ca-4,One can choose a real number x such that the square of x is at most 9.
+S56a07e36dbb2ccab-7,We may select a rational number x such that (x + 1) ≠ 3.
+S56a07e36dbb2ccab-6,There exists some rational number x such that (x + 1) differs from 3.
+S56a07e36dbb2ccab-2,We can find a rational number x such that (x + 1) differs from 3.
+S56a07e36dbb2ccab-3,There is some rational number x such that (x + 1) ≠ 3.
+S56a07e36dbb2ccab-5,There is at least one rational number x such that (x + 1) ≠ 3.
+S56a07e36dbb2ccab-1,There is a rational number x such that (x + 1) ≠ 3.
+S56a07e36dbb2ccab-0,There exists a rational number x such that (x + 1) differs from 3.
+S56a07e36dbb2ccab-4,One can choose a rational number x such that (x + 1) differs from 3.
+Se9c491a6f1ff4954-5,There is at least one integer x such that (x > 1) and (x < 4).
+Se9c491a6f1ff4954-4,One can choose an integer x such that (x is greater than 1) and (x is less than 4).
+Se9c491a6f1ff4954-3,There is some integer x such that (x > 1) and (x < 4).
+Se9c491a6f1ff4954-6,There exists some integer x such that (x is greater than 1) and (x is less than 4).
+Se9c491a6f1ff4954-2,We can find an integer x such that (x is greater than 1) and (x is less than 4).
+Se9c491a6f1ff4954-1,There is an integer x such that (x > 1) and (x < 4).
+Se9c491a6f1ff4954-0,There exists an integer x such that (x is greater than 1) and (x is less than 4).
+Se9c491a6f1ff4954-7,We may select an integer x such that (x > 1) and (x < 4).
+S801d02f1df10543d-6,There exists some integer x such that (2 * x) is greater than 5.
+S801d02f1df10543d-3,There is some integer x such that (2 * x) > 5.
+S801d02f1df10543d-4,One can choose an integer x such that (2 * x) is greater than 5.
+S801d02f1df10543d-0,There exists an integer x such that (2 * x) is greater than 5.
+S801d02f1df10543d-7,We may select an integer x such that (2 * x) > 5.
+S801d02f1df10543d-1,There is an integer x such that (2 * x) > 5.
+S801d02f1df10543d-5,There is at least one integer x such that (2 * x) > 5.
+S801d02f1df10543d-2,We can find an integer x such that (2 * x) is greater than 5.
+S84685aa0feb54fda-2,We can find a natural number (zero included) x such that the square of x is at most 9.
+S84685aa0feb54fda-7,We may select a natural number (zero included) x such that x² ≤ 9.
+S84685aa0feb54fda-3,There is some natural number (zero included) x such that x² ≤ 9.
+S84685aa0feb54fda-5,There is at least one natural number (zero included) x such that x² ≤ 9.
+S84685aa0feb54fda-0,There exists a natural number (zero included) x such that the square of x is at most 9.
+S84685aa0feb54fda-1,There is a natural number (zero included) x such that x² ≤ 9.
+S84685aa0feb54fda-4,One can choose a natural number (zero included) x such that the square of x is at most 9.
+S84685aa0feb54fda-6,There exists some natural number (zero included) x such that the square of x is at most 9.
+S64beb8e695347332-6,There exists some rational number x such that (x is greater than 1) and (x is less than 4).
+S64beb8e695347332-3,There is some rational number x such that (x > 1) and (x < 4).
+S64beb8e695347332-4,One can choose a rational number x such that (x is greater than 1) and (x is less than 4).
+S64beb8e695347332-0,There exists a rational number x such that (x is greater than 1) and (x is less than 4).
+S64beb8e695347332-1,There is a rational number x such that (x > 1) and (x < 4).
+S64beb8e695347332-7,We may select a rational number x such that (x > 1) and (x < 4).
+S64beb8e695347332-5,There is at least one rational number x such that (x > 1) and (x < 4).
+S64beb8e695347332-2,We can find a rational number x such that (x is greater than 1) and (x is less than 4).
+See53545effe5149f-4,One can choose a real number x such that (x is greater than 1) and (x is less than 4).
+See53545effe5149f-1,There is a real number x such that (x > 1) and (x < 4).
+See53545effe5149f-7,We may select a real number x such that (x > 1) and (x < 4).
+See53545effe5149f-5,There is at least one real number x such that (x > 1) and (x < 4).
+See53545effe5149f-2,We can find a real number x such that (x is greater than 1) and (x is less than 4).
+See53545effe5149f-0,There exists a real number x such that (x is greater than 1) and (x is less than 4).
+See53545effe5149f-6,There exists some real number x such that (x is greater than 1) and (x is less than 4).
+See53545effe5149f-3,There is some real number x such that (x > 1) and (x < 4).
+Sf74e1537ad245eeb-0,There exists a natural number (zero included) x such that (x is greater than 1) and (x is less than 4).
+Sf74e1537ad245eeb-4,One can choose a natural number (zero included) x such that (x is greater than 1) and (x is less than 4).
+Sf74e1537ad245eeb-5,There is at least one natural number (zero included) x such that (x > 1) and (x < 4).
+Sf74e1537ad245eeb-3,There is some natural number (zero included) x such that (x > 1) and (x < 4).
+Sf74e1537ad245eeb-1,There is a natural number (zero included) x such that (x > 1) and (x < 4).
+Sf74e1537ad245eeb-6,There exists some natural number (zero included) x such that (x is greater than 1) and (x is less than 4).
+Sf74e1537ad245eeb-7,We may select a natural number (zero included) x such that (x > 1) and (x < 4).
+Sf74e1537ad245eeb-2,We can find a natural number (zero included) x such that (x is greater than 1) and (x is less than 4).
+Sda5f030b0fd5c070-7,We may select a natural number (zero included) x such that (2 * x) > 5.
+Sda5f030b0fd5c070-5,There is at least one natural number (zero included) x such that (2 * x) > 5.
+Sda5f030b0fd5c070-6,There exists some natural number (zero included) x such that (2 * x) is greater than 5.
+Sda5f030b0fd5c070-1,There is a natural number (zero included) x such that (2 * x) > 5.
+Sda5f030b0fd5c070-0,There exists a natural number (zero included) x such that (2 * x) is greater than 5.
+Sda5f030b0fd5c070-2,We can find a natural number (zero included) x such that (2 * x) is greater than 5.
+Sda5f030b0fd5c070-3,There is some natural number (zero included) x such that (2 * x) > 5.
+Sda5f030b0fd5c070-4,One can choose a natural number (zero included) x such that (2 * x) is greater than 5.
+Sa6372562f5b85a16-0,There exists a rational number x such that (2 * x) is greater than 5.
+Sa6372562f5b85a16-2,We can find a rational number x such that (2 * x) is greater than 5.
+Sa6372562f5b85a16-1,There is a rational number x such that (2 * x) > 5.
+Sa6372562f5b85a16-4,One can choose a rational number x such that (2 * x) is greater than 5.
+Sa6372562f5b85a16-3,There is some rational number x such that (2 * x) > 5.
+Sa6372562f5b85a16-7,We may select a rational number x such that (2 * x) > 5.
+Sa6372562f5b85a16-5,There is at least one rational number x such that (2 * x) > 5.
+Sa6372562f5b85a16-6,There exists some rational number x such that (2 * x) is greater than 5.
+S5a0c9f07ee3146c9-2,We can find a rational number x such that the square of x is at most 9.
+S5a0c9f07ee3146c9-4,One can choose a rational number x such that the square of x is at most 9.
+S5a0c9f07ee3146c9-7,We may select a rational number x such that x² ≤ 9.
+S5a0c9f07ee3146c9-3,There is some rational number x such that x² ≤ 9.
+S5a0c9f07ee3146c9-5,There is at least one rational number x such that x² ≤ 9.
+S5a0c9f07ee3146c9-1,There is a rational number x such that x² ≤ 9.
+S5a0c9f07ee3146c9-6,There exists some rational number x such that the square of x is at most 9.
+S5a0c9f07ee3146c9-0,There exists a rational number x such that the square of x is at most 9.
+S8aaadcf15598bf51-1,There is a real number x such that (2 * x) > 5.
+S8aaadcf15598bf51-3,There is some real number x such that (2 * x) > 5.
+S8aaadcf15598bf51-2,We can find a real number x such that (2 * x) is greater than 5.
+S8aaadcf15598bf51-6,There exists some real number x such that (2 * x) is greater than 5.
+S8aaadcf15598bf51-4,One can choose a real number x such that (2 * x) is greater than 5.
+S8aaadcf15598bf51-7,We may select a real number x such that (2 * x) > 5.
+S8aaadcf15598bf51-0,There exists a real number x such that (2 * x) is greater than 5.
+S8aaadcf15598bf51-5,There is at least one real number x such that (2 * x) > 5.
+S698f27dd2b0105d5-1,There is an integer x such that (x > 1) or (x < 4).
+S698f27dd2b0105d5-4,One can choose an integer x such that (x is greater than 1) or (x is less than 4).
+S698f27dd2b0105d5-7,We may select an integer x such that (x > 1) or (x < 4).
+S698f27dd2b0105d5-0,There exists an integer x such that (x is greater than 1) or (x is less than 4).
+S698f27dd2b0105d5-3,There is some integer x such that (x > 1) or (x < 4).
+S698f27dd2b0105d5-5,There is at least one integer x such that (x > 1) or (x < 4).
+S698f27dd2b0105d5-6,There exists some integer x such that (x is greater than 1) or (x is less than 4).
+S698f27dd2b0105d5-2,We can find an integer x such that (x is greater than 1) or (x is less than 4).
+Sb095970ce6c6b9b7-1,There is an integer x such that (x + 1) ≠ 3.
+Sb095970ce6c6b9b7-4,One can choose an integer x such that (x + 1) differs from 3.
+Sb095970ce6c6b9b7-0,There exists an integer x such that (x + 1) differs from 3.
+Sb095970ce6c6b9b7-5,There is at least one integer x such that (x + 1) ≠ 3.
+Sb095970ce6c6b9b7-3,There is some integer x such that (x + 1) ≠ 3.
+Sb095970ce6c6b9b7-6,There exists some integer x such that (x + 1) differs from 3.
+Sb095970ce6c6b9b7-7,We may select an integer x such that (x + 1) ≠ 3.
+Sb095970ce6c6b9b7-2,We can find an integer x such that (x + 1) differs from 3.
+Sab275090256de72b-2,We can find a positive natural number x such that (x is greater than 1) or (x is less than 4).
+Sab275090256de72b-6,There exists some positive natural number x such that (x is greater than 1) or (x is less than 4).
+Sab275090256de72b-1,There is a positive natural number x such that (x > 1) or (x < 4).
+Sab275090256de72b-7,We may select a positive natural number x such that (x > 1) or (x < 4).
+Sab275090256de72b-5,There is at least one positive natural number x such that (x > 1) or (x < 4).
+Sab275090256de72b-4,One can choose a positive natural number x such that (x is greater than 1) or (x is less than 4).
+Sab275090256de72b-0,There exists a positive natural number x such that (x is greater than 1) or (x is less than 4).
+Sab275090256de72b-3,There is some positive natural number x such that (x > 1) or (x < 4).
+S11b72d355a5e028c-5,There is at least one positive natural number x such that x² ≤ 9.
+S11b72d355a5e028c-0,There exists a positive natural number x such that the square of x is at most 9.
+S11b72d355a5e028c-6,There exists some positive natural number x such that the square of x is at most 9.
+S11b72d355a5e028c-1,There is a positive natural number x such that x² ≤ 9.
+S11b72d355a5e028c-2,We can find a positive natural number x such that the square of x is at most 9.
+S11b72d355a5e028c-4,One can choose a positive natural number x such that the square of x is at most 9.
+S11b72d355a5e028c-7,We may select a positive natural number x such that x² ≤ 9.
+S11b72d355a5e028c-3,There is some positive natural number x such that x² ≤ 9.
+S29ca382e8dffc65c-7,We may select a positive natural number x such that (x > 1) and (x < 4).
+S29ca382e8dffc65c-2,We can find a positive natural number x such that (x is greater than 1) and (x is less than 4).
+S29ca382e8dffc65c-1,There is a positive natural number x such that (x > 1) and (x < 4).
+S29ca382e8dffc65c-0,There exists a positive natural number x such that (x is greater than 1) and (x is less than 4).
+S29ca382e8dffc65c-4,One can choose a positive natural number x such that (x is greater than 1) and (x is less than 4).
+S29ca382e8dffc65c-3,There is some positive natural number x such that (x > 1) and (x < 4).
+S29ca382e8dffc65c-6,There exists some positive natural number x such that (x is greater than 1) and (x is less than 4).
+S29ca382e8dffc65c-5,There is at least one positive natural number x such that (x > 1) and (x < 4).
+S8b2516e701bf46db-4,One can choose a positive natural number x such that (x + 1) differs from 3.
+S8b2516e701bf46db-3,There is some positive natural number x such that (x + 1) ≠ 3.
+S8b2516e701bf46db-0,There exists a positive natural number x such that (x + 1) differs from 3.
+S8b2516e701bf46db-2,We can find a positive natural number x such that (x + 1) differs from 3.
+S8b2516e701bf46db-6,There exists some positive natural number x such that (x + 1) differs from 3.
+S8b2516e701bf46db-1,There is a positive natural number x such that (x + 1) ≠ 3.
+S8b2516e701bf46db-7,We may select a positive natural number x such that (x + 1) ≠ 3.
+S8b2516e701bf46db-5,There is at least one positive natural number x such that (x + 1) ≠ 3.

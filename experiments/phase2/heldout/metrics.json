@@ -1,0 +1,114 @@
+{
+  "total": {
+    "legacy": {
+      "total": 225,
+      "references": 225,
+      "emitted": 10,
+      "scored_outputs": 10,
+      "matches": 10,
+      "quantifiers": 10,
+      "domains": 10,
+      "inconclusive": 0,
+      "questions": 165,
+      "referrals": 215,
+      "unsupported": 0,
+      "mean_us": 780.24,
+      "median_us": 198.1,
+      "reasons": {
+        "legacy_review": 215
+      }
+    },
+    "current": {
+      "total": 225,
+      "references": 225,
+      "emitted": 200,
+      "scored_outputs": 200,
+      "matches": 200,
+      "quantifiers": 200,
+      "domains": 200,
+      "inconclusive": 0,
+      "questions": 0,
+      "referrals": 0,
+      "unsupported": 25,
+      "mean_us": 482.1,
+      "median_us": 407.9,
+      "reasons": {
+        "unsupported_syntax": 25
+      }
+    }
+  },
+  "inputs": {
+    "legacy": {
+      "total": 200,
+      "references": 200,
+      "emitted": 10,
+      "scored_outputs": 10,
+      "matches": 10,
+      "quantifiers": 10,
+      "domains": 10,
+      "inconclusive": 0,
+      "questions": 140,
+      "referrals": 190,
+      "unsupported": 0,
+      "mean_us": 856.6,
+      "median_us": 237.85,
+      "reasons": {
+        "legacy_review": 190
+      }
+    },
+    "current": {
+      "total": 200,
+      "references": 200,
+      "emitted": 200,
+      "scored_outputs": 200,
+      "matches": 200,
+      "quantifiers": 200,
+      "domains": 200,
+      "inconclusive": 0,
+      "questions": 0,
+      "referrals": 0,
+      "unsupported": 0,
+      "mean_us": 399.93,
+      "median_us": 395.35,
+      "reasons": {}
+    }
+  },
+  "paraphrases": {
+    "legacy": {
+      "total": 25,
+      "references": 25,
+      "emitted": 0,
+      "scored_outputs": 0,
+      "matches": 0,
+      "quantifiers": 0,
+      "domains": 0,
+      "inconclusive": 0,
+      "questions": 25,
+      "referrals": 25,
+      "unsupported": 0,
+      "mean_us": 169.32,
+      "median_us": 198.1,
+      "reasons": {
+        "legacy_review": 25
+      }
+    },
+    "current": {
+      "total": 25,
+      "references": 25,
+      "emitted": 0,
+      "scored_outputs": 0,
+      "matches": 0,
+      "quantifiers": 0,
+      "domains": 0,
+      "inconclusive": 0,
+      "questions": 0,
+      "referrals": 0,
+      "unsupported": 25,
+      "mean_us": 1139.46,
+      "median_us": 906.6,
+      "reasons": {
+        "unsupported_syntax": 25
+      }
+    }
+  }
+}

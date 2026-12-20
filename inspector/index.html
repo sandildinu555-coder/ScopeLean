@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScopeLean · Statement inspector</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap head">
+<div class="brand"><span class="mark">∀</span>ScopeLean</div>
+<div class="offline"><i></i> Local session</div>
+</div></header>
+<main class="wrap">
+<div class="row"><div class="eyebrow">Stage 1 &nbsp; / &nbsp; English to mathematics</div>
+<label class="engine">Engine <select id="engine"><option value="stage25">Phase 2.5</option><option value="stage1">Phase 2</option></select></label></div>
+<h1>Statement inspector</h1>
+<p class="intro">Check the mathematical meaning of an English statement, one assumption at a time.</p>
+<div class="panes">
+<form id="input">
+<div class="row"><label for="statement">English statement</label><button type="button" id="reset">Clear</button></div>
+<textarea id="statement" rows="5" required maxlength="1000" placeholder="Enter a single statement…" spellcheck="false"></textarea>
+<div class="row examples"><label for="example">Try an example</label><select id="example">
+<option value="">Custom statement</option>
+<option value="nested">Dependent witness</option>
+<option value="fixed">Fixed witness</option>
+<option value="scope">Choose witness scope</option>
+<option value="range">Interval endpoints</option>
+<option value="words">Verbal inequality</option>
+<option value="log">Unspecified logarithm</option>
+<option value="missing">Missing sequence index</option>
+<option value="proof">Proof request</option>
+<option value="find">Find a witness</option>
+<option value="solutions">Find all solutions</option>
+<option value="interval">Implicit interval</option>
+<option value="condition">False claim</option>
+<option value="domain">Missing domain</option>
+</select></div>
+<fieldset><legend>Mathematical context</legend>
+<div class="choices">
+<label>Unspecified numbers<select id="default_domain"></select></label>
+<label>Natural numbers<select id="natural_start"><option value="">Ask if needed</option><option value="0">Include zero</option><option value="1">Begin at one</option></select></label>
+<label>Values of a(n)<select id="sequence_domain"></select></label>
+<label>First sequence index<select id="sequence_start"><option value="">Ask if needed</option><option value="0">n = 0</option><option value="1">n = 1</option></select></label>
+</div>
+<details id="extra"><summary>Additional conventions</summary>
+<div class="choices" id="conventions"></div>
+<p class="hint">A convention can resolve a question even when the operation itself is outside the grammar.</p>
+</details>
+</fieldset>
+<button type="submit" class="primary">Inspect statement <span>→</span></button>
+<small>Ctrl + Enter to inspect · No statements are saved</small>
+</form>
+<section id="result" aria-live="polite">
+<div class="row"><h2>Interpretation</h2><span id="status">Ready</span></div>
+<div id="idle">Enter a statement and choose Inspect statement.</div>
+<div id="response" hidden>
+<p id="task"></p>
+<div id="issue" hidden><b id="category"></b><p id="reason"></p><strong id="question"></strong>
+<div id="answers"></div></div>
+<details id="normalized" hidden><summary>Inspect wording used by the parser</summary><p id="rewritten"></p></details>
+<div id="accepted" hidden>
+<div class="formula"><div class="eyebrow">Symbolic mathematics</div><div id="formula"></div></div>
+<p id="notes"></p>
+<div id="warning" hidden></div>
+<details id="simplification" hidden><summary>Optional simplified form</summary><div id="simple"></div></details>
+<div class="row structure"><h2>Typed AST</h2>
+<div class="switch"><button type="button" id="treeBtn" aria-pressed="true">Tree</button><button type="button" id="jsonBtn" aria-pressed="false">JSON</button></div></div>
+<div id="tree"></div>
+<pre id="json" hidden></pre>
+<p class="hint">A witness may use earlier universal variables. It need not depend on all of them.</p>
+</div>
+</div></section>
+</div>
+<details class="help"><summary>Supported language and limits</summary>
+<p>Use one variable per binder. Try “For every real x, if x is positive, then x² &gt; 0.” Use parentheses for mixed connectives. “Or” includes both unless you specify “but not both.”</p>
+<p>The grammar covers common quantifiers, comparisons, basic arithmetic, powers, interval membership and selected sequence phrases. It can describe a proof goal or a set of solutions. It does not solve or prove them. A missing counterexample warning does not certify truth.</p>
+<p>Choose an answer to apply it to this statement and inspect again. Changing examples clears the context. Clear the form between unrelated statements. For other questions, rewrite the statement. A syntax limitation may require rephrasing even when your mathematics is clear.</p>
+</details>
+</main>
+</body></html>

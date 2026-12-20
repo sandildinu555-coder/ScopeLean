@@ -1,0 +1,11 @@
+{
+  "synthetic_mathematics.csv": "e4ed8becd13a3c297e9a03a2268e731943996f5c05024ac57574bd0cbdbb7e8b",
+  "mutations.csv": "11516495ed0879f573af019a0b1191e6bffb4d26d5c15b4c1126fcbe291ff682",
+  "reference/mathdb_holdout.csv": "225ebb9d878dc8a19492ee70e0720351b91d04c509cf02ed46689b7ee2a19acd",
+  "clarifications.csv": "ac542f1b10264d6a46e4026f68f0cdb4ef59d0e6c4e533fb24b1cb5da99c4f06",
+  "reference/review_sample.csv": "bc6c7e4f460cde12092c4f9814261eeca189bc93082645ee337c1b95d880485d",
+  "testing/paraphrases.csv": "589bbf39fa42dd5b51aec007e0c71c3da9673162a101e631b260b0ea9237fa56",
+  "training/inputs.csv": "2f4fc1d2c7c431036d4321b3cab488f22b6351c51aacfa332a418e9ac01bc4fe",
+  "validation/inputs.csv": "5b5153dd3b9387bfe8acb2323ca421a2cb2dc6cc79e8a941a656832d3a5b430d",
+  "testing/inputs.csv": "a7297877f94eed6fafdee34e23d95cebdf0f09db81d6b5f0dace676652179298"
+}

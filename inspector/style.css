@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+:root{--ink:#14343a;--muted:#526970;--sea:#00685e;--line:#d7e1de;--paper:#f4f7f4}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1160px,92%);margin:auto}
+header{background:#12383e;color:#fff}
+.head,.brand,.row,.offline{display:flex;align-items:center;gap:12px}
+.row,.head{justify-content:space-between;flex-wrap:wrap}
+.head{height:70px}
+.brand{font-size:21px;font-weight:650;letter-spacing:-.5px}
+.mark{font:28px Georgia;color:#9ce2ce;border:1px solid #74b6a8;border-radius:10px;width:38px;text-align:center;line-height:37px}
+.offline{font-size:14px;color:#d4e8e2;gap:8px}
+i{width:8px;height:8px;background:#7ddebb;border-radius:50%}
+main{padding:38px 0}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--sea);font-weight:700}
+h1{font:clamp(35px,4vw,48px)/1.12 Georgia,serif;letter-spacing:-1.3px;margin:10px 0}
+.intro,.hint,small,.help p,#task,#notes,#idle{color:var(--muted)}
+.intro{margin:0 0 26px}
+.panes{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:22px;align-items:start}
+form,section{background:white;padding:clamp(16px,2.4vw,30px);border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 14px #164a4806}
+h2,legend,label{font-size:17px;font-weight:650;margin:0}
+button,select,textarea{font:inherit;color:inherit;background:white}
+button,select,summary{cursor:pointer}
+button{border:0;font-size:14px;color:var(--sea);font-weight:600;padding:5px 8px}
+select,textarea{border:1px solid #bdceca;border-radius:9px;padding:10px;width:100%;margin-top:7px}
+textarea{font-size:18px;line-height:1.5;resize:vertical;min-height:125px}
+:focus-visible{outline:3px solid #128279;outline-offset:2px}
+.examples{margin:8px 0 23px}
+.examples label,.choices label{font-size:14px;color:var(--muted);font-weight:500}
+.examples select{font-size:14px;padding:7px;width:auto;max-width:100%;margin:0}
+fieldset{border:none;margin:0;padding:0;min-width:0}
+legend{padding:18px 0 12px;border-top:1px solid var(--line);width:100%}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.choices select{font-size:15px;color:var(--ink)}
+.primary{background:var(--sea);color:white;width:100%;font-size:16px;margin:24px 0 8px;padding:13px;border-radius:10px}
+.primary span{margin-left:12px}
+.engine{font-size:14px;color:var(--muted)}
+.engine select{margin:0 0 0 6px;width:auto;padding:6px 10px}
+#extra,#normalized{margin-top:15px;font-size:14px}
+#conventions{margin-top:12px}
+#answers{display:flex;flex-wrap:wrap;gap:8px}
+#answers button{margin-top:12px;border-radius:7px;border:1px solid #d8c8a7;padding:8px 12px}
+#answers button:hover{background:#e4f1ec}
+#rewritten{overflow-wrap:anywhere}
+.primary:hover{background:#0b554f}
+small{display:block;text-align:center}
+#status{padding:4px 12px;border-radius:20px;background:#e3f5ed;color:#145e4a;font-size:13px;font-weight:600}
+#status.attention,#warning,#issue{background:#fff4d9;color:#75450e}
+#task,#notes,.hint,#idle{font-size:14px;margin:12px 0}
+#notes:empty,#question:empty{display:none}
+.formula,#issue,#warning{border-radius:12px;margin:16px 0;padding:18px}
+.formula{background:#edf6f3;border-left:3px solid var(--sea)}
+#formula,#simple{font:23px/1.65 "Cambria Math",Georgia,serif;margin-top:10px;overflow-wrap:anywhere}
+#issue,#warning{overflow-wrap:anywhere}
+.structure{padding:18px 0 8px;margin-top:20px;border-top:1px solid var(--line)}
+.switch{border:1px solid var(--line);padding:2px;border-radius:9px}
+.switch button{border-radius:6px;padding:5px 12px}
+.switch button[aria-pressed=true]{background:#17464b;color:white}
+#tree,#json{overflow:auto;max-height:430px;padding:8px 0}
+#tree ul{list-style:none;border-left:1px solid #c6d5d4;padding-left:21px;margin:0 0 0 9px}
+#tree li{position:relative;min-width:max-content;padding:4px 0}
+#tree>li{list-style:none}
+#tree ul li:before{content:"";position:absolute;left:-21px;top:19px;width:17px;border-top:1px solid #c6d5d4}
+#tree b{font-size:15px}
+#tree em{font-style:normal;font-size:13px;color:#135f65;background:#edf5f6;margin-left:8px;padding:2px 6px;border-radius:4px}
+#tree span{display:block;color:#5a517e;font-size:13px}
+#json{font:14px/1.55 Consolas,monospace;background:#f4f7f7;padding:12px}
+summary{font-weight:600;color:var(--sea)}
+.help{margin:22px 0;padding:12px 4px}
+@media(max-width:820px){.panes{grid-template-columns:minmax(0,1fr)}main{padding-top:22px}.head{height:58px}}
+@media(max-width:460px){.choices{grid-template-columns:1fr}.examples select{width:100%}.brand{font-size:18px}.offline{font-size:12px}}

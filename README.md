@@ -6,6 +6,26 @@ Try “No term is zero.” Does the index start at 0 or 1? MathDB target O100800
 
 ## Try it
 
+**Phase 2.5** · Double-click [Open-ScopeLean.cmd](Open-ScopeLean.cmd) on Windows or run
+`python -m scripts.stage1_ui --open` from the repository root. The local inspector
+accepts English and structured context and shows symbolic mathematics, a typed
+tree, JSON and clarification questions. Stop the server with Ctrl+C in its terminal.
+
+Use the engine selector to compare Phase 2 with Phase 2.5. Try **Choose witness scope**
+and select each interpretation. The [Phase 2.5 report](docs/phase2_5.md) covers
+the fresh evaluation, clarification follow-ups, limitations and reproducibility.
+
+For Phase 2.5 JSON in a UTF-8 terminal, try
+`python -X utf8 -m stage25 "The closed interval [5, 12] contains a rational number."`
+For the frozen Phase 2 engine, try
+`python -X utf8 -m stage1 "For each real x, there exists a real y such that y > x"`.
+Read the [Phase 2 report](docs/phase2.md) for the grammar, measured performance,
+failure cases and reproducibility instructions. The original pilot CLI below remains available.
+
+[Open the second review](data/review_2/review.html) or read the [sampling and refinement notes](docs/review_2.md). The review edition preserves the original Phase 1.5 release.
+
+See the [Phase 1.5 report](docs/phase1_5.md) for the expanded data, reproducible synthetic splits, validation commands and frozen reference set. The [Phase 1 report](docs/phase1.md) records the initial release and Windows setup. The original CLI still uses the pilot rules. The larger vocabulary is research data awaiting review.
+
 Python 3.10+ with no dependencies. Use a UTF-8 terminal.
 
 ```sh
@@ -15,7 +35,7 @@ python scopelean.py --queue later.json "No term is zero." "For each natural n, a
 python scopelean.py --resume later.json --queue remaining.json
 python scopelean.py --mode auto --seq Int "Is a(n) bounded above?"
 python scopelean.py --pilot
-python scopelean.py --dataset > dataset.json
+python scopelean.py --dataset
 ```
 
 In the review session enter `For each natural n != 0, a(n) != 0` and then press `y` after checking the formula. Use a fresh queue filename each time. Input files for `--batch` are one statement per line. Each draft stands alone.

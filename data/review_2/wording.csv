@@ -1,0 +1,1281 @@
+﻿record_id,split,refined_english,context,change
+Sa1a8a131854d8b49-5,training,There is at least one real number x such that x = 2.,,unchanged
+Sa1a8a131854d8b49-4,training,One can choose a real number x such that x equals 2.,,unchanged
+Sa1a8a131854d8b49-1,training,There is a real number x such that x = 2.,,unchanged
+Sa1a8a131854d8b49-0,training,There exists a real number x such that x equals 2.,,unchanged
+Sa1a8a131854d8b49-7,training,We may select a real number x such that x = 2.,,unchanged
+Sa1a8a131854d8b49-6,training,There exists some real number x such that x equals 2.,,unchanged
+Sa1a8a131854d8b49-3,training,There is some real number x such that x = 2.,,unchanged
+Sa1a8a131854d8b49-2,training,We can find a real number x such that x equals 2.,,unchanged
+S53e76060568a5ce7-7,validation,We may select a natural number x such that (x + 1) ≠ 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-5,validation,There is at least one natural number x such that (x + 1) ≠ 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-2,validation,We can find a natural number x such that (x + 1) differs from 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-6,validation,There exists some natural number x such that (x + 1) differs from 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-3,validation,There is some natural number x such that (x + 1) ≠ 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-4,validation,One can choose a natural number x such that (x + 1) differs from 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-0,validation,There exists a natural number x such that (x + 1) differs from 3.,Natural numbers include zero.,domain convention
+S53e76060568a5ce7-1,validation,There is a natural number x such that (x + 1) ≠ 3.,Natural numbers include zero.,domain convention
+S8b6ab2bb70bb84d3-1,testing,There is a rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-7,testing,We may select a rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-2,testing,We can find a rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-3,testing,There is some rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-5,testing,There is at least one rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-6,testing,There exists some rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-0,testing,There exists a rational number x such that every rational number y is less than x.,,fixed witness
+S8b6ab2bb70bb84d3-4,testing,One can choose a rational number x such that every rational number y is less than x.,,fixed witness
+S6e8d0eb14a63d501-7,testing,We may select a rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-2,testing,We can find a rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-3,testing,There is some rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-6,testing,There exists some rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-4,testing,One can choose a rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-1,testing,There is a rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-5,testing,There is at least one rational number x such that every rational number y is greater than x.,,fixed witness
+S6e8d0eb14a63d501-0,testing,There exists a rational number x such that every rational number y is greater than x.,,fixed witness
+S92efecfae6f78121-6,training,"For an arbitrary rational number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S92efecfae6f78121-3,training,"Given a freely chosen rational number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S92efecfae6f78121-1,training,"Given any rational number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S92efecfae6f78121-0,training,"For every rational number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S92efecfae6f78121-5,training,"Given an arbitrary rational number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S92efecfae6f78121-2,training,"For each rational number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S92efecfae6f78121-7,training,"For every choice of a rational number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S92efecfae6f78121-4,training,"For any rational number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+Se7ae01eef5452dad-4,testing,One can choose a rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-1,testing,There is a rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-3,testing,There is some rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-2,testing,We can find a rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-5,testing,There is at least one rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-0,testing,There exists a rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-7,testing,We may select a rational number x such that every rational number y equals x.,,fixed witness
+Se7ae01eef5452dad-6,testing,There exists some rational number x such that every rational number y equals x.,,fixed witness
+S3831ab00116ff69f-4,training,"For any positive natural number x, x equals 2.",,unchanged
+S3831ab00116ff69f-5,training,"Given an arbitrary positive natural number x, x = 2.",,unchanged
+S3831ab00116ff69f-0,training,"For every positive natural number x, x equals 2.",,unchanged
+S3831ab00116ff69f-7,training,"For every choice of a positive natural number x, x = 2.",,unchanged
+S3831ab00116ff69f-1,training,"Given any positive natural number x, x = 2.",,unchanged
+S3831ab00116ff69f-2,training,"For each positive natural number x, x equals 2.",,unchanged
+S3831ab00116ff69f-6,training,"For an arbitrary positive natural number x, x equals 2.",,unchanged
+S3831ab00116ff69f-3,training,"Given a freely chosen positive natural number x, x = 2.",,unchanged
+Saeccba92a52df209-4,training,"For any rational number x, the square of x is at most 9.",,unchanged
+Saeccba92a52df209-2,training,"For each rational number x, the square of x is at most 9.",,unchanged
+Saeccba92a52df209-3,training,"Given a freely chosen rational number x, x² ≤ 9.",,unchanged
+Saeccba92a52df209-6,training,"For an arbitrary rational number x, the square of x is at most 9.",,unchanged
+Saeccba92a52df209-5,training,"Given an arbitrary rational number x, x² ≤ 9.",,unchanged
+Saeccba92a52df209-1,training,"Given any rational number x, x² ≤ 9.",,unchanged
+Saeccba92a52df209-0,training,"For every rational number x, the square of x is at most 9.",,unchanged
+Saeccba92a52df209-7,training,"For every choice of a rational number x, x² ≤ 9.",,unchanged
+Sbbb7f33283ad2aad-4,training,One can choose an integer x such that x equals 2.,,unchanged
+Sbbb7f33283ad2aad-0,training,There exists an integer x such that x equals 2.,,unchanged
+Sbbb7f33283ad2aad-7,training,We may select an integer x such that x = 2.,,unchanged
+Sbbb7f33283ad2aad-6,training,There exists some integer x such that x equals 2.,,unchanged
+Sbbb7f33283ad2aad-3,training,There is some integer x such that x = 2.,,unchanged
+Sbbb7f33283ad2aad-1,training,There is an integer x such that x = 2.,,unchanged
+Sbbb7f33283ad2aad-5,training,There is at least one integer x such that x = 2.,,unchanged
+Sbbb7f33283ad2aad-2,training,We can find an integer x such that x equals 2.,,unchanged
+Sf0478d991dd17fe3-3,testing,There is some real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-1,testing,There is a real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-5,testing,There is at least one real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-4,testing,One can choose a real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-7,testing,We may select a real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-2,testing,We can find a real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-0,testing,There exists a real number x such that every real number y equals x.,,fixed witness
+Sf0478d991dd17fe3-6,testing,There exists some real number x such that every real number y equals x.,,fixed witness
+S25b4f2c19eedacc3-7,validation,We may select a positive natural number x such that (2 * x) > 5.,,unchanged
+S25b4f2c19eedacc3-2,validation,We can find a positive natural number x such that (2 * x) is greater than 5.,,unchanged
+S25b4f2c19eedacc3-5,validation,There is at least one positive natural number x such that (2 * x) > 5.,,unchanged
+S25b4f2c19eedacc3-0,validation,There exists a positive natural number x such that (2 * x) is greater than 5.,,unchanged
+S25b4f2c19eedacc3-1,validation,There is a positive natural number x such that (2 * x) > 5.,,unchanged
+S25b4f2c19eedacc3-6,validation,There exists some positive natural number x such that (2 * x) is greater than 5.,,unchanged
+S25b4f2c19eedacc3-4,validation,One can choose a positive natural number x such that (2 * x) is greater than 5.,,unchanged
+S25b4f2c19eedacc3-3,validation,There is some positive natural number x such that (2 * x) > 5.,,unchanged
+Sad2d9f38e8b1108d-7,training,"For every choice of a rational number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Sad2d9f38e8b1108d-6,training,"For an arbitrary rational number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Sad2d9f38e8b1108d-2,training,"For each rational number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Sad2d9f38e8b1108d-5,training,"Given an arbitrary rational number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Sad2d9f38e8b1108d-1,training,"Given any rational number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Sad2d9f38e8b1108d-0,training,"For every rational number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Sad2d9f38e8b1108d-4,training,"For any rational number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Sad2d9f38e8b1108d-3,training,"Given a freely chosen rational number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S31bac667d97f2c49-7,training,"For every choice of a natural number x, x² > 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-3,training,"Given a freely chosen natural number x, x² > 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-1,training,"Given any natural number x, x² > 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-0,training,"For every natural number x, if x is less than 3, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-6,training,"For an arbitrary natural number x, if x is less than 3, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-5,training,"Given an arbitrary natural number x, x² > 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-4,training,"For any natural number x, if x is less than 3, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S31bac667d97f2c49-2,training,"For each natural number x, if x is less than 3, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S9ffb3cf7b7c4321f-7,testing,We may select an integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-0,testing,There exists an integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-1,testing,There is an integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-2,testing,We can find an integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-5,testing,There is at least one integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-6,testing,There exists some integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-3,testing,There is some integer x such that every integer y equals x.,,fixed witness
+S9ffb3cf7b7c4321f-4,testing,One can choose an integer x such that every integer y equals x.,,fixed witness
+S6fc52f114b4b10bb-5,training,"Given an arbitrary positive natural number x, there exists a positive natural number y such that y is at least x.",,unchanged
+S6fc52f114b4b10bb-4,training,"For any positive natural number x, we may select a positive natural number y such that y ≥ x.",,unchanged
+S6fc52f114b4b10bb-6,training,"For an arbitrary positive natural number x, there is a positive natural number y such that y ≥ x.",,unchanged
+S6fc52f114b4b10bb-0,training,"For every positive natural number x, there is some positive natural number y such that y ≥ x.",,unchanged
+S6fc52f114b4b10bb-1,training,"Given any positive natural number x, one can choose a positive natural number y such that y is at least x.",,unchanged
+S6fc52f114b4b10bb-7,training,"For every choice of a positive natural number x, we can find a positive natural number y such that y is at least x.",,unchanged
+S6fc52f114b4b10bb-2,training,"For each positive natural number x, there is at least one positive natural number y such that y ≥ x.",,unchanged
+S6fc52f114b4b10bb-3,training,"Given a freely chosen positive natural number x, there exists some positive natural number y such that y is at least x.",,unchanged
+S4bea48d22d27762c-7,testing,We may select a natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-6,testing,There exists some natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-4,testing,One can choose a natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-5,testing,There is at least one natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-1,testing,There is a natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-3,testing,There is some natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-0,testing,There exists a natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S4bea48d22d27762c-2,testing,We can find a natural number x such that every natural number y is at least x.,Natural numbers include zero.,"fixed witness, domain convention"
+S8f29f19bf456ba15-0,training,"For every integer x, there is some integer y such that y ≥ x.",,unchanged
+S8f29f19bf456ba15-3,training,"Given a freely chosen integer x, there exists some integer y such that y is at least x.",,unchanged
+S8f29f19bf456ba15-7,training,"For every choice of an integer x, we can find an integer y such that y is at least x.",,unchanged
+S8f29f19bf456ba15-6,training,"For an arbitrary integer x, there is an integer y such that y ≥ x.",,unchanged
+S8f29f19bf456ba15-1,training,"Given any integer x, one can choose an integer y such that y is at least x.",,unchanged
+S8f29f19bf456ba15-4,training,"For any integer x, we may select an integer y such that y ≥ x.",,unchanged
+S8f29f19bf456ba15-5,training,"Given an arbitrary integer x, there exists an integer y such that y is at least x.",,unchanged
+S8f29f19bf456ba15-2,training,"For each integer x, there is at least one integer y such that y ≥ x.",,unchanged
+Sdc61bad30273ffd0-3,training,"Given a freely chosen integer x, x ≥ 1.",,unchanged
+Sdc61bad30273ffd0-1,training,"Given any integer x, x ≥ 1.",,unchanged
+Sdc61bad30273ffd0-4,training,"For any integer x, x is at least 1.",,unchanged
+Sdc61bad30273ffd0-7,training,"For every choice of an integer x, x ≥ 1.",,unchanged
+Sdc61bad30273ffd0-5,training,"Given an arbitrary integer x, x ≥ 1.",,unchanged
+Sdc61bad30273ffd0-0,training,"For every integer x, x is at least 1.",,unchanged
+Sdc61bad30273ffd0-2,training,"For each integer x, x is at least 1.",,unchanged
+Sdc61bad30273ffd0-6,training,"For an arbitrary integer x, x is at least 1.",,unchanged
+S3926ff59c00a478a-1,training,"Given any integer x, x² ≤ 9.",,unchanged
+S3926ff59c00a478a-2,training,"For each integer x, the square of x is at most 9.",,unchanged
+S3926ff59c00a478a-5,training,"Given an arbitrary integer x, x² ≤ 9.",,unchanged
+S3926ff59c00a478a-4,training,"For any integer x, the square of x is at most 9.",,unchanged
+S3926ff59c00a478a-6,training,"For an arbitrary integer x, the square of x is at most 9.",,unchanged
+S3926ff59c00a478a-3,training,"Given a freely chosen integer x, x² ≤ 9.",,unchanged
+S3926ff59c00a478a-0,training,"For every integer x, the square of x is at most 9.",,unchanged
+S3926ff59c00a478a-7,training,"For every choice of an integer x, x² ≤ 9.",,unchanged
+S3cbd91dbbf980b02-4,training,"For any real number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S3cbd91dbbf980b02-7,training,"For every choice of a real number x, x² > 0 whenever x ≠ 0.",,unchanged
+S3cbd91dbbf980b02-6,training,"For an arbitrary real number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S3cbd91dbbf980b02-1,training,"Given any real number x, x² > 0 whenever x ≠ 0.",,unchanged
+S3cbd91dbbf980b02-3,training,"Given a freely chosen real number x, x² > 0 whenever x ≠ 0.",,unchanged
+S3cbd91dbbf980b02-2,training,"For each real number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S3cbd91dbbf980b02-5,training,"Given an arbitrary real number x, x² > 0 whenever x ≠ 0.",,unchanged
+S3cbd91dbbf980b02-0,training,"For every real number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S415ce4a203727fa1-5,testing,There is at least one integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-6,testing,There exists some integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-2,testing,We can find an integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-3,testing,There is some integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-4,testing,One can choose an integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-0,testing,There exists an integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-1,testing,There is an integer x such that every integer y is at least x.,,fixed witness
+S415ce4a203727fa1-7,testing,We may select an integer x such that every integer y is at least x.,,fixed witness
+S75a4494d668e5f18-0,testing,There exists a positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-4,testing,One can choose a positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-2,testing,We can find a positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-5,testing,There is at least one positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-7,testing,We may select a positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-1,testing,There is a positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-6,testing,There exists some positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S75a4494d668e5f18-3,testing,There is some positive natural number x such that every positive natural number y is at most x.,,fixed witness
+S49f62f1e3e17c52d-4,training,"For any natural number x, x equals 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-0,training,"For every natural number x, x equals 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-5,training,"Given an arbitrary natural number x, x = 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-1,training,"Given any natural number x, x = 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-6,training,"For an arbitrary natural number x, x equals 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-7,training,"For every choice of a natural number x, x = 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-2,training,"For each natural number x, x equals 2.",Natural numbers include zero.,domain convention
+S49f62f1e3e17c52d-3,training,"Given a freely chosen natural number x, x = 2.",Natural numbers include zero.,domain convention
+S493cd12b2a6fd7e3-2,validation,We can find a rational number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-1,validation,There is a rational number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-5,validation,There is at least one rational number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-4,validation,One can choose a rational number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-6,validation,There exists some rational number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-7,validation,We may select a rational number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-3,validation,There is some rational number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S493cd12b2a6fd7e3-0,validation,There exists a rational number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+Sc9b3b3d4b1151cc1-7,training,"For every choice of a real number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc9b3b3d4b1151cc1-5,training,"Given an arbitrary real number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc9b3b3d4b1151cc1-1,training,"Given any real number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc9b3b3d4b1151cc1-6,training,"For an arbitrary real number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc9b3b3d4b1151cc1-0,training,"For every real number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc9b3b3d4b1151cc1-3,training,"Given a freely chosen real number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc9b3b3d4b1151cc1-2,training,"For each real number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc9b3b3d4b1151cc1-4,training,"For any real number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S895ef70e75aeebcf-6,training,"For an arbitrary natural number x, if x differs from 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-3,training,"Given a freely chosen natural number x, x² > 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-4,training,"For any natural number x, if x differs from 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-7,training,"For every choice of a natural number x, x² > 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-0,training,"For every natural number x, if x differs from 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-5,training,"Given an arbitrary natural number x, x² > 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-2,training,"For each natural number x, if x differs from 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S895ef70e75aeebcf-1,training,"Given any natural number x, x² > 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+Sa4f44be5893383a2-7,training,"For every choice of a rational number x, x < 4.",,unchanged
+Sa4f44be5893383a2-4,training,"For any rational number x, x is less than 4.",,unchanged
+Sa4f44be5893383a2-6,training,"For an arbitrary rational number x, x is less than 4.",,unchanged
+Sa4f44be5893383a2-0,training,"For every rational number x, x is less than 4.",,unchanged
+Sa4f44be5893383a2-2,training,"For each rational number x, x is less than 4.",,unchanged
+Sa4f44be5893383a2-5,training,"Given an arbitrary rational number x, x < 4.",,unchanged
+Sa4f44be5893383a2-3,training,"Given a freely chosen rational number x, x < 4.",,unchanged
+Sa4f44be5893383a2-1,training,"Given any rational number x, x < 4.",,unchanged
+S15ce3c187328ccbc-3,validation,There is some integer x such that x² ≤ 9.,,unchanged
+S15ce3c187328ccbc-4,validation,One can choose an integer x such that the square of x is at most 9.,,unchanged
+S15ce3c187328ccbc-1,validation,There is an integer x such that x² ≤ 9.,,unchanged
+S15ce3c187328ccbc-0,validation,There exists an integer x such that the square of x is at most 9.,,unchanged
+S15ce3c187328ccbc-7,validation,We may select an integer x such that x² ≤ 9.,,unchanged
+S15ce3c187328ccbc-6,validation,There exists some integer x such that the square of x is at most 9.,,unchanged
+S15ce3c187328ccbc-5,validation,There is at least one integer x such that x² ≤ 9.,,unchanged
+S15ce3c187328ccbc-2,validation,We can find an integer x such that the square of x is at most 9.,,unchanged
+Sc63e7d9a58df6bd1-3,training,"Given a freely chosen rational number x, x ≥ 1.",,unchanged
+Sc63e7d9a58df6bd1-5,training,"Given an arbitrary rational number x, x ≥ 1.",,unchanged
+Sc63e7d9a58df6bd1-0,training,"For every rational number x, x is at least 1.",,unchanged
+Sc63e7d9a58df6bd1-2,training,"For each rational number x, x is at least 1.",,unchanged
+Sc63e7d9a58df6bd1-4,training,"For any rational number x, x is at least 1.",,unchanged
+Sc63e7d9a58df6bd1-1,training,"Given any rational number x, x ≥ 1.",,unchanged
+Sc63e7d9a58df6bd1-7,training,"For every choice of a rational number x, x ≥ 1.",,unchanged
+Sc63e7d9a58df6bd1-6,training,"For an arbitrary rational number x, x is at least 1.",,unchanged
+Sab08fca6a7544452-3,training,There is some rational number x such that x ≥ 1.,,unchanged
+Sab08fca6a7544452-4,training,One can choose a rational number x such that x is at least 1.,,unchanged
+Sab08fca6a7544452-6,training,There exists some rational number x such that x is at least 1.,,unchanged
+Sab08fca6a7544452-0,training,There exists a rational number x such that x is at least 1.,,unchanged
+Sab08fca6a7544452-1,training,There is a rational number x such that x ≥ 1.,,unchanged
+Sab08fca6a7544452-2,training,We can find a rational number x such that x is at least 1.,,unchanged
+Sab08fca6a7544452-5,training,There is at least one rational number x such that x ≥ 1.,,unchanged
+Sab08fca6a7544452-7,training,We may select a rational number x such that x ≥ 1.,,unchanged
+S31067a060350f511-3,training,There is some natural number x such that x < 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-5,training,There is at least one natural number x such that x < 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-1,training,There is a natural number x such that x < 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-6,training,There exists some natural number x such that x is less than 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-2,training,We can find a natural number x such that x is less than 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-0,training,There exists a natural number x such that x is less than 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-7,training,We may select a natural number x such that x < 4.,Natural numbers include zero.,domain convention
+S31067a060350f511-4,training,One can choose a natural number x such that x is less than 4.,Natural numbers include zero.,domain convention
+Se7a80e4b562d8cba-7,training,"For every choice of a real number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+Se7a80e4b562d8cba-5,training,"Given an arbitrary real number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+Se7a80e4b562d8cba-3,training,"Given a freely chosen real number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+Se7a80e4b562d8cba-6,training,"For an arbitrary real number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+Se7a80e4b562d8cba-0,training,"For every real number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+Se7a80e4b562d8cba-1,training,"Given any real number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+Se7a80e4b562d8cba-4,training,"For any real number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+Se7a80e4b562d8cba-2,training,"For each real number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+Scb092b596dec78ff-5,training,There is at least one positive natural number x such that x ≥ 1.,,unchanged
+Scb092b596dec78ff-6,training,There exists some positive natural number x such that x is at least 1.,,unchanged
+Scb092b596dec78ff-7,training,We may select a positive natural number x such that x ≥ 1.,,unchanged
+Scb092b596dec78ff-3,training,There is some positive natural number x such that x ≥ 1.,,unchanged
+Scb092b596dec78ff-4,training,One can choose a positive natural number x such that x is at least 1.,,unchanged
+Scb092b596dec78ff-1,training,There is a positive natural number x such that x ≥ 1.,,unchanged
+Scb092b596dec78ff-0,training,There exists a positive natural number x such that x is at least 1.,,unchanged
+Scb092b596dec78ff-2,training,We can find a positive natural number x such that x is at least 1.,,unchanged
+S296aa11ab51cf4bf-6,validation,There exists some real number x such that (x + 1) differs from 3.,,unchanged
+S296aa11ab51cf4bf-2,validation,We can find a real number x such that (x + 1) differs from 3.,,unchanged
+S296aa11ab51cf4bf-0,validation,There exists a real number x such that (x + 1) differs from 3.,,unchanged
+S296aa11ab51cf4bf-7,validation,We may select a real number x such that (x + 1) ≠ 3.,,unchanged
+S296aa11ab51cf4bf-5,validation,There is at least one real number x such that (x + 1) ≠ 3.,,unchanged
+S296aa11ab51cf4bf-4,validation,One can choose a real number x such that (x + 1) differs from 3.,,unchanged
+S296aa11ab51cf4bf-1,validation,There is a real number x such that (x + 1) ≠ 3.,,unchanged
+S296aa11ab51cf4bf-3,validation,There is some real number x such that (x + 1) ≠ 3.,,unchanged
+S6751ba3cf65a6d32-4,training,"For any natural number x, the square of x is at most 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-7,training,"For every choice of a natural number x, x² ≤ 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-1,training,"Given any natural number x, x² ≤ 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-2,training,"For each natural number x, the square of x is at most 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-0,training,"For every natural number x, the square of x is at most 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-3,training,"Given a freely chosen natural number x, x² ≤ 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-6,training,"For an arbitrary natural number x, the square of x is at most 9.",Natural numbers include zero.,domain convention
+S6751ba3cf65a6d32-5,training,"Given an arbitrary natural number x, x² ≤ 9.",Natural numbers include zero.,domain convention
+S8e2e52dcaee6aea3-0,training,"For every integer x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S8e2e52dcaee6aea3-4,training,"For any integer x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S8e2e52dcaee6aea3-7,training,"For every choice of an integer x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S8e2e52dcaee6aea3-1,training,"Given any integer x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S8e2e52dcaee6aea3-5,training,"Given an arbitrary integer x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S8e2e52dcaee6aea3-2,training,"For each integer x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S8e2e52dcaee6aea3-6,training,"For an arbitrary integer x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S8e2e52dcaee6aea3-3,training,"Given a freely chosen integer x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S629178df0b23360a-2,training,"For each rational number x, x equals 2.",,unchanged
+S629178df0b23360a-6,training,"For an arbitrary rational number x, x equals 2.",,unchanged
+S629178df0b23360a-7,training,"For every choice of a rational number x, x = 2.",,unchanged
+S629178df0b23360a-5,training,"Given an arbitrary rational number x, x = 2.",,unchanged
+S629178df0b23360a-4,training,"For any rational number x, x equals 2.",,unchanged
+S629178df0b23360a-1,training,"Given any rational number x, x = 2.",,unchanged
+S629178df0b23360a-3,training,"Given a freely chosen rational number x, x = 2.",,unchanged
+S629178df0b23360a-0,training,"For every rational number x, x equals 2.",,unchanged
+Sf3cb484fd2703c69-1,training,There is a positive natural number x such that x = 2.,,unchanged
+Sf3cb484fd2703c69-3,training,There is some positive natural number x such that x = 2.,,unchanged
+Sf3cb484fd2703c69-4,training,One can choose a positive natural number x such that x equals 2.,,unchanged
+Sf3cb484fd2703c69-6,training,There exists some positive natural number x such that x equals 2.,,unchanged
+Sf3cb484fd2703c69-7,training,We may select a positive natural number x such that x = 2.,,unchanged
+Sf3cb484fd2703c69-5,training,There is at least one positive natural number x such that x = 2.,,unchanged
+Sf3cb484fd2703c69-0,training,There exists a positive natural number x such that x equals 2.,,unchanged
+Sf3cb484fd2703c69-2,training,We can find a positive natural number x such that x equals 2.,,unchanged
+S886ab4d3f114c473-6,training,"For an arbitrary natural number x, if x is at least 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-5,training,"Given an arbitrary natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-0,training,"For every natural number x, if x is at least 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-2,training,"For each natural number x, if x is at least 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-3,training,"Given a freely chosen natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-7,training,"For every choice of a natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-1,training,"Given any natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S886ab4d3f114c473-4,training,"For any natural number x, if x is at least 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S5bf02e8daf8f3497-6,training,There exists some rational number x such that x equals 2.,,unchanged
+S5bf02e8daf8f3497-4,training,One can choose a rational number x such that x equals 2.,,unchanged
+S5bf02e8daf8f3497-0,training,There exists a rational number x such that x equals 2.,,unchanged
+S5bf02e8daf8f3497-3,training,There is some rational number x such that x = 2.,,unchanged
+S5bf02e8daf8f3497-7,training,We may select a rational number x such that x = 2.,,unchanged
+S5bf02e8daf8f3497-2,training,We can find a rational number x such that x equals 2.,,unchanged
+S5bf02e8daf8f3497-1,training,There is a rational number x such that x = 2.,,unchanged
+S5bf02e8daf8f3497-5,training,There is at least one rational number x such that x = 2.,,unchanged
+S35e1f8f43ed50bea-7,validation,We may select a natural number x such that (x > 1) or (x < 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-1,validation,There is a natural number x such that (x > 1) or (x < 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-3,validation,There is some natural number x such that (x > 1) or (x < 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-2,validation,We can find a natural number x such that (x is greater than 1) or (x is less than 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-0,validation,There exists a natural number x such that (x is greater than 1) or (x is less than 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-6,validation,There exists some natural number x such that (x is greater than 1) or (x is less than 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-4,validation,One can choose a natural number x such that (x is greater than 1) or (x is less than 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S35e1f8f43ed50bea-5,validation,There is at least one natural number x such that (x > 1) or (x < 4).,Natural numbers include zero. Or includes the case where both conditions hold.,"domain convention, inclusive or"
+S23e4b73987f0c5f8-1,training,"Given any natural number x, one can choose a natural number y such that y is less than x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-0,training,"For every natural number x, there is some natural number y such that y < x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-2,training,"For each natural number x, there is at least one natural number y such that y < x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-3,training,"Given a freely chosen natural number x, there exists some natural number y such that y is less than x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-4,training,"For any natural number x, we may select a natural number y such that y < x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-6,training,"For an arbitrary natural number x, there is a natural number y such that y < x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-5,training,"Given an arbitrary natural number x, there exists a natural number y such that y is less than x.",Natural numbers include zero.,domain convention
+S23e4b73987f0c5f8-7,training,"For every choice of a natural number x, we can find a natural number y such that y is less than x.",Natural numbers include zero.,domain convention
+S13408cb17d412b52-3,testing,There is some positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-7,testing,We may select a positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-5,testing,There is at least one positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-1,testing,There is a positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-0,testing,There exists a positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-4,testing,One can choose a positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-6,testing,There exists some positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S13408cb17d412b52-2,testing,We can find a positive natural number x such that every positive natural number y is greater than x.,,fixed witness
+S492fe4493c2458b7-4,testing,One can choose a natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-2,testing,We can find a natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-7,testing,We may select a natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-1,testing,There is a natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-6,testing,There exists some natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-3,testing,There is some natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-0,testing,There exists a natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S492fe4493c2458b7-5,testing,There is at least one natural number x such that every natural number y equals x.,Natural numbers include zero.,"fixed witness, domain convention"
+S98facdba5c842dd7-7,validation,We may select a real number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-2,validation,We can find a real number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-3,validation,There is some real number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-5,validation,There is at least one real number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-0,validation,There exists a real number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-6,validation,There exists some real number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-1,validation,There is a real number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S98facdba5c842dd7-4,validation,One can choose a real number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S9f2f6ac9256c992e-0,training,"For every positive natural number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S9f2f6ac9256c992e-2,training,"For each positive natural number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S9f2f6ac9256c992e-4,training,"For any positive natural number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S9f2f6ac9256c992e-3,training,"Given a freely chosen positive natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S9f2f6ac9256c992e-7,training,"For every choice of a positive natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S9f2f6ac9256c992e-1,training,"Given any positive natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S9f2f6ac9256c992e-6,training,"For an arbitrary positive natural number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S9f2f6ac9256c992e-5,training,"Given an arbitrary positive natural number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Sb3b60f1935229a71-6,testing,There exists some real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-4,testing,One can choose a real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-2,testing,We can find a real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-1,testing,There is a real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-3,testing,There is some real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-7,testing,We may select a real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-0,testing,There exists a real number x such that every real number y is greater than x.,,fixed witness
+Sb3b60f1935229a71-5,testing,There is at least one real number x such that every real number y is greater than x.,,fixed witness
+S7041833b50b7569f-3,training,"Given a freely chosen rational number x, x² > 0 whenever x > 0.",,unchanged
+S7041833b50b7569f-0,training,"For every rational number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7041833b50b7569f-6,training,"For an arbitrary rational number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7041833b50b7569f-1,training,"Given any rational number x, x² > 0 whenever x > 0.",,unchanged
+S7041833b50b7569f-5,training,"Given an arbitrary rational number x, x² > 0 whenever x > 0.",,unchanged
+S7041833b50b7569f-2,training,"For each rational number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7041833b50b7569f-4,training,"For any rational number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7041833b50b7569f-7,training,"For every choice of a rational number x, x² > 0 whenever x > 0.",,unchanged
+S647599e6d2e9ab1e-0,testing,There exists a natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-5,testing,There is at least one natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-1,testing,There is a natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-3,testing,There is some natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-2,testing,We can find a natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-4,testing,One can choose a natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-7,testing,We may select a natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S647599e6d2e9ab1e-6,testing,There exists some natural number x such that every natural number y is less than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S7d843d2aa6417709-6,training,"For an arbitrary real number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7d843d2aa6417709-4,training,"For any real number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7d843d2aa6417709-7,training,"For every choice of a real number x, x² > 0 whenever x > 0.",,unchanged
+S7d843d2aa6417709-2,training,"For each real number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S7d843d2aa6417709-1,training,"Given any real number x, x² > 0 whenever x > 0.",,unchanged
+S7d843d2aa6417709-5,training,"Given an arbitrary real number x, x² > 0 whenever x > 0.",,unchanged
+S7d843d2aa6417709-3,training,"Given a freely chosen real number x, x² > 0 whenever x > 0.",,unchanged
+S7d843d2aa6417709-0,training,"For every real number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S520e311af3d16733-3,training,"Given a freely chosen integer x, x² > 0 whenever x ≥ 0.",,unchanged
+S520e311af3d16733-6,training,"For an arbitrary integer x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S520e311af3d16733-0,training,"For every integer x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S520e311af3d16733-2,training,"For each integer x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S520e311af3d16733-1,training,"Given any integer x, x² > 0 whenever x ≥ 0.",,unchanged
+S520e311af3d16733-4,training,"For any integer x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S520e311af3d16733-5,training,"Given an arbitrary integer x, x² > 0 whenever x ≥ 0.",,unchanged
+S520e311af3d16733-7,training,"For every choice of an integer x, x² > 0 whenever x ≥ 0.",,unchanged
+Sfd1548990fa2f927-4,training,"For any integer x, we may select an integer y such that y < x.",,unchanged
+Sfd1548990fa2f927-5,training,"Given an arbitrary integer x, there exists an integer y such that y is less than x.",,unchanged
+Sfd1548990fa2f927-3,training,"Given a freely chosen integer x, there exists some integer y such that y is less than x.",,unchanged
+Sfd1548990fa2f927-0,training,"For every integer x, there is some integer y such that y < x.",,unchanged
+Sfd1548990fa2f927-2,training,"For each integer x, there is at least one integer y such that y < x.",,unchanged
+Sfd1548990fa2f927-7,training,"For every choice of an integer x, we can find an integer y such that y is less than x.",,unchanged
+Sfd1548990fa2f927-1,training,"Given any integer x, one can choose an integer y such that y is less than x.",,unchanged
+Sfd1548990fa2f927-6,training,"For an arbitrary integer x, there is an integer y such that y < x.",,unchanged
+Sb0e7fae923538861-0,training,"For every positive natural number x, (x + 1) differs from 3.",,unchanged
+Sb0e7fae923538861-6,training,"For an arbitrary positive natural number x, (x + 1) differs from 3.",,unchanged
+Sb0e7fae923538861-5,training,"Given an arbitrary positive natural number x, (x + 1) ≠ 3.",,unchanged
+Sb0e7fae923538861-7,training,"For every choice of a positive natural number x, (x + 1) ≠ 3.",,unchanged
+Sb0e7fae923538861-3,training,"Given a freely chosen positive natural number x, (x + 1) ≠ 3.",,unchanged
+Sb0e7fae923538861-4,training,"For any positive natural number x, (x + 1) differs from 3.",,unchanged
+Sb0e7fae923538861-1,training,"Given any positive natural number x, (x + 1) ≠ 3.",,unchanged
+Sb0e7fae923538861-2,training,"For each positive natural number x, (x + 1) differs from 3.",,unchanged
+Sc241800a0b6b0cbc-7,training,"For every choice of a real number x, we can find a real number y such that y is at most x.",,unchanged
+Sc241800a0b6b0cbc-5,training,"Given an arbitrary real number x, there exists a real number y such that y is at most x.",,unchanged
+Sc241800a0b6b0cbc-2,training,"For each real number x, there is at least one real number y such that y ≤ x.",,unchanged
+Sc241800a0b6b0cbc-6,training,"For an arbitrary real number x, there is a real number y such that y ≤ x.",,unchanged
+Sc241800a0b6b0cbc-1,training,"Given any real number x, one can choose a real number y such that y is at most x.",,unchanged
+Sc241800a0b6b0cbc-3,training,"Given a freely chosen real number x, there exists some real number y such that y is at most x.",,unchanged
+Sc241800a0b6b0cbc-0,training,"For every real number x, there is some real number y such that y ≤ x.",,unchanged
+Sc241800a0b6b0cbc-4,training,"For any real number x, we may select a real number y such that y ≤ x.",,unchanged
+S96c7a53d73bee274-6,training,"For an arbitrary rational number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S96c7a53d73bee274-5,training,"Given an arbitrary rational number x, x² > 0 whenever x ≥ 0.",,unchanged
+S96c7a53d73bee274-2,training,"For each rational number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S96c7a53d73bee274-0,training,"For every rational number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S96c7a53d73bee274-1,training,"Given any rational number x, x² > 0 whenever x ≥ 0.",,unchanged
+S96c7a53d73bee274-3,training,"Given a freely chosen rational number x, x² > 0 whenever x ≥ 0.",,unchanged
+S96c7a53d73bee274-4,training,"For any rational number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S96c7a53d73bee274-7,training,"For every choice of a rational number x, x² > 0 whenever x ≥ 0.",,unchanged
+S9f0976ffe5af81ca-3,validation,There is some real number x such that x² ≤ 9.,,unchanged
+S9f0976ffe5af81ca-7,validation,We may select a real number x such that x² ≤ 9.,,unchanged
+S9f0976ffe5af81ca-6,validation,There exists some real number x such that the square of x is at most 9.,,unchanged
+S9f0976ffe5af81ca-5,validation,There is at least one real number x such that x² ≤ 9.,,unchanged
+S9f0976ffe5af81ca-2,validation,We can find a real number x such that the square of x is at most 9.,,unchanged
+S9f0976ffe5af81ca-1,validation,There is a real number x such that x² ≤ 9.,,unchanged
+S9f0976ffe5af81ca-0,validation,There exists a real number x such that the square of x is at most 9.,,unchanged
+S9f0976ffe5af81ca-4,validation,One can choose a real number x such that the square of x is at most 9.,,unchanged
+S61d7c8c476bdfc10-5,training,"Given an arbitrary integer x, x² > 0 whenever x < 3.",,unchanged
+S61d7c8c476bdfc10-6,training,"For an arbitrary integer x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S61d7c8c476bdfc10-2,training,"For each integer x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S61d7c8c476bdfc10-7,training,"For every choice of an integer x, x² > 0 whenever x < 3.",,unchanged
+S61d7c8c476bdfc10-0,training,"For every integer x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S61d7c8c476bdfc10-1,training,"Given any integer x, x² > 0 whenever x < 3.",,unchanged
+S61d7c8c476bdfc10-4,training,"For any integer x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S61d7c8c476bdfc10-3,training,"Given a freely chosen integer x, x² > 0 whenever x < 3.",,unchanged
+Sf8ea851c44e2475f-6,testing,There exists some natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-7,testing,We may select a natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-2,testing,We can find a natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-5,testing,There is at least one natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-1,testing,There is a natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-3,testing,There is some natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-4,testing,One can choose a natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+Sf8ea851c44e2475f-0,testing,There exists a natural number x such that every natural number y is greater than x.,Natural numbers include zero.,"fixed witness, domain convention"
+S2cf09ee164e7e24b-7,training,"For every choice of a natural number x, x² > 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-0,training,"For every natural number x, if x is at least 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-6,training,"For an arbitrary natural number x, if x is at least 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-4,training,"For any natural number x, if x is at least 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-5,training,"Given an arbitrary natural number x, x² > 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-3,training,"Given a freely chosen natural number x, x² > 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-1,training,"Given any natural number x, x² > 0 whenever x ≥ 0.",Natural numbers include zero.,domain convention
+S2cf09ee164e7e24b-2,training,"For each natural number x, if x is at least 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+S56a07e36dbb2ccab-7,validation,We may select a rational number x such that (x + 1) ≠ 3.,,unchanged
+S56a07e36dbb2ccab-6,validation,There exists some rational number x such that (x + 1) differs from 3.,,unchanged
+S56a07e36dbb2ccab-2,validation,We can find a rational number x such that (x + 1) differs from 3.,,unchanged
+S56a07e36dbb2ccab-3,validation,There is some rational number x such that (x + 1) ≠ 3.,,unchanged
+S56a07e36dbb2ccab-5,validation,There is at least one rational number x such that (x + 1) ≠ 3.,,unchanged
+S56a07e36dbb2ccab-1,validation,There is a rational number x such that (x + 1) ≠ 3.,,unchanged
+S56a07e36dbb2ccab-0,validation,There exists a rational number x such that (x + 1) differs from 3.,,unchanged
+S56a07e36dbb2ccab-4,validation,One can choose a rational number x such that (x + 1) differs from 3.,,unchanged
+Sa1abf55e2d27cf8c-3,training,"Given a freely chosen rational number x, x² > 0 whenever x ≠ 0.",,unchanged
+Sa1abf55e2d27cf8c-6,training,"For an arbitrary rational number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+Sa1abf55e2d27cf8c-0,training,"For every rational number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+Sa1abf55e2d27cf8c-7,training,"For every choice of a rational number x, x² > 0 whenever x ≠ 0.",,unchanged
+Sa1abf55e2d27cf8c-2,training,"For each rational number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+Sa1abf55e2d27cf8c-1,training,"Given any rational number x, x² > 0 whenever x ≠ 0.",,unchanged
+Sa1abf55e2d27cf8c-4,training,"For any rational number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+Sa1abf55e2d27cf8c-5,training,"Given an arbitrary rational number x, x² > 0 whenever x ≠ 0.",,unchanged
+Sa9885c9f88a55ba6-4,training,"For any real number x, x is less than 4.",,unchanged
+Sa9885c9f88a55ba6-0,training,"For every real number x, x is less than 4.",,unchanged
+Sa9885c9f88a55ba6-2,training,"For each real number x, x is less than 4.",,unchanged
+Sa9885c9f88a55ba6-7,training,"For every choice of a real number x, x < 4.",,unchanged
+Sa9885c9f88a55ba6-3,training,"Given a freely chosen real number x, x < 4.",,unchanged
+Sa9885c9f88a55ba6-1,training,"Given any real number x, x < 4.",,unchanged
+Sa9885c9f88a55ba6-5,training,"Given an arbitrary real number x, x < 4.",,unchanged
+Sa9885c9f88a55ba6-6,training,"For an arbitrary real number x, x is less than 4.",,unchanged
+Sb3b90c27e5d7f281-3,training,"Given a freely chosen natural number x, x ≥ 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-5,training,"Given an arbitrary natural number x, x ≥ 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-7,training,"For every choice of a natural number x, x ≥ 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-6,training,"For an arbitrary natural number x, x is at least 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-4,training,"For any natural number x, x is at least 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-2,training,"For each natural number x, x is at least 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-0,training,"For every natural number x, x is at least 1.",Natural numbers include zero.,domain convention
+Sb3b90c27e5d7f281-1,training,"Given any natural number x, x ≥ 1.",Natural numbers include zero.,domain convention
+Sf012ff5f515c1123-3,training,"Given a freely chosen positive natural number x, x < 4.",,unchanged
+Sf012ff5f515c1123-7,training,"For every choice of a positive natural number x, x < 4.",,unchanged
+Sf012ff5f515c1123-5,training,"Given an arbitrary positive natural number x, x < 4.",,unchanged
+Sf012ff5f515c1123-2,training,"For each positive natural number x, x is less than 4.",,unchanged
+Sf012ff5f515c1123-1,training,"Given any positive natural number x, x < 4.",,unchanged
+Sf012ff5f515c1123-0,training,"For every positive natural number x, x is less than 4.",,unchanged
+Sf012ff5f515c1123-6,training,"For an arbitrary positive natural number x, x is less than 4.",,unchanged
+Sf012ff5f515c1123-4,training,"For any positive natural number x, x is less than 4.",,unchanged
+Se9c491a6f1ff4954-5,validation,There is at least one integer x such that (x > 1) and (x < 4).,,unchanged
+Se9c491a6f1ff4954-4,validation,One can choose an integer x such that (x is greater than 1) and (x is less than 4).,,unchanged
+Se9c491a6f1ff4954-3,validation,There is some integer x such that (x > 1) and (x < 4).,,unchanged
+Se9c491a6f1ff4954-6,validation,There exists some integer x such that (x is greater than 1) and (x is less than 4).,,unchanged
+Se9c491a6f1ff4954-2,validation,We can find an integer x such that (x is greater than 1) and (x is less than 4).,,unchanged
+Se9c491a6f1ff4954-1,validation,There is an integer x such that (x > 1) and (x < 4).,,unchanged
+Se9c491a6f1ff4954-0,validation,There exists an integer x such that (x is greater than 1) and (x is less than 4).,,unchanged
+Se9c491a6f1ff4954-7,validation,We may select an integer x such that (x > 1) and (x < 4).,,unchanged
+Sc234210dee233028-5,training,"Given an arbitrary rational number x, x² > 0 whenever x < 3.",,unchanged
+Sc234210dee233028-3,training,"Given a freely chosen rational number x, x² > 0 whenever x < 3.",,unchanged
+Sc234210dee233028-6,training,"For an arbitrary rational number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sc234210dee233028-1,training,"Given any rational number x, x² > 0 whenever x < 3.",,unchanged
+Sc234210dee233028-0,training,"For every rational number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sc234210dee233028-4,training,"For any rational number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sc234210dee233028-2,training,"For each rational number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sc234210dee233028-7,training,"For every choice of a rational number x, x² > 0 whenever x < 3.",,unchanged
+S7c04f79340765aa6-1,testing,There is a positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-3,testing,There is some positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-2,testing,We can find a positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-0,testing,There exists a positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-5,testing,There is at least one positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-7,testing,We may select a positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-6,testing,There exists some positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7c04f79340765aa6-4,testing,One can choose a positive natural number x such that every positive natural number y is less than x.,,fixed witness
+S7a24af446ce45d00-3,training,"Given a freely chosen natural number x, there exists some natural number y such that y is greater than x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-1,training,"Given any natural number x, one can choose a natural number y such that y is greater than x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-0,training,"For every natural number x, there is some natural number y such that y > x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-4,training,"For any natural number x, we may select a natural number y such that y > x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-5,training,"Given an arbitrary natural number x, there exists a natural number y such that y is greater than x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-2,training,"For each natural number x, there is at least one natural number y such that y > x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-7,training,"For every choice of a natural number x, we can find a natural number y such that y is greater than x.",Natural numbers include zero.,domain convention
+S7a24af446ce45d00-6,training,"For an arbitrary natural number x, there is a natural number y such that y > x.",Natural numbers include zero.,domain convention
+S58c7aa467523c72d-2,training,"For each integer x, (2 * x) is greater than 5.",,unchanged
+S58c7aa467523c72d-3,training,"Given a freely chosen integer x, (2 * x) > 5.",,unchanged
+S58c7aa467523c72d-6,training,"For an arbitrary integer x, (2 * x) is greater than 5.",,unchanged
+S58c7aa467523c72d-4,training,"For any integer x, (2 * x) is greater than 5.",,unchanged
+S58c7aa467523c72d-1,training,"Given any integer x, (2 * x) > 5.",,unchanged
+S58c7aa467523c72d-7,training,"For every choice of an integer x, (2 * x) > 5.",,unchanged
+S58c7aa467523c72d-0,training,"For every integer x, (2 * x) is greater than 5.",,unchanged
+S58c7aa467523c72d-5,training,"Given an arbitrary integer x, (2 * x) > 5.",,unchanged
+S6e4b19b9815c6e27-2,training,"For each positive natural number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S6e4b19b9815c6e27-7,training,"For every choice of a positive natural number x, x² > 0 whenever x ≠ 0.",,unchanged
+S6e4b19b9815c6e27-1,training,"Given any positive natural number x, x² > 0 whenever x ≠ 0.",,unchanged
+S6e4b19b9815c6e27-4,training,"For any positive natural number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S6e4b19b9815c6e27-3,training,"Given a freely chosen positive natural number x, x² > 0 whenever x ≠ 0.",,unchanged
+S6e4b19b9815c6e27-0,training,"For every positive natural number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S6e4b19b9815c6e27-6,training,"For an arbitrary positive natural number x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S6e4b19b9815c6e27-5,training,"Given an arbitrary positive natural number x, x² > 0 whenever x ≠ 0.",,unchanged
+S09e86fb9db578e6a-5,training,"Given an arbitrary positive natural number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S09e86fb9db578e6a-0,training,"For every positive natural number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S09e86fb9db578e6a-2,training,"For each positive natural number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S09e86fb9db578e6a-6,training,"For an arbitrary positive natural number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S09e86fb9db578e6a-3,training,"Given a freely chosen positive natural number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S09e86fb9db578e6a-7,training,"For every choice of a positive natural number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S09e86fb9db578e6a-4,training,"For any positive natural number x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S09e86fb9db578e6a-1,training,"Given any positive natural number x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S40941bc4b7f55f4e-4,training,"For any rational number x, we may select a rational number y such that y ≤ x.",,unchanged
+S40941bc4b7f55f4e-3,training,"Given a freely chosen rational number x, there exists some rational number y such that y is at most x.",,unchanged
+S40941bc4b7f55f4e-7,training,"For every choice of a rational number x, we can find a rational number y such that y is at most x.",,unchanged
+S40941bc4b7f55f4e-2,training,"For each rational number x, there is at least one rational number y such that y ≤ x.",,unchanged
+S40941bc4b7f55f4e-5,training,"Given an arbitrary rational number x, there exists a rational number y such that y is at most x.",,unchanged
+S40941bc4b7f55f4e-0,training,"For every rational number x, there is some rational number y such that y ≤ x.",,unchanged
+S40941bc4b7f55f4e-1,training,"Given any rational number x, one can choose a rational number y such that y is at most x.",,unchanged
+S40941bc4b7f55f4e-6,training,"For an arbitrary rational number x, there is a rational number y such that y ≤ x.",,unchanged
+S89c3aac448ab3914-0,training,"For every natural number x, x is less than 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-5,training,"Given an arbitrary natural number x, x < 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-6,training,"For an arbitrary natural number x, x is less than 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-7,training,"For every choice of a natural number x, x < 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-3,training,"Given a freely chosen natural number x, x < 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-2,training,"For each natural number x, x is less than 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-4,training,"For any natural number x, x is less than 4.",Natural numbers include zero.,domain convention
+S89c3aac448ab3914-1,training,"Given any natural number x, x < 4.",Natural numbers include zero.,domain convention
+S801d02f1df10543d-6,validation,There exists some integer x such that (2 * x) is greater than 5.,,unchanged
+S801d02f1df10543d-3,validation,There is some integer x such that (2 * x) > 5.,,unchanged
+S801d02f1df10543d-4,validation,One can choose an integer x such that (2 * x) is greater than 5.,,unchanged
+S801d02f1df10543d-0,validation,There exists an integer x such that (2 * x) is greater than 5.,,unchanged
+S801d02f1df10543d-7,validation,We may select an integer x such that (2 * x) > 5.,,unchanged
+S801d02f1df10543d-1,validation,There is an integer x such that (2 * x) > 5.,,unchanged
+S801d02f1df10543d-5,validation,There is at least one integer x such that (2 * x) > 5.,,unchanged
+S801d02f1df10543d-2,validation,We can find an integer x such that (2 * x) is greater than 5.,,unchanged
+S5e7df2ce7ec13401-5,training,"Given an arbitrary positive natural number x, x² > 0 whenever x ≥ 0.",,unchanged
+S5e7df2ce7ec13401-7,training,"For every choice of a positive natural number x, x² > 0 whenever x ≥ 0.",,unchanged
+S5e7df2ce7ec13401-3,training,"Given a freely chosen positive natural number x, x² > 0 whenever x ≥ 0.",,unchanged
+S5e7df2ce7ec13401-1,training,"Given any positive natural number x, x² > 0 whenever x ≥ 0.",,unchanged
+S5e7df2ce7ec13401-0,training,"For every positive natural number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S5e7df2ce7ec13401-6,training,"For an arbitrary positive natural number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S5e7df2ce7ec13401-4,training,"For any positive natural number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S5e7df2ce7ec13401-2,training,"For each positive natural number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S2ed68990b4f0f864-7,training,"For every choice of a real number x, x² > 0 whenever x < 3.",,unchanged
+S2ed68990b4f0f864-2,training,"For each real number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S2ed68990b4f0f864-6,training,"For an arbitrary real number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S2ed68990b4f0f864-4,training,"For any real number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S2ed68990b4f0f864-5,training,"Given an arbitrary real number x, x² > 0 whenever x < 3.",,unchanged
+S2ed68990b4f0f864-1,training,"Given any real number x, x² > 0 whenever x < 3.",,unchanged
+S2ed68990b4f0f864-0,training,"For every real number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+S2ed68990b4f0f864-3,training,"Given a freely chosen real number x, x² > 0 whenever x < 3.",,unchanged
+S84685aa0feb54fda-2,validation,We can find a natural number x such that the square of x is at most 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-7,validation,We may select a natural number x such that x² ≤ 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-3,validation,There is some natural number x such that x² ≤ 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-5,validation,There is at least one natural number x such that x² ≤ 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-0,validation,There exists a natural number x such that the square of x is at most 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-1,validation,There is a natural number x such that x² ≤ 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-4,validation,One can choose a natural number x such that the square of x is at most 9.,Natural numbers include zero.,domain convention
+S84685aa0feb54fda-6,validation,There exists some natural number x such that the square of x is at most 9.,Natural numbers include zero.,domain convention
+Se8a3bd276d90a8bb-2,training,"For each positive natural number x, there is at least one positive natural number y such that y ≤ x.",,unchanged
+Se8a3bd276d90a8bb-5,training,"Given an arbitrary positive natural number x, there exists a positive natural number y such that y is at most x.",,unchanged
+Se8a3bd276d90a8bb-3,training,"Given a freely chosen positive natural number x, there exists some positive natural number y such that y is at most x.",,unchanged
+Se8a3bd276d90a8bb-0,training,"For every positive natural number x, there is some positive natural number y such that y ≤ x.",,unchanged
+Se8a3bd276d90a8bb-1,training,"Given any positive natural number x, one can choose a positive natural number y such that y is at most x.",,unchanged
+Se8a3bd276d90a8bb-4,training,"For any positive natural number x, we may select a positive natural number y such that y ≤ x.",,unchanged
+Se8a3bd276d90a8bb-6,training,"For an arbitrary positive natural number x, there is a positive natural number y such that y ≤ x.",,unchanged
+Se8a3bd276d90a8bb-7,training,"For every choice of a positive natural number x, we can find a positive natural number y such that y is at most x.",,unchanged
+S64beb8e695347332-6,validation,There exists some rational number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S64beb8e695347332-3,validation,There is some rational number x such that (x > 1) and (x < 4).,,unchanged
+S64beb8e695347332-4,validation,One can choose a rational number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S64beb8e695347332-0,validation,There exists a rational number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S64beb8e695347332-1,validation,There is a rational number x such that (x > 1) and (x < 4).,,unchanged
+S64beb8e695347332-7,validation,We may select a rational number x such that (x > 1) and (x < 4).,,unchanged
+S64beb8e695347332-5,validation,There is at least one rational number x such that (x > 1) and (x < 4).,,unchanged
+S64beb8e695347332-2,validation,We can find a rational number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S007cd183e7b7a1a2-6,training,"For an arbitrary integer x, there is an integer y such that y = x.",,unchanged
+S007cd183e7b7a1a2-7,training,"For every choice of an integer x, we can find an integer y such that y equals x.",,unchanged
+S007cd183e7b7a1a2-0,training,"For every integer x, there is some integer y such that y = x.",,unchanged
+S007cd183e7b7a1a2-5,training,"Given an arbitrary integer x, there exists an integer y such that y equals x.",,unchanged
+S007cd183e7b7a1a2-3,training,"Given a freely chosen integer x, there exists some integer y such that y equals x.",,unchanged
+S007cd183e7b7a1a2-1,training,"Given any integer x, one can choose an integer y such that y equals x.",,unchanged
+S007cd183e7b7a1a2-4,training,"For any integer x, we may select an integer y such that y = x.",,unchanged
+S007cd183e7b7a1a2-2,training,"For each integer x, there is at least one integer y such that y = x.",,unchanged
+S4d808750229b81fb-4,training,"For any real number x, we may select a real number y such that y = x.",,unchanged
+S4d808750229b81fb-1,training,"Given any real number x, one can choose a real number y such that y equals x.",,unchanged
+S4d808750229b81fb-3,training,"Given a freely chosen real number x, there exists some real number y such that y equals x.",,unchanged
+S4d808750229b81fb-6,training,"For an arbitrary real number x, there is a real number y such that y = x.",,unchanged
+S4d808750229b81fb-5,training,"Given an arbitrary real number x, there exists a real number y such that y equals x.",,unchanged
+S4d808750229b81fb-2,training,"For each real number x, there is at least one real number y such that y = x.",,unchanged
+S4d808750229b81fb-7,training,"For every choice of a real number x, we can find a real number y such that y equals x.",,unchanged
+S4d808750229b81fb-0,training,"For every real number x, there is some real number y such that y = x.",,unchanged
+S0633e2b06ab8f5ca-7,training,"For every choice of an integer x, (x + 1) ≠ 3.",,unchanged
+S0633e2b06ab8f5ca-5,training,"Given an arbitrary integer x, (x + 1) ≠ 3.",,unchanged
+S0633e2b06ab8f5ca-4,training,"For any integer x, (x + 1) differs from 3.",,unchanged
+S0633e2b06ab8f5ca-1,training,"Given any integer x, (x + 1) ≠ 3.",,unchanged
+S0633e2b06ab8f5ca-0,training,"For every integer x, (x + 1) differs from 3.",,unchanged
+S0633e2b06ab8f5ca-2,training,"For each integer x, (x + 1) differs from 3.",,unchanged
+S0633e2b06ab8f5ca-3,training,"Given a freely chosen integer x, (x + 1) ≠ 3.",,unchanged
+S0633e2b06ab8f5ca-6,training,"For an arbitrary integer x, (x + 1) differs from 3.",,unchanged
+S5eacec8fff1577df-5,training,There is at least one integer x such that x < 4.,,unchanged
+S5eacec8fff1577df-3,training,There is some integer x such that x < 4.,,unchanged
+S5eacec8fff1577df-1,training,There is an integer x such that x < 4.,,unchanged
+S5eacec8fff1577df-4,training,One can choose an integer x such that x is less than 4.,,unchanged
+S5eacec8fff1577df-2,training,We can find an integer x such that x is less than 4.,,unchanged
+S5eacec8fff1577df-7,training,We may select an integer x such that x < 4.,,unchanged
+S5eacec8fff1577df-6,training,There exists some integer x such that x is less than 4.,,unchanged
+S5eacec8fff1577df-0,training,There exists an integer x such that x is less than 4.,,unchanged
+S0c3aa9caaa316eff-1,training,There is an integer x such that x ≥ 1.,,unchanged
+S0c3aa9caaa316eff-2,training,We can find an integer x such that x is at least 1.,,unchanged
+S0c3aa9caaa316eff-6,training,There exists some integer x such that x is at least 1.,,unchanged
+S0c3aa9caaa316eff-4,training,One can choose an integer x such that x is at least 1.,,unchanged
+S0c3aa9caaa316eff-7,training,We may select an integer x such that x ≥ 1.,,unchanged
+S0c3aa9caaa316eff-3,training,There is some integer x such that x ≥ 1.,,unchanged
+S0c3aa9caaa316eff-5,training,There is at least one integer x such that x ≥ 1.,,unchanged
+S0c3aa9caaa316eff-0,training,There exists an integer x such that x is at least 1.,,unchanged
+S9803d26d12a74edb-0,training,"For every integer x, there is some integer y such that y ≤ x.",,unchanged
+S9803d26d12a74edb-6,training,"For an arbitrary integer x, there is an integer y such that y ≤ x.",,unchanged
+S9803d26d12a74edb-5,training,"Given an arbitrary integer x, there exists an integer y such that y is at most x.",,unchanged
+S9803d26d12a74edb-7,training,"For every choice of an integer x, we can find an integer y such that y is at most x.",,unchanged
+S9803d26d12a74edb-4,training,"For any integer x, we may select an integer y such that y ≤ x.",,unchanged
+S9803d26d12a74edb-1,training,"Given any integer x, one can choose an integer y such that y is at most x.",,unchanged
+S9803d26d12a74edb-2,training,"For each integer x, there is at least one integer y such that y ≤ x.",,unchanged
+S9803d26d12a74edb-3,training,"Given a freely chosen integer x, there exists some integer y such that y is at most x.",,unchanged
+S98a28e08cab501a9-3,training,"Given a freely chosen natural number x, there exists some natural number y such that y is at most x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-6,training,"For an arbitrary natural number x, there is a natural number y such that y ≤ x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-0,training,"For every natural number x, there is some natural number y such that y ≤ x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-7,training,"For every choice of a natural number x, we can find a natural number y such that y is at most x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-1,training,"Given any natural number x, one can choose a natural number y such that y is at most x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-2,training,"For each natural number x, there is at least one natural number y such that y ≤ x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-4,training,"For any natural number x, we may select a natural number y such that y ≤ x.",Natural numbers include zero.,domain convention
+S98a28e08cab501a9-5,training,"Given an arbitrary natural number x, there exists a natural number y such that y is at most x.",Natural numbers include zero.,domain convention
+Sc6f5138a9ceb7a89-4,training,"For any positive natural number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc6f5138a9ceb7a89-6,training,"For an arbitrary positive natural number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc6f5138a9ceb7a89-5,training,"Given an arbitrary positive natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc6f5138a9ceb7a89-0,training,"For every positive natural number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc6f5138a9ceb7a89-7,training,"For every choice of a positive natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc6f5138a9ceb7a89-3,training,"Given a freely chosen positive natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sc6f5138a9ceb7a89-2,training,"For each positive natural number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+Sc6f5138a9ceb7a89-1,training,"Given any positive natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+Sd3d4ddd2ccb8a344-6,training,"For an arbitrary natural number x, if x is greater than 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-4,training,"For any natural number x, if x is greater than 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-0,training,"For every natural number x, if x is greater than 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-1,training,"Given any natural number x, x² > 0 whenever x > 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-5,training,"Given an arbitrary natural number x, x² > 0 whenever x > 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-2,training,"For each natural number x, if x is greater than 0, then the square of x is greater than 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-3,training,"Given a freely chosen natural number x, x² > 0 whenever x > 0.",Natural numbers include zero.,domain convention
+Sd3d4ddd2ccb8a344-7,training,"For every choice of a natural number x, x² > 0 whenever x > 0.",Natural numbers include zero.,domain convention
+S16934daa3b48a630-0,training,There exists a real number x such that x is less than 4.,,unchanged
+S16934daa3b48a630-1,training,There is a real number x such that x < 4.,,unchanged
+S16934daa3b48a630-4,training,One can choose a real number x such that x is less than 4.,,unchanged
+S16934daa3b48a630-2,training,We can find a real number x such that x is less than 4.,,unchanged
+S16934daa3b48a630-6,training,There exists some real number x such that x is less than 4.,,unchanged
+S16934daa3b48a630-7,training,We may select a real number x such that x < 4.,,unchanged
+S16934daa3b48a630-3,training,There is some real number x such that x < 4.,,unchanged
+S16934daa3b48a630-5,training,There is at least one real number x such that x < 4.,,unchanged
+S13c01a88845b5b2b-7,training,"For every choice of a positive natural number x, we can find a positive natural number y such that y equals x.",,unchanged
+S13c01a88845b5b2b-3,training,"Given a freely chosen positive natural number x, there exists some positive natural number y such that y equals x.",,unchanged
+S13c01a88845b5b2b-5,training,"Given an arbitrary positive natural number x, there exists a positive natural number y such that y equals x.",,unchanged
+S13c01a88845b5b2b-2,training,"For each positive natural number x, there is at least one positive natural number y such that y = x.",,unchanged
+S13c01a88845b5b2b-4,training,"For any positive natural number x, we may select a positive natural number y such that y = x.",,unchanged
+S13c01a88845b5b2b-6,training,"For an arbitrary positive natural number x, there is a positive natural number y such that y = x.",,unchanged
+S13c01a88845b5b2b-1,training,"Given any positive natural number x, one can choose a positive natural number y such that y equals x.",,unchanged
+S13c01a88845b5b2b-0,training,"For every positive natural number x, there is some positive natural number y such that y = x.",,unchanged
+S53fb2ba482f837e0-4,training,"For any positive natural number x, the square of x is at most 9.",,unchanged
+S53fb2ba482f837e0-6,training,"For an arbitrary positive natural number x, the square of x is at most 9.",,unchanged
+S53fb2ba482f837e0-7,training,"For every choice of a positive natural number x, x² ≤ 9.",,unchanged
+S53fb2ba482f837e0-5,training,"Given an arbitrary positive natural number x, x² ≤ 9.",,unchanged
+S53fb2ba482f837e0-1,training,"Given any positive natural number x, x² ≤ 9.",,unchanged
+S53fb2ba482f837e0-3,training,"Given a freely chosen positive natural number x, x² ≤ 9.",,unchanged
+S53fb2ba482f837e0-2,training,"For each positive natural number x, the square of x is at most 9.",,unchanged
+S53fb2ba482f837e0-0,training,"For every positive natural number x, the square of x is at most 9.",,unchanged
+S3e69ddf5aede6b23-7,testing,We may select a natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-5,testing,There is at least one natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-6,testing,There exists some natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-3,testing,There is some natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-4,testing,One can choose a natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-0,testing,There exists a natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-2,testing,We can find a natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S3e69ddf5aede6b23-1,testing,There is a natural number x such that every natural number y is at most x.,Natural numbers include zero.,"fixed witness, domain convention"
+S95f6800f16f9a6ce-5,training,"Given an arbitrary real number x, (x + 1) ≠ 3.",,unchanged
+S95f6800f16f9a6ce-3,training,"Given a freely chosen real number x, (x + 1) ≠ 3.",,unchanged
+S95f6800f16f9a6ce-7,training,"For every choice of a real number x, (x + 1) ≠ 3.",,unchanged
+S95f6800f16f9a6ce-6,training,"For an arbitrary real number x, (x + 1) differs from 3.",,unchanged
+S95f6800f16f9a6ce-1,training,"Given any real number x, (x + 1) ≠ 3.",,unchanged
+S95f6800f16f9a6ce-4,training,"For any real number x, (x + 1) differs from 3.",,unchanged
+S95f6800f16f9a6ce-2,training,"For each real number x, (x + 1) differs from 3.",,unchanged
+S95f6800f16f9a6ce-0,training,"For every real number x, (x + 1) differs from 3.",,unchanged
+S6a8eea62b167fbe6-5,testing,There is at least one positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-7,testing,We may select a positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-6,testing,There exists some positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-0,testing,There exists a positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-4,testing,One can choose a positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-1,testing,There is a positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-2,testing,We can find a positive natural number x such that every positive natural number y equals x.,,fixed witness
+S6a8eea62b167fbe6-3,testing,There is some positive natural number x such that every positive natural number y equals x.,,fixed witness
+Sa486eee509941715-2,training,"For each real number x, there is at least one real number y such that y ≥ x.",,unchanged
+Sa486eee509941715-3,training,"Given a freely chosen real number x, there exists some real number y such that y is at least x.",,unchanged
+Sa486eee509941715-0,training,"For every real number x, there is some real number y such that y ≥ x.",,unchanged
+Sa486eee509941715-1,training,"Given any real number x, one can choose a real number y such that y is at least x.",,unchanged
+Sa486eee509941715-6,training,"For an arbitrary real number x, there is a real number y such that y ≥ x.",,unchanged
+Sa486eee509941715-4,training,"For any real number x, we may select a real number y such that y ≥ x.",,unchanged
+Sa486eee509941715-5,training,"Given an arbitrary real number x, there exists a real number y such that y is at least x.",,unchanged
+Sa486eee509941715-7,training,"For every choice of a real number x, we can find a real number y such that y is at least x.",,unchanged
+Sbc52636bfbf29650-7,testing,We may select a real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-2,testing,We can find a real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-5,testing,There is at least one real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-6,testing,There exists some real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-1,testing,There is a real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-4,testing,One can choose a real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-0,testing,There exists a real number x such that every real number y is at most x.,,fixed witness
+Sbc52636bfbf29650-3,testing,There is some real number x such that every real number y is at most x.,,fixed witness
+Sacfac4c3f76da960-7,training,"For every choice of a rational number x, we can find a rational number y such that y is less than x.",,unchanged
+Sacfac4c3f76da960-6,training,"For an arbitrary rational number x, there is a rational number y such that y < x.",,unchanged
+Sacfac4c3f76da960-0,training,"For every rational number x, there is some rational number y such that y < x.",,unchanged
+Sacfac4c3f76da960-1,training,"Given any rational number x, one can choose a rational number y such that y is less than x.",,unchanged
+Sacfac4c3f76da960-4,training,"For any rational number x, we may select a rational number y such that y < x.",,unchanged
+Sacfac4c3f76da960-3,training,"Given a freely chosen rational number x, there exists some rational number y such that y is less than x.",,unchanged
+Sacfac4c3f76da960-5,training,"Given an arbitrary rational number x, there exists a rational number y such that y is less than x.",,unchanged
+Sacfac4c3f76da960-2,training,"For each rational number x, there is at least one rational number y such that y < x.",,unchanged
+See53545effe5149f-4,validation,One can choose a real number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+See53545effe5149f-1,validation,There is a real number x such that (x > 1) and (x < 4).,,unchanged
+See53545effe5149f-7,validation,We may select a real number x such that (x > 1) and (x < 4).,,unchanged
+See53545effe5149f-5,validation,There is at least one real number x such that (x > 1) and (x < 4).,,unchanged
+See53545effe5149f-2,validation,We can find a real number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+See53545effe5149f-0,validation,There exists a real number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+See53545effe5149f-6,validation,There exists some real number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+See53545effe5149f-3,validation,There is some real number x such that (x > 1) and (x < 4).,,unchanged
+Sb0530d337383ade8-3,training,"Given a freely chosen real number x, there exists some real number y such that y is less than x.",,unchanged
+Sb0530d337383ade8-4,training,"For any real number x, we may select a real number y such that y < x.",,unchanged
+Sb0530d337383ade8-6,training,"For an arbitrary real number x, there is a real number y such that y < x.",,unchanged
+Sb0530d337383ade8-0,training,"For every real number x, there is some real number y such that y < x.",,unchanged
+Sb0530d337383ade8-2,training,"For each real number x, there is at least one real number y such that y < x.",,unchanged
+Sb0530d337383ade8-7,training,"For every choice of a real number x, we can find a real number y such that y is less than x.",,unchanged
+Sb0530d337383ade8-1,training,"Given any real number x, one can choose a real number y such that y is less than x.",,unchanged
+Sb0530d337383ade8-5,training,"Given an arbitrary real number x, there exists a real number y such that y is less than x.",,unchanged
+Sf74e1537ad245eeb-0,validation,There exists a natural number x such that (x is greater than 1) and (x is less than 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-4,validation,One can choose a natural number x such that (x is greater than 1) and (x is less than 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-5,validation,There is at least one natural number x such that (x > 1) and (x < 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-3,validation,There is some natural number x such that (x > 1) and (x < 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-1,validation,There is a natural number x such that (x > 1) and (x < 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-6,validation,There exists some natural number x such that (x is greater than 1) and (x is less than 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-7,validation,We may select a natural number x such that (x > 1) and (x < 4).,Natural numbers include zero.,domain convention
+Sf74e1537ad245eeb-2,validation,We can find a natural number x such that (x is greater than 1) and (x is less than 4).,Natural numbers include zero.,domain convention
+S0363cdf1eb42a30e-0,training,"For every real number x, x is at least 1.",,unchanged
+S0363cdf1eb42a30e-1,training,"Given any real number x, x ≥ 1.",,unchanged
+S0363cdf1eb42a30e-4,training,"For any real number x, x is at least 1.",,unchanged
+S0363cdf1eb42a30e-5,training,"Given an arbitrary real number x, x ≥ 1.",,unchanged
+S0363cdf1eb42a30e-3,training,"Given a freely chosen real number x, x ≥ 1.",,unchanged
+S0363cdf1eb42a30e-6,training,"For an arbitrary real number x, x is at least 1.",,unchanged
+S0363cdf1eb42a30e-2,training,"For each real number x, x is at least 1.",,unchanged
+S0363cdf1eb42a30e-7,training,"For every choice of a real number x, x ≥ 1.",,unchanged
+S26a96b354f4c7c51-2,training,We can find a rational number x such that x is less than 4.,,unchanged
+S26a96b354f4c7c51-3,training,There is some rational number x such that x < 4.,,unchanged
+S26a96b354f4c7c51-1,training,There is a rational number x such that x < 4.,,unchanged
+S26a96b354f4c7c51-6,training,There exists some rational number x such that x is less than 4.,,unchanged
+S26a96b354f4c7c51-5,training,There is at least one rational number x such that x < 4.,,unchanged
+S26a96b354f4c7c51-0,training,There exists a rational number x such that x is less than 4.,,unchanged
+S26a96b354f4c7c51-7,training,We may select a rational number x such that x < 4.,,unchanged
+S26a96b354f4c7c51-4,training,One can choose a rational number x such that x is less than 4.,,unchanged
+S09d45dfe180dea65-3,training,"Given a freely chosen real number x, x² > 0 whenever x ≥ 0.",,unchanged
+S09d45dfe180dea65-6,training,"For an arbitrary real number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S09d45dfe180dea65-7,training,"For every choice of a real number x, x² > 0 whenever x ≥ 0.",,unchanged
+S09d45dfe180dea65-2,training,"For each real number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S09d45dfe180dea65-4,training,"For any real number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+S09d45dfe180dea65-1,training,"Given any real number x, x² > 0 whenever x ≥ 0.",,unchanged
+S09d45dfe180dea65-5,training,"Given an arbitrary real number x, x² > 0 whenever x ≥ 0.",,unchanged
+S09d45dfe180dea65-0,training,"For every real number x, if x is at least 0, then the square of x is greater than 0.",,unchanged
+Sbd3b6cd37932df9a-0,training,"For every rational number x, there is some rational number y such that y > x.",,unchanged
+Sbd3b6cd37932df9a-2,training,"For each rational number x, there is at least one rational number y such that y > x.",,unchanged
+Sbd3b6cd37932df9a-4,training,"For any rational number x, we may select a rational number y such that y > x.",,unchanged
+Sbd3b6cd37932df9a-3,training,"Given a freely chosen rational number x, there exists some rational number y such that y is greater than x.",,unchanged
+Sbd3b6cd37932df9a-1,training,"Given any rational number x, one can choose a rational number y such that y is greater than x.",,unchanged
+Sbd3b6cd37932df9a-7,training,"For every choice of a rational number x, we can find a rational number y such that y is greater than x.",,unchanged
+Sbd3b6cd37932df9a-5,training,"Given an arbitrary rational number x, there exists a rational number y such that y is greater than x.",,unchanged
+Sbd3b6cd37932df9a-6,training,"For an arbitrary rational number x, there is a rational number y such that y > x.",,unchanged
+S3b818898c09fa918-6,training,"For an arbitrary rational number x, there is a rational number y such that y = x.",,unchanged
+S3b818898c09fa918-7,training,"For every choice of a rational number x, we can find a rational number y such that y equals x.",,unchanged
+S3b818898c09fa918-0,training,"For every rational number x, there is some rational number y such that y = x.",,unchanged
+S3b818898c09fa918-3,training,"Given a freely chosen rational number x, there exists some rational number y such that y equals x.",,unchanged
+S3b818898c09fa918-2,training,"For each rational number x, there is at least one rational number y such that y = x.",,unchanged
+S3b818898c09fa918-1,training,"Given any rational number x, one can choose a rational number y such that y equals x.",,unchanged
+S3b818898c09fa918-5,training,"Given an arbitrary rational number x, there exists a rational number y such that y equals x.",,unchanged
+S3b818898c09fa918-4,training,"For any rational number x, we may select a rational number y such that y = x.",,unchanged
+S3fd8e3e6a9e6f5bd-2,testing,We can find a real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-5,testing,There is at least one real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-1,testing,There is a real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-4,testing,One can choose a real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-0,testing,There exists a real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-3,testing,There is some real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-7,testing,We may select a real number x such that every real number y is at least x.,,fixed witness
+S3fd8e3e6a9e6f5bd-6,testing,There exists some real number x such that every real number y is at least x.,,fixed witness
+Se2cbf4f869c1378d-4,training,"For any integer x, x equals 2.",,unchanged
+Se2cbf4f869c1378d-3,training,"Given a freely chosen integer x, x = 2.",,unchanged
+Se2cbf4f869c1378d-6,training,"For an arbitrary integer x, x equals 2.",,unchanged
+Se2cbf4f869c1378d-0,training,"For every integer x, x equals 2.",,unchanged
+Se2cbf4f869c1378d-2,training,"For each integer x, x equals 2.",,unchanged
+Se2cbf4f869c1378d-1,training,"Given any integer x, x = 2.",,unchanged
+Se2cbf4f869c1378d-5,training,"Given an arbitrary integer x, x = 2.",,unchanged
+Se2cbf4f869c1378d-7,training,"For every choice of an integer x, x = 2.",,unchanged
+S58fcc2c7e33f681b-2,testing,We can find an integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-4,testing,One can choose an integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-0,testing,There exists an integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-6,testing,There exists some integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-1,testing,There is an integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-3,testing,There is some integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-7,testing,We may select an integer x such that every integer y is less than x.,,fixed witness
+S58fcc2c7e33f681b-5,testing,There is at least one integer x such that every integer y is less than x.,,fixed witness
+S4d305a431e2d5a40-0,training,There exists a real number x such that x is at least 1.,,unchanged
+S4d305a431e2d5a40-6,training,There exists some real number x such that x is at least 1.,,unchanged
+S4d305a431e2d5a40-2,training,We can find a real number x such that x is at least 1.,,unchanged
+S4d305a431e2d5a40-4,training,One can choose a real number x such that x is at least 1.,,unchanged
+S4d305a431e2d5a40-3,training,There is some real number x such that x ≥ 1.,,unchanged
+S4d305a431e2d5a40-7,training,We may select a real number x such that x ≥ 1.,,unchanged
+S4d305a431e2d5a40-1,training,There is a real number x such that x ≥ 1.,,unchanged
+S4d305a431e2d5a40-5,training,There is at least one real number x such that x ≥ 1.,,unchanged
+Se4d19c965077a8fb-1,training,"Given any integer x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Se4d19c965077a8fb-4,training,"For any integer x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Se4d19c965077a8fb-3,training,"Given a freely chosen integer x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Se4d19c965077a8fb-7,training,"For every choice of an integer x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Se4d19c965077a8fb-2,training,"For each integer x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Se4d19c965077a8fb-6,training,"For an arbitrary integer x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Se4d19c965077a8fb-5,training,"Given an arbitrary integer x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+Se4d19c965077a8fb-0,training,"For every integer x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Sf2998c33fb300e2d-5,training,"Given an arbitrary positive natural number x, x² > 0 whenever x < 3.",,unchanged
+Sf2998c33fb300e2d-2,training,"For each positive natural number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sf2998c33fb300e2d-3,training,"Given a freely chosen positive natural number x, x² > 0 whenever x < 3.",,unchanged
+Sf2998c33fb300e2d-1,training,"Given any positive natural number x, x² > 0 whenever x < 3.",,unchanged
+Sf2998c33fb300e2d-6,training,"For an arbitrary positive natural number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sf2998c33fb300e2d-0,training,"For every positive natural number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sf2998c33fb300e2d-7,training,"For every choice of a positive natural number x, x² > 0 whenever x < 3.",,unchanged
+Sf2998c33fb300e2d-4,training,"For any positive natural number x, if x is less than 3, then the square of x is greater than 0.",,unchanged
+Sda5f030b0fd5c070-7,validation,We may select a natural number x such that (2 * x) > 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-5,validation,There is at least one natural number x such that (2 * x) > 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-6,validation,There exists some natural number x such that (2 * x) is greater than 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-1,validation,There is a natural number x such that (2 * x) > 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-0,validation,There exists a natural number x such that (2 * x) is greater than 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-2,validation,We can find a natural number x such that (2 * x) is greater than 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-3,validation,There is some natural number x such that (2 * x) > 5.,Natural numbers include zero.,domain convention
+Sda5f030b0fd5c070-4,validation,One can choose a natural number x such that (2 * x) is greater than 5.,Natural numbers include zero.,domain convention
+Sa6372562f5b85a16-0,validation,There exists a rational number x such that (2 * x) is greater than 5.,,unchanged
+Sa6372562f5b85a16-2,validation,We can find a rational number x such that (2 * x) is greater than 5.,,unchanged
+Sa6372562f5b85a16-1,validation,There is a rational number x such that (2 * x) > 5.,,unchanged
+Sa6372562f5b85a16-4,validation,One can choose a rational number x such that (2 * x) is greater than 5.,,unchanged
+Sa6372562f5b85a16-3,validation,There is some rational number x such that (2 * x) > 5.,,unchanged
+Sa6372562f5b85a16-7,validation,We may select a rational number x such that (2 * x) > 5.,,unchanged
+Sa6372562f5b85a16-5,validation,There is at least one rational number x such that (2 * x) > 5.,,unchanged
+Sa6372562f5b85a16-6,validation,There exists some rational number x such that (2 * x) is greater than 5.,,unchanged
+S47fbb5dd3a90cf1f-3,training,"Given a freely chosen real number x, (2 * x) > 5.",,unchanged
+S47fbb5dd3a90cf1f-1,training,"Given any real number x, (2 * x) > 5.",,unchanged
+S47fbb5dd3a90cf1f-4,training,"For any real number x, (2 * x) is greater than 5.",,unchanged
+S47fbb5dd3a90cf1f-7,training,"For every choice of a real number x, (2 * x) > 5.",,unchanged
+S47fbb5dd3a90cf1f-5,training,"Given an arbitrary real number x, (2 * x) > 5.",,unchanged
+S47fbb5dd3a90cf1f-2,training,"For each real number x, (2 * x) is greater than 5.",,unchanged
+S47fbb5dd3a90cf1f-6,training,"For an arbitrary real number x, (2 * x) is greater than 5.",,unchanged
+S47fbb5dd3a90cf1f-0,training,"For every real number x, (2 * x) is greater than 5.",,unchanged
+S5a0c9f07ee3146c9-2,validation,We can find a rational number x such that the square of x is at most 9.,,unchanged
+S5a0c9f07ee3146c9-4,validation,One can choose a rational number x such that the square of x is at most 9.,,unchanged
+S5a0c9f07ee3146c9-7,validation,We may select a rational number x such that x² ≤ 9.,,unchanged
+S5a0c9f07ee3146c9-3,validation,There is some rational number x such that x² ≤ 9.,,unchanged
+S5a0c9f07ee3146c9-5,validation,There is at least one rational number x such that x² ≤ 9.,,unchanged
+S5a0c9f07ee3146c9-1,validation,There is a rational number x such that x² ≤ 9.,,unchanged
+S5a0c9f07ee3146c9-6,validation,There exists some rational number x such that the square of x is at most 9.,,unchanged
+S5a0c9f07ee3146c9-0,validation,There exists a rational number x such that the square of x is at most 9.,,unchanged
+S5e97ea8fc54f0cf1-5,training,"Given an arbitrary real number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S5e97ea8fc54f0cf1-3,training,"Given a freely chosen real number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S5e97ea8fc54f0cf1-1,training,"Given any real number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S5e97ea8fc54f0cf1-7,training,"For every choice of a real number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S5e97ea8fc54f0cf1-0,training,"For every real number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S5e97ea8fc54f0cf1-6,training,"For an arbitrary real number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S5e97ea8fc54f0cf1-2,training,"For each real number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S5e97ea8fc54f0cf1-4,training,"For any real number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S55b13becd1178757-2,training,"For each natural number x, (x + 1) differs from 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-1,training,"Given any natural number x, (x + 1) ≠ 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-4,training,"For any natural number x, (x + 1) differs from 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-3,training,"Given a freely chosen natural number x, (x + 1) ≠ 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-5,training,"Given an arbitrary natural number x, (x + 1) ≠ 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-7,training,"For every choice of a natural number x, (x + 1) ≠ 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-0,training,"For every natural number x, (x + 1) differs from 3.",Natural numbers include zero.,domain convention
+S55b13becd1178757-6,training,"For an arbitrary natural number x, (x + 1) differs from 3.",Natural numbers include zero.,domain convention
+S02fb7b0972b02f2a-3,training,"Given a freely chosen integer x, x² > 0 whenever x ≠ 0.",,unchanged
+S02fb7b0972b02f2a-0,training,"For every integer x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S02fb7b0972b02f2a-7,training,"For every choice of an integer x, x² > 0 whenever x ≠ 0.",,unchanged
+S02fb7b0972b02f2a-5,training,"Given an arbitrary integer x, x² > 0 whenever x ≠ 0.",,unchanged
+S02fb7b0972b02f2a-2,training,"For each integer x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S02fb7b0972b02f2a-4,training,"For any integer x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S02fb7b0972b02f2a-6,training,"For an arbitrary integer x, if x differs from 0, then the square of x is greater than 0.",,unchanged
+S02fb7b0972b02f2a-1,training,"Given any integer x, x² > 0 whenever x ≠ 0.",,unchanged
+S74e2445888ea7ff7-2,training,"For each rational number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S74e2445888ea7ff7-6,training,"For an arbitrary rational number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S74e2445888ea7ff7-3,training,"Given a freely chosen rational number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S74e2445888ea7ff7-0,training,"For every rational number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S74e2445888ea7ff7-4,training,"For any rational number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S74e2445888ea7ff7-7,training,"For every choice of a rational number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S74e2445888ea7ff7-1,training,"Given any rational number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S74e2445888ea7ff7-5,training,"Given an arbitrary rational number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+Sc4a2bf2e3aa1d47f-6,training,"For an arbitrary positive natural number x, there is a positive natural number y such that y < x.",,unchanged
+Sc4a2bf2e3aa1d47f-1,training,"Given any positive natural number x, one can choose a positive natural number y such that y is less than x.",,unchanged
+Sc4a2bf2e3aa1d47f-3,training,"Given a freely chosen positive natural number x, there exists some positive natural number y such that y is less than x.",,unchanged
+Sc4a2bf2e3aa1d47f-5,training,"Given an arbitrary positive natural number x, there exists a positive natural number y such that y is less than x.",,unchanged
+Sc4a2bf2e3aa1d47f-7,training,"For every choice of a positive natural number x, we can find a positive natural number y such that y is less than x.",,unchanged
+Sc4a2bf2e3aa1d47f-2,training,"For each positive natural number x, there is at least one positive natural number y such that y < x.",,unchanged
+Sc4a2bf2e3aa1d47f-4,training,"For any positive natural number x, we may select a positive natural number y such that y < x.",,unchanged
+Sc4a2bf2e3aa1d47f-0,training,"For every positive natural number x, there is some positive natural number y such that y < x.",,unchanged
+Sa569e50e1e76b6ab-4,training,"For any positive natural number x, (2 * x) is greater than 5.",,unchanged
+Sa569e50e1e76b6ab-3,training,"Given a freely chosen positive natural number x, (2 * x) > 5.",,unchanged
+Sa569e50e1e76b6ab-1,training,"Given any positive natural number x, (2 * x) > 5.",,unchanged
+Sa569e50e1e76b6ab-6,training,"For an arbitrary positive natural number x, (2 * x) is greater than 5.",,unchanged
+Sa569e50e1e76b6ab-5,training,"Given an arbitrary positive natural number x, (2 * x) > 5.",,unchanged
+Sa569e50e1e76b6ab-2,training,"For each positive natural number x, (2 * x) is greater than 5.",,unchanged
+Sa569e50e1e76b6ab-0,training,"For every positive natural number x, (2 * x) is greater than 5.",,unchanged
+Sa569e50e1e76b6ab-7,training,"For every choice of a positive natural number x, (2 * x) > 5.",,unchanged
+Secf88ba4e46aa89a-7,testing,We may select an integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-1,testing,There is an integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-3,testing,There is some integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-0,testing,There exists an integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-5,testing,There is at least one integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-2,testing,We can find an integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-6,testing,There exists some integer x such that every integer y is greater than x.,,fixed witness
+Secf88ba4e46aa89a-4,testing,One can choose an integer x such that every integer y is greater than x.,,fixed witness
+Sb2b2daa9e82030c1-4,training,"For any real number x, x equals 2.",,unchanged
+Sb2b2daa9e82030c1-3,training,"Given a freely chosen real number x, x = 2.",,unchanged
+Sb2b2daa9e82030c1-6,training,"For an arbitrary real number x, x equals 2.",,unchanged
+Sb2b2daa9e82030c1-2,training,"For each real number x, x equals 2.",,unchanged
+Sb2b2daa9e82030c1-5,training,"Given an arbitrary real number x, x = 2.",,unchanged
+Sb2b2daa9e82030c1-7,training,"For every choice of a real number x, x = 2.",,unchanged
+Sb2b2daa9e82030c1-1,training,"Given any real number x, x = 2.",,unchanged
+Sb2b2daa9e82030c1-0,training,"For every real number x, x equals 2.",,unchanged
+S3b72cb7c673f9ee3-2,training,"For each natural number x, if x is less than 3, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-1,training,"Given any natural number x, (x + 1) ≠ 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-4,training,"For any natural number x, if x is less than 3, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-3,training,"Given a freely chosen natural number x, (x + 1) ≠ 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-6,training,"For an arbitrary natural number x, if x is less than 3, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-7,training,"For every choice of a natural number x, (x + 1) ≠ 0 whenever x < 3.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-0,training,"For every natural number x, if x is less than 3, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S3b72cb7c673f9ee3-5,training,"Given an arbitrary natural number x, (x + 1) ≠ 0 whenever x < 3.",Natural numbers include zero.,domain convention
+Sa6ec7fd967215496-3,testing,There is some positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-6,testing,There exists some positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-7,testing,We may select a positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-4,testing,One can choose a positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-5,testing,There is at least one positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-1,testing,There is a positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-0,testing,There exists a positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa6ec7fd967215496-2,testing,We can find a positive natural number x such that every positive natural number y is at least x.,,fixed witness
+Sa8ac0228ec0f5d62-3,training,There is some natural number x such that x = 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-6,training,There exists some natural number x such that x equals 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-5,training,There is at least one natural number x such that x = 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-1,training,There is a natural number x such that x = 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-4,training,One can choose a natural number x such that x equals 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-7,training,We may select a natural number x such that x = 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-2,training,We can find a natural number x such that x equals 2.,Natural numbers include zero.,domain convention
+Sa8ac0228ec0f5d62-0,training,There exists a natural number x such that x equals 2.,Natural numbers include zero.,domain convention
+Sbed6105d3edb0f63-0,training,"For every integer x, x is less than 4.",,unchanged
+Sbed6105d3edb0f63-3,training,"Given a freely chosen integer x, x < 4.",,unchanged
+Sbed6105d3edb0f63-5,training,"Given an arbitrary integer x, x < 4.",,unchanged
+Sbed6105d3edb0f63-4,training,"For any integer x, x is less than 4.",,unchanged
+Sbed6105d3edb0f63-7,training,"For every choice of an integer x, x < 4.",,unchanged
+Sbed6105d3edb0f63-1,training,"Given any integer x, x < 4.",,unchanged
+Sbed6105d3edb0f63-2,training,"For each integer x, x is less than 4.",,unchanged
+Sbed6105d3edb0f63-6,training,"For an arbitrary integer x, x is less than 4.",,unchanged
+S053ef4f32524fd56-1,training,"Given any rational number x, (x + 1) ≠ 3.",,unchanged
+S053ef4f32524fd56-0,training,"For every rational number x, (x + 1) differs from 3.",,unchanged
+S053ef4f32524fd56-2,training,"For each rational number x, (x + 1) differs from 3.",,unchanged
+S053ef4f32524fd56-5,training,"Given an arbitrary rational number x, (x + 1) ≠ 3.",,unchanged
+S053ef4f32524fd56-4,training,"For any rational number x, (x + 1) differs from 3.",,unchanged
+S053ef4f32524fd56-3,training,"Given a freely chosen rational number x, (x + 1) ≠ 3.",,unchanged
+S053ef4f32524fd56-7,training,"For every choice of a rational number x, (x + 1) ≠ 3.",,unchanged
+S053ef4f32524fd56-6,training,"For an arbitrary rational number x, (x + 1) differs from 3.",,unchanged
+S8aaadcf15598bf51-1,validation,There is a real number x such that (2 * x) > 5.,,unchanged
+S8aaadcf15598bf51-3,validation,There is some real number x such that (2 * x) > 5.,,unchanged
+S8aaadcf15598bf51-2,validation,We can find a real number x such that (2 * x) is greater than 5.,,unchanged
+S8aaadcf15598bf51-6,validation,There exists some real number x such that (2 * x) is greater than 5.,,unchanged
+S8aaadcf15598bf51-4,validation,One can choose a real number x such that (2 * x) is greater than 5.,,unchanged
+S8aaadcf15598bf51-7,validation,We may select a real number x such that (2 * x) > 5.,,unchanged
+S8aaadcf15598bf51-0,validation,There exists a real number x such that (2 * x) is greater than 5.,,unchanged
+S8aaadcf15598bf51-5,validation,There is at least one real number x such that (2 * x) > 5.,,unchanged
+S698f27dd2b0105d5-1,validation,There is an integer x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-4,validation,One can choose an integer x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-7,validation,We may select an integer x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-0,validation,There exists an integer x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-3,validation,There is some integer x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-5,validation,There is at least one integer x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-6,validation,There exists some integer x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+S698f27dd2b0105d5-2,validation,We can find an integer x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+Sb095970ce6c6b9b7-1,validation,There is an integer x such that (x + 1) ≠ 3.,,unchanged
+Sb095970ce6c6b9b7-4,validation,One can choose an integer x such that (x + 1) differs from 3.,,unchanged
+Sb095970ce6c6b9b7-0,validation,There exists an integer x such that (x + 1) differs from 3.,,unchanged
+Sb095970ce6c6b9b7-5,validation,There is at least one integer x such that (x + 1) ≠ 3.,,unchanged
+Sb095970ce6c6b9b7-3,validation,There is some integer x such that (x + 1) ≠ 3.,,unchanged
+Sb095970ce6c6b9b7-6,validation,There exists some integer x such that (x + 1) differs from 3.,,unchanged
+Sb095970ce6c6b9b7-7,validation,We may select an integer x such that (x + 1) ≠ 3.,,unchanged
+Sb095970ce6c6b9b7-2,validation,We can find an integer x such that (x + 1) differs from 3.,,unchanged
+S4066a21d9efdaf01-4,training,"For any real number x, the square of x is at most 9.",,unchanged
+S4066a21d9efdaf01-3,training,"Given a freely chosen real number x, x² ≤ 9.",,unchanged
+S4066a21d9efdaf01-0,training,"For every real number x, the square of x is at most 9.",,unchanged
+S4066a21d9efdaf01-1,training,"Given any real number x, x² ≤ 9.",,unchanged
+S4066a21d9efdaf01-6,training,"For an arbitrary real number x, the square of x is at most 9.",,unchanged
+S4066a21d9efdaf01-2,training,"For each real number x, the square of x is at most 9.",,unchanged
+S4066a21d9efdaf01-7,training,"For every choice of a real number x, x² ≤ 9.",,unchanged
+S4066a21d9efdaf01-5,training,"Given an arbitrary real number x, x² ≤ 9.",,unchanged
+S43daf816124fc467-6,training,"For an arbitrary rational number x, (2 * x) is greater than 5.",,unchanged
+S43daf816124fc467-4,training,"For any rational number x, (2 * x) is greater than 5.",,unchanged
+S43daf816124fc467-0,training,"For every rational number x, (2 * x) is greater than 5.",,unchanged
+S43daf816124fc467-3,training,"Given a freely chosen rational number x, (2 * x) > 5.",,unchanged
+S43daf816124fc467-1,training,"Given any rational number x, (2 * x) > 5.",,unchanged
+S43daf816124fc467-7,training,"For every choice of a rational number x, (2 * x) > 5.",,unchanged
+S43daf816124fc467-5,training,"Given an arbitrary rational number x, (2 * x) > 5.",,unchanged
+S43daf816124fc467-2,training,"For each rational number x, (2 * x) is greater than 5.",,unchanged
+Sc86fec40ccc08e0e-2,training,"For each real number x, there is at least one real number y such that y > x.",,unchanged
+Sc86fec40ccc08e0e-4,training,"For any real number x, we may select a real number y such that y > x.",,unchanged
+Sc86fec40ccc08e0e-0,training,"For every real number x, there is some real number y such that y > x.",,unchanged
+Sc86fec40ccc08e0e-6,training,"For an arbitrary real number x, there is a real number y such that y > x.",,unchanged
+Sc86fec40ccc08e0e-5,training,"Given an arbitrary real number x, there exists a real number y such that y is greater than x.",,unchanged
+Sc86fec40ccc08e0e-3,training,"Given a freely chosen real number x, there exists some real number y such that y is greater than x.",,unchanged
+Sc86fec40ccc08e0e-7,training,"For every choice of a real number x, we can find a real number y such that y is greater than x.",,unchanged
+Sc86fec40ccc08e0e-1,training,"Given any real number x, one can choose a real number y such that y is greater than x.",,unchanged
+Sdbacf284921cf56c-5,training,"Given an arbitrary natural number x, there exists a natural number y such that y is at least x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-6,training,"For an arbitrary natural number x, there is a natural number y such that y ≥ x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-2,training,"For each natural number x, there is at least one natural number y such that y ≥ x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-4,training,"For any natural number x, we may select a natural number y such that y ≥ x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-3,training,"Given a freely chosen natural number x, there exists some natural number y such that y is at least x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-1,training,"Given any natural number x, one can choose a natural number y such that y is at least x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-0,training,"For every natural number x, there is some natural number y such that y ≥ x.",Natural numbers include zero.,domain convention
+Sdbacf284921cf56c-7,training,"For every choice of a natural number x, we can find a natural number y such that y is at least x.",Natural numbers include zero.,domain convention
+Sabd0eb647ec86254-1,testing,There is a rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-2,testing,We can find a rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-4,testing,One can choose a rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-0,testing,There exists a rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-7,testing,We may select a rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-6,testing,There exists some rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-3,testing,There is some rational number x such that every rational number y is at least x.,,fixed witness
+Sabd0eb647ec86254-5,testing,There is at least one rational number x such that every rational number y is at least x.,,fixed witness
+S8248207811b14b8a-6,testing,There exists some integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-5,testing,There is at least one integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-2,testing,We can find an integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-0,testing,There exists an integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-4,testing,One can choose an integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-7,testing,We may select an integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-1,testing,There is an integer x such that every integer y is at most x.,,fixed witness
+S8248207811b14b8a-3,testing,There is some integer x such that every integer y is at most x.,,fixed witness
+S6835d4b185650770-3,training,"Given a freely chosen integer x, there exists some integer y such that y is greater than x.",,unchanged
+S6835d4b185650770-2,training,"For each integer x, there is at least one integer y such that y > x.",,unchanged
+S6835d4b185650770-6,training,"For an arbitrary integer x, there is an integer y such that y > x.",,unchanged
+S6835d4b185650770-5,training,"Given an arbitrary integer x, there exists an integer y such that y is greater than x.",,unchanged
+S6835d4b185650770-4,training,"For any integer x, we may select an integer y such that y > x.",,unchanged
+S6835d4b185650770-7,training,"For every choice of an integer x, we can find an integer y such that y is greater than x.",,unchanged
+S6835d4b185650770-0,training,"For every integer x, there is some integer y such that y > x.",,unchanged
+S6835d4b185650770-1,training,"Given any integer x, one can choose an integer y such that y is greater than x.",,unchanged
+S446af7f1ef2b2f50-7,training,"For every choice of a real number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S446af7f1ef2b2f50-3,training,"Given a freely chosen real number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S446af7f1ef2b2f50-0,training,"For every real number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S446af7f1ef2b2f50-4,training,"For any real number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S446af7f1ef2b2f50-2,training,"For each real number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+S446af7f1ef2b2f50-5,training,"Given an arbitrary real number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S446af7f1ef2b2f50-1,training,"Given any real number x, (x + 1) ≠ 0 whenever x ≥ 0.",,unchanged
+S446af7f1ef2b2f50-6,training,"For an arbitrary real number x, if x is at least 0, then (x + 1) differs from 0.",,unchanged
+Sab275090256de72b-2,validation,We can find a positive natural number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-6,validation,There exists some positive natural number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-1,validation,There is a positive natural number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-7,validation,We may select a positive natural number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-5,validation,There is at least one positive natural number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-4,validation,One can choose a positive natural number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-0,validation,There exists a positive natural number x such that (x is greater than 1) or (x is less than 4).,Or includes the case where both conditions hold.,inclusive or
+Sab275090256de72b-3,validation,There is some positive natural number x such that (x > 1) or (x < 4).,Or includes the case where both conditions hold.,inclusive or
+S72725741a4f697bc-7,training,"For every choice of a natural number x, we can find a natural number y such that y equals x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-3,training,"Given a freely chosen natural number x, there exists some natural number y such that y equals x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-4,training,"For any natural number x, we may select a natural number y such that y = x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-5,training,"Given an arbitrary natural number x, there exists a natural number y such that y equals x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-2,training,"For each natural number x, there is at least one natural number y such that y = x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-6,training,"For an arbitrary natural number x, there is a natural number y such that y = x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-0,training,"For every natural number x, there is some natural number y such that y = x.",Natural numbers include zero.,domain convention
+S72725741a4f697bc-1,training,"Given any natural number x, one can choose a natural number y such that y equals x.",Natural numbers include zero.,domain convention
+S11b72d355a5e028c-5,validation,There is at least one positive natural number x such that x² ≤ 9.,,unchanged
+S11b72d355a5e028c-0,validation,There exists a positive natural number x such that the square of x is at most 9.,,unchanged
+S11b72d355a5e028c-6,validation,There exists some positive natural number x such that the square of x is at most 9.,,unchanged
+S11b72d355a5e028c-1,validation,There is a positive natural number x such that x² ≤ 9.,,unchanged
+S11b72d355a5e028c-2,validation,We can find a positive natural number x such that the square of x is at most 9.,,unchanged
+S11b72d355a5e028c-4,validation,One can choose a positive natural number x such that the square of x is at most 9.,,unchanged
+S11b72d355a5e028c-7,validation,We may select a positive natural number x such that x² ≤ 9.,,unchanged
+S11b72d355a5e028c-3,validation,There is some positive natural number x such that x² ≤ 9.,,unchanged
+S0a6536b379f46a26-2,training,"For each positive natural number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S0a6536b379f46a26-0,training,"For every positive natural number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S0a6536b379f46a26-1,training,"Given any positive natural number x, x² > 0 whenever x > 0.",,unchanged
+S0a6536b379f46a26-3,training,"Given a freely chosen positive natural number x, x² > 0 whenever x > 0.",,unchanged
+S0a6536b379f46a26-5,training,"Given an arbitrary positive natural number x, x² > 0 whenever x > 0.",,unchanged
+S0a6536b379f46a26-6,training,"For an arbitrary positive natural number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S0a6536b379f46a26-4,training,"For any positive natural number x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+S0a6536b379f46a26-7,training,"For every choice of a positive natural number x, x² > 0 whenever x > 0.",,unchanged
+S4f474a19b67b2d8e-4,training,"For any rational number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S4f474a19b67b2d8e-1,training,"Given any rational number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S4f474a19b67b2d8e-3,training,"Given a freely chosen rational number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S4f474a19b67b2d8e-6,training,"For an arbitrary rational number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S4f474a19b67b2d8e-5,training,"Given an arbitrary rational number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S4f474a19b67b2d8e-7,training,"For every choice of a rational number x, (x + 1) ≠ 0 whenever x ≠ 0.",,unchanged
+S4f474a19b67b2d8e-2,training,"For each rational number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S4f474a19b67b2d8e-0,training,"For every rational number x, if x differs from 0, then (x + 1) differs from 0.",,unchanged
+S26ad568c77bc6ccd-6,training,"For an arbitrary positive natural number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S26ad568c77bc6ccd-0,training,"For every positive natural number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S26ad568c77bc6ccd-7,training,"For every choice of a positive natural number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S26ad568c77bc6ccd-2,training,"For each positive natural number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S26ad568c77bc6ccd-1,training,"Given any positive natural number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S26ad568c77bc6ccd-3,training,"Given a freely chosen positive natural number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S26ad568c77bc6ccd-4,training,"For any positive natural number x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S26ad568c77bc6ccd-5,training,"Given an arbitrary positive natural number x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S103cdf2869c214ca-5,training,There is at least one natural number x such that x ≥ 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-2,training,We can find a natural number x such that x is at least 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-4,training,One can choose a natural number x such that x is at least 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-1,training,There is a natural number x such that x ≥ 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-3,training,There is some natural number x such that x ≥ 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-7,training,We may select a natural number x such that x ≥ 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-0,training,There exists a natural number x such that x is at least 1.,Natural numbers include zero.,domain convention
+S103cdf2869c214ca-6,training,There exists some natural number x such that x is at least 1.,Natural numbers include zero.,domain convention
+S29ca382e8dffc65c-7,validation,We may select a positive natural number x such that (x > 1) and (x < 4).,,unchanged
+S29ca382e8dffc65c-2,validation,We can find a positive natural number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S29ca382e8dffc65c-1,validation,There is a positive natural number x such that (x > 1) and (x < 4).,,unchanged
+S29ca382e8dffc65c-0,validation,There exists a positive natural number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S29ca382e8dffc65c-4,validation,One can choose a positive natural number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S29ca382e8dffc65c-3,validation,There is some positive natural number x such that (x > 1) and (x < 4).,,unchanged
+S29ca382e8dffc65c-6,validation,There exists some positive natural number x such that (x is greater than 1) and (x is less than 4).,,unchanged
+S29ca382e8dffc65c-5,validation,There is at least one positive natural number x such that (x > 1) and (x < 4).,,unchanged
+S52f0fc8b9ccc45f7-4,training,"For any natural number x, if x differs from 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-2,training,"For each natural number x, if x differs from 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-7,training,"For every choice of a natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-1,training,"Given any natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-5,training,"Given an arbitrary natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-6,training,"For an arbitrary natural number x, if x differs from 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-0,training,"For every natural number x, if x differs from 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+S52f0fc8b9ccc45f7-3,training,"Given a freely chosen natural number x, (x + 1) ≠ 0 whenever x ≠ 0.",Natural numbers include zero.,domain convention
+Sbbe841e5e0b15315-4,testing,One can choose a rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-3,testing,There is some rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-7,testing,We may select a rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-0,testing,There exists a rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-6,testing,There exists some rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-5,testing,There is at least one rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-2,testing,We can find a rational number x such that every rational number y is at most x.,,fixed witness
+Sbbe841e5e0b15315-1,testing,There is a rational number x such that every rational number y is at most x.,,fixed witness
+Seb9119676c7e91c1-0,training,"For every natural number x, if x is greater than 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-5,training,"Given an arbitrary natural number x, (x + 1) ≠ 0 whenever x > 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-7,training,"For every choice of a natural number x, (x + 1) ≠ 0 whenever x > 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-4,training,"For any natural number x, if x is greater than 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-3,training,"Given a freely chosen natural number x, (x + 1) ≠ 0 whenever x > 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-6,training,"For an arbitrary natural number x, if x is greater than 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-2,training,"For each natural number x, if x is greater than 0, then (x + 1) differs from 0.",Natural numbers include zero.,domain convention
+Seb9119676c7e91c1-1,training,"Given any natural number x, (x + 1) ≠ 0 whenever x > 0.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-7,training,"For every choice of a natural number x, (2 * x) > 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-3,training,"Given a freely chosen natural number x, (2 * x) > 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-6,training,"For an arbitrary natural number x, (2 * x) is greater than 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-0,training,"For every natural number x, (2 * x) is greater than 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-5,training,"Given an arbitrary natural number x, (2 * x) > 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-2,training,"For each natural number x, (2 * x) is greater than 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-1,training,"Given any natural number x, (2 * x) > 5.",Natural numbers include zero.,domain convention
+S3ca8e407003f25cb-4,training,"For any natural number x, (2 * x) is greater than 5.",Natural numbers include zero.,domain convention
+Seab75056794727ea-6,training,"For an arbitrary integer x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+Seab75056794727ea-1,training,"Given any integer x, x² > 0 whenever x > 0.",,unchanged
+Seab75056794727ea-5,training,"Given an arbitrary integer x, x² > 0 whenever x > 0.",,unchanged
+Seab75056794727ea-0,training,"For every integer x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+Seab75056794727ea-2,training,"For each integer x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+Seab75056794727ea-4,training,"For any integer x, if x is greater than 0, then the square of x is greater than 0.",,unchanged
+Seab75056794727ea-7,training,"For every choice of an integer x, x² > 0 whenever x > 0.",,unchanged
+Seab75056794727ea-3,training,"Given a freely chosen integer x, x² > 0 whenever x > 0.",,unchanged
+S29ea92c58e256cb5-3,training,"Given a freely chosen positive natural number x, there exists some positive natural number y such that y is greater than x.",,unchanged
+S29ea92c58e256cb5-0,training,"For every positive natural number x, there is some positive natural number y such that y > x.",,unchanged
+S29ea92c58e256cb5-1,training,"Given any positive natural number x, one can choose a positive natural number y such that y is greater than x.",,unchanged
+S29ea92c58e256cb5-2,training,"For each positive natural number x, there is at least one positive natural number y such that y > x.",,unchanged
+S29ea92c58e256cb5-6,training,"For an arbitrary positive natural number x, there is a positive natural number y such that y > x.",,unchanged
+S29ea92c58e256cb5-7,training,"For every choice of a positive natural number x, we can find a positive natural number y such that y is greater than x.",,unchanged
+S29ea92c58e256cb5-4,training,"For any positive natural number x, we may select a positive natural number y such that y > x.",,unchanged
+S29ea92c58e256cb5-5,training,"Given an arbitrary positive natural number x, there exists a positive natural number y such that y is greater than x.",,unchanged
+S8f0ea7ae342a06c1-4,training,"For any integer x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S8f0ea7ae342a06c1-2,training,"For each integer x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S8f0ea7ae342a06c1-6,training,"For an arbitrary integer x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S8f0ea7ae342a06c1-0,training,"For every integer x, if x is less than 3, then (x + 1) differs from 0.",,unchanged
+S8f0ea7ae342a06c1-7,training,"For every choice of an integer x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S8f0ea7ae342a06c1-5,training,"Given an arbitrary integer x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S8f0ea7ae342a06c1-3,training,"Given a freely chosen integer x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S8f0ea7ae342a06c1-1,training,"Given any integer x, (x + 1) ≠ 0 whenever x < 3.",,unchanged
+S12d3e9b9f3e71458-3,testing,There is some real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-4,testing,One can choose a real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-7,testing,We may select a real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-6,testing,There exists some real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-0,testing,There exists a real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-1,testing,There is a real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-5,testing,There is at least one real number x such that every real number y is less than x.,,fixed witness
+S12d3e9b9f3e71458-2,testing,We can find a real number x such that every real number y is less than x.,,fixed witness
+S8b2516e701bf46db-4,validation,One can choose a positive natural number x such that (x + 1) differs from 3.,,unchanged
+S8b2516e701bf46db-3,validation,There is some positive natural number x such that (x + 1) ≠ 3.,,unchanged
+S8b2516e701bf46db-0,validation,There exists a positive natural number x such that (x + 1) differs from 3.,,unchanged
+S8b2516e701bf46db-2,validation,We can find a positive natural number x such that (x + 1) differs from 3.,,unchanged
+S8b2516e701bf46db-6,validation,There exists some positive natural number x such that (x + 1) differs from 3.,,unchanged
+S8b2516e701bf46db-1,validation,There is a positive natural number x such that (x + 1) ≠ 3.,,unchanged
+S8b2516e701bf46db-7,validation,We may select a positive natural number x such that (x + 1) ≠ 3.,,unchanged
+S8b2516e701bf46db-5,validation,There is at least one positive natural number x such that (x + 1) ≠ 3.,,unchanged
+S0d095cd1fb25cfe1-5,training,"Given an arbitrary integer x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S0d095cd1fb25cfe1-3,training,"Given a freely chosen integer x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S0d095cd1fb25cfe1-1,training,"Given any integer x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S0d095cd1fb25cfe1-6,training,"For an arbitrary integer x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S0d095cd1fb25cfe1-7,training,"For every choice of an integer x, (x + 1) ≠ 0 whenever x > 0.",,unchanged
+S0d095cd1fb25cfe1-0,training,"For every integer x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S0d095cd1fb25cfe1-2,training,"For each integer x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+S0d095cd1fb25cfe1-4,training,"For any integer x, if x is greater than 0, then (x + 1) differs from 0.",,unchanged
+Sbef26d8bafef820b-1,training,"Given any positive natural number x, x ≥ 1.",,unchanged
+Sbef26d8bafef820b-2,training,"For each positive natural number x, x is at least 1.",,unchanged
+Sbef26d8bafef820b-0,training,"For every positive natural number x, x is at least 1.",,unchanged
+Sbef26d8bafef820b-3,training,"Given a freely chosen positive natural number x, x ≥ 1.",,unchanged
+Sbef26d8bafef820b-4,training,"For any positive natural number x, x is at least 1.",,unchanged
+Sbef26d8bafef820b-6,training,"For an arbitrary positive natural number x, x is at least 1.",,unchanged
+Sbef26d8bafef820b-5,training,"Given an arbitrary positive natural number x, x ≥ 1.",,unchanged
+Sbef26d8bafef820b-7,training,"For every choice of a positive natural number x, x ≥ 1.",,unchanged
+S75c786dd040351ac-6,training,"For an arbitrary rational number x, there is a rational number y such that y ≥ x.",,unchanged
+S75c786dd040351ac-5,training,"Given an arbitrary rational number x, there exists a rational number y such that y is at least x.",,unchanged
+S75c786dd040351ac-4,training,"For any rational number x, we may select a rational number y such that y ≥ x.",,unchanged
+S75c786dd040351ac-1,training,"Given any rational number x, one can choose a rational number y such that y is at least x.",,unchanged
+S75c786dd040351ac-3,training,"Given a freely chosen rational number x, there exists some rational number y such that y is at least x.",,unchanged
+S75c786dd040351ac-2,training,"For each rational number x, there is at least one rational number y such that y ≥ x.",,unchanged
+S75c786dd040351ac-7,training,"For every choice of a rational number x, we can find a rational number y such that y is at least x.",,unchanged
+S75c786dd040351ac-0,training,"For every rational number x, there is some rational number y such that y ≥ x.",,unchanged
+S9a6d9a42249e9fda-4,training,One can choose a positive natural number x such that x is less than 4.,,unchanged
+S9a6d9a42249e9fda-7,training,We may select a positive natural number x such that x < 4.,,unchanged
+S9a6d9a42249e9fda-5,training,There is at least one positive natural number x such that x < 4.,,unchanged
+S9a6d9a42249e9fda-3,training,There is some positive natural number x such that x < 4.,,unchanged
+S9a6d9a42249e9fda-2,training,We can find a positive natural number x such that x is less than 4.,,unchanged
+S9a6d9a42249e9fda-6,training,There exists some positive natural number x such that x is less than 4.,,unchanged
+S9a6d9a42249e9fda-1,training,There is a positive natural number x such that x < 4.,,unchanged
+S9a6d9a42249e9fda-0,training,There exists a positive natural number x such that x is less than 4.,,unchanged

@@ -1,0 +1,25 @@
+﻿record_id,number,key,group,input,type,math,status,lean,reason,theorem_family_id,source_id,split
+P01,406197,O76141_conjecture,controlled,"For every natural number n, a(n) is at most 1",Nat,"∀ n : ℕ, a(n) ≤ 1",draft,"def claim (a : Nat → Nat) : Prop := ∀ n : Nat, (a n) ≤ 1",,md-406197,pilot,development
+P02,406197,O76141_conjecture,short,Is a(n) ≤ 1 for all n?,Nat,"∀ n : ℕ, a(n) ≤ 1",draft,"def claim (a : Nat → Nat) : Prop := ∀ n : Nat, (a n) ≤ 1",,md-406197,pilot,development
+P03,406072,O100800_conjecture,controlled,"For all natural n != 0, a(n) != 0",Nat,"∀ n : ℕ, n ≠ 0 → a(n) ≠ 0",draft,"def claim (a : Nat → Nat) : Prop := ∀ n : Nat, n ≠ 0 → (a n) ≠ 0",,md-406072,pilot,development
+P04,406072,O100800_conjecture,short,No term is zero.,Nat,,review,,Does the sequence start at n = 0 or n = 1? State the lower bound.,md-406072,pilot,development
+P05,406078,O104320_conjecture,controlled,"For each natural n > 15, a(n) is greater than 0",Nat,"∀ n : ℕ, 15 < n → a(n) > 0",draft,"def claim (a : Nat → Nat) : Prop := ∀ n : Nat, 15 < n → (a n) > 0",,md-406078,pilot,development
+P06,406078,O104320_conjecture,short,a(n) > 0 for n > 15.,Nat,"∀ n : ℕ, 15 < n → a(n) > 0",draft,"def claim (a : Nat → Nat) : Prop := ∀ n : Nat, 15 < n → (a n) > 0",,md-406078,pilot,development
+P07,406092,O109671_conjecture_prove,controlled,"For each positive natural m, there exists a positive natural n such that a(n) equals m",Nat,"∀ m : ℕ, 0 < m → ∃ n : ℕ, 0 < n ∧ a(n) = m",draft,"def claim (a : Nat → Nat) : Prop := ∀ m : Nat, 0 < m → ∃ n : Nat, 0 < n ∧ (a n) = m",,md-406092,pilot,development
+P08,406092,O109671_conjecture_prove,short,Does every positive integer occur?,Nat,,review,,Can the witness index be zero? Specify the index domain.,md-406092,pilot,development
+P09,406210,O92243_conjecture1_prove,controlled,There exists a natural n > 250000 such that a(n) > 0,Int,"∃ n : ℕ, 250000 < n ∧ a(n) > 0",draft,"def claim (a : Nat → Int) : Prop := ∃ n : Nat, 250000 < n ∧ (a n) > 0",,md-406210,pilot,development
+P10,406210,O92243_conjecture1_prove,short,Can a(n) be positive for some n above 250000?,Int,,review,,"Which variables are quantified, in which order and over which domains?",md-406210,pilot,development
+P11,406210,O92243_conjecture2_prove,controlled,"There is an integer B, for every natural n, B <= a(n)",Int,"∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",draft,"def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, B ≤ (a n)",,md-406210,pilot,development
+P12,406210,O92243_conjecture2_prove,short,Is a(n) bounded below?,Int,"∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",draft,"def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, B ≤ (a n)",,md-406210,pilot,development
+P13,406210,O92243_conjecture3_prove,controlled,"There exists an integer B, for each natural number n, a(n) <= B",Int,"∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",draft,"def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, (a n) ≤ B",,md-406210,pilot,development
+P14,406210,O92243_conjecture3_prove,short,Is a(n) bounded above?,Int,"∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",draft,"def claim (a : Nat → Int) : Prop := ∃ B : Int, ∀ n : Nat, (a n) ≤ B",,md-406210,pilot,development
+P15,406212,O96535_conjecture,controlled,"For every natural k, for any natural N, there exists a natural i such that i > N and a(i) = k",Nat,"∀ k : ℕ, ∀ N : ℕ, ∃ i : ℕ, i > N ∧ a(i) = k",draft,"def claim (a : Nat → Nat) : Prop := ∀ k : Nat, ∀ N : Nat, ∃ i : Nat, i > N ∧ (a i) = k",,md-406212,pilot,development
+P16,406212,O96535_conjecture,short,Every number occurs infinitely often.,Nat,,review,,Which values must recur? Give a threshold and a later index.,md-406212,pilot,development
+P17,406106,O113019_conjecture,controlled,"For all natural n, a(n) = n implies n = 1 or n = 32",Nat,"∀ n : ℕ, a(n) = n → n = 1 ∨ n = 32",draft,"def claim (a : Nat → Nat) : Prop := ∀ n : Nat, (a n) = n → n = 1 ∨ n = 32",,md-406106,pilot,development
+P18,406106,O113019_conjecture,short,Are 1 and 32 the only fixed points?,Nat,,review,,"Do you mean every fixed point belongs to the list, or also the converse?",md-406106,pilot,development
+P19,,,stress,"For every number x, x = x",Nat,,review,,Which domain applies? Specify natural number or integer.,stress-19,pilot,development
+P20,,,stress,"For all natural x, x > y",Nat,,review,,What binds y?,stress-20,pilot,development
+P21,,,stress,"For all natural x, there exists a natural x, x = x",Nat,,review,,Use fresh variable names. The name a is reserved for a sequence.,stress-21,pilot,development
+P22,,,stress,"For all natural n, there exists a distinct integer x, x > n",Nat,,review,,Is distinctness or uniqueness required? This constraint needs an extension.,stress-22,pilot,development
+P23,,,stress,"Some integer B works for all natural n, a(n) <= B",Nat,,review,,Is the witness fixed or may it depend on the other variable? Put binders first.,stress-23,pilot,development
+P24,,,stress,"For evry natural x, x = x",Nat,,review,,"Check the binder. Did you mean ""for every"" (∀)? IMO model suggests ∀. Confirm the intended scope?",stress-24,pilot,development

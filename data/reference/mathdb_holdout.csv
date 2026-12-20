@@ -1,0 +1,108 @@
+﻿target_id,mathdb_id,theorem_family_id,question_id,source_locator,statement_id,target_hash,reference_file_path,reference_commit,source_sha256,reference_lean,reference_type,source_id,split
+E82,390691,erdos:82,erdos:82,FormalConjectures/ErdosProblems/82.lean#erdos_82,838e4236-88b3-4c05-9761-8f5191338827,d84037aa93e15d27,problems/formal-conjectures/390691/E82.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,d84037aa93e15d271e6c95022de34f57565fd7987aeeb580b4661b0ef563a3b0,"abbrev Target : Prop :=
+    Tendsto (fun n => F n / Real.log n) atTop atTop",target_declaration,mathdb,external
+E859,391335,erdos:859,erdos:859,FormalConjectures/ErdosProblems/859.lean#erdos_859,2d0ce679-bfe5-47c5-a501-20d8637d8492,e43b70dfea14d512,problems/formal-conjectures/391335/E859.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,e43b70dfea14d512afa789062e7503e593d7ad519c39edd29b89c2df7531b42e,"abbrev Target : Prop :=
+    ∃ c₁ > 0, ∃ c₂ > (0 : ℝ), ∃ d : ℕ → ℝ, (∀ t > 0, (DivisorSumSet t).HasDensity (d t)) ∧
+      (fun (t : ℕ) ↦ d t) ~[atTop] (fun t ↦ c₁ / Real.log t ^ c₂)",target_declaration,mathdb,external
+E1014,315838,erdos:1014,erdos:1014,FormalConjectures/ErdosProblems/1014.lean#erdos_1014,8e9e2ed0-9bdd-438c-b86a-9b18f1922825,99a52ddbfe781211,problems/formal-conjectures/315838/E1014.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,99a52ddbfe781211ae1169b866a6b9d35f2c020b0f9e7d40fc63a46f7f66a179,"abbrev Target : Prop :=
+    ∀ k : ℕ, 3 ≤ k →
+        Tendsto (fun l : ℕ ↦ (R(k, l + 1) : ℝ) / (R(k, l) : ℝ)) atTop (𝓝 1)",target_declaration,mathdb,external
+E1064,391499,erdos:1064,erdos:1064,FormalConjectures/ErdosProblems/1064.lean#erdos_1064,eecb2f69-5f9e-449f-a673-2bbad8410e62,d0c9b3e07861615a,problems/formal-conjectures/391499/E1064.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,d0c9b3e07861615afbc681fa8c1a8be51ac52af5ad7976d21d45edface753cae,"abbrev Target : Prop :=
+    {n | φ n > φ (n - φ n)}.HasDensity 1",target_declaration,mathdb,external
+E248,390818,erdos:248,erdos:248,FormalConjectures/ErdosProblems/248.lean#erdos_248,abeeefe6-806d-48e0-b421-60115a200b32,2b115aeaa134e8ac,problems/formal-conjectures/390818/E248.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,2b115aeaa134e8ac1d5f606618bf9f16371865b3452904af0327921cdde6b9f7,"abbrev Target : Prop :=
+    (∃ C > (0 : ℝ), { n | ∀ k ≥ 1, ω (n + k) ≤ C * k }.Infinite)",target_declaration,mathdb,external
+E1030,391478,erdos:1030,erdos:1030,FormalConjectures/ErdosProblems/1030.lean#erdos_1030,ae6a2ad9-89f7-4efe-86ce-c82f98ca344d,03d130aea7bb2ec0,problems/formal-conjectures/391478/E1030.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,03d130aea7bb2ec0f4d82969e0ffff867a8a9a4cfd46e120ecb1bab4d0cfc9c0,"abbrev Target : Prop :=
+    ∃ c > (0 : ℝ), ∃ L : ℝ,
+      Tendsto (fun k : ℕ ↦
+        (SimpleGraph.classicalRamsey (k + 1) k : ℝ) /
+          (SimpleGraph.classicalRamsey k k : ℝ)) atTop (nhds L) ∧
+      L > 1 + c",target_declaration,mathdb,external
+E912,391378,erdos:912,erdos:912,FormalConjectures/ErdosProblems/912.lean#erdos_912,b31e1ae4-7018-4a63-82b0-31706ec0a2cb,03e0d8a7fa3dff71,problems/formal-conjectures/391378/E912.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,03e0d8a7fa3dff71670d8c6426dd9d3c5c75f4f397bbde5f66f0d3bafbc96d62,"abbrev Target : Prop :=
+    ∃ c > 0,
+        (fun n => (h n : ℝ)) ~[atTop] (fun n => c * (n / Real.log n) ^ (1 / 2 : ℝ))",target_declaration,mathdb,external
+E947,391412,erdos:947,erdos:947,FormalConjectures/ErdosProblems/947.lean#erdos_947,401ecae7-aaef-491d-9168-361611ae3eee,4cb37d483abca7b2,problems/formal-conjectures/391412/E947.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,4cb37d483abca7b28c03bcc44834544faccd24177531dde8a7d8b2e2b6dce004,"abbrev Target : Prop :=
+    ¬ ∃ c : StrictCoveringSystem ℤ, Pairwise (Disjoint on c.coset)",target_declaration,mathdb,external
+E572,391085,erdos:572,erdos:572,FormalConjectures/ErdosProblems/572.lean#erdos_572,c3923100-81c1-48a1-9a4f-c8d42e3a1fd5,91891e22c8c491cf,problems/formal-conjectures/391085/E572.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,91891e22c8c491cfb5b0ce6f18279706b17229bb63ceae92149c1ecc840e1594,"abbrev Target : Prop :=
+    ∀ (k : ℕ) (hk : 3 ≤ k),
+      ∃ c > (0 : ℝ), ∀ᶠ (n : ℕ) in atTop,
+        c * (n : ℝ) ^ (1 + 1 / (k : ℝ)) ≤
+          (SimpleGraph.extremalNumber n (SimpleGraph.cycleGraph (2 * k)) : ℝ)",target_declaration,mathdb,external
+E482,391007,erdos:482,erdos:482,FormalConjectures/ErdosProblems/482.lean#erdos_482,924df748-6aa1-43db-a559-158f2b289fc1,830a90bb06ca809b,problems/formal-conjectures/391007/E482.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,830a90bb06ca809b884794b4c3c21ec6290e21af6f3da81ed4e8d0316a7ba7a6,"abbrev Target : Prop :=
+    (∀ n : ℕ, 1 ≤ n →
+      (a (2 * n + 1) : ℤ) - 2 * a (2 * n - 1) = (Real.digits (√2 / 2) 2 (n - 1) : ℕ)) ∧
+      Real.ofDigits (Real.digits (√2 / 2) 2) = √2 / 2",target_declaration,mathdb,external
+E502,391023,erdos:502,erdos:502,FormalConjectures/ErdosProblems/502.lean#erdos_502,06faa1a3-bd1f-4445-8a10-e1c5ed676551,3b93d933dea74502,problems/formal-conjectures/391023/E502.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,3b93d933dea74502f11c4365e8f88d3d25c36d745db848dc6e0593814ae3a2ec,"abbrev Target : Prop :=
+    ∀ (n : ℕ) (A : Set (ℝ^n)) (hA : A.Finite)
+        (hA2 : {d : ℝ | ∃ x ∈ A, ∃ y ∈ A, x ≠ y ∧ dist x y = d}.ncard = 2),
+      A.ncard ≤ (n + 2).choose 2",target_declaration,mathdb,external
+E275,315579,erdos:275,erdos:275,FormalConjectures/ErdosProblems/275.lean#erdos_275,eb99561c-9238-4526-aab0-a0a7023be899,ea1a4b78bad2d52b,problems/formal-conjectures/315579/E275.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,ea1a4b78bad2d52bb5b572c2b34bd7ee5c745250cb5b0cd238e3a9936ee27f0d,"abbrev Target : Prop :=
+    ∀ (r : ℕ) (a : Fin r → ℤ) (n : Fin r → ℕ)
+        (H : ∃ k : ℤ, ∀ x ∈ Ico k (k + 2 ^ r), ∃ i, x ≡ a i [ZMOD n i]) (x : ℤ),
+      ∃ i, x ≡ a i [ZMOD n i]",target_declaration,mathdb,external
+E372,390914,erdos:372,erdos:372,FormalConjectures/ErdosProblems/372.lean#erdos_372,67687f60-50b3-44fb-a4af-94ad6c5de627,2987c7f5e20539a4,problems/formal-conjectures/390914/E372.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,2987c7f5e20539a4c50feeedddb6a8cdf79caded2940d5653843088e0faeab28,"abbrev Target : Prop :=
+    {n : ℕ | Nat.maxPrimeFac n > Nat.maxPrimeFac (n + 1) ∧
+      Nat.maxPrimeFac (n + 1) > Nat.maxPrimeFac (n + 2)}.Infinite",target_declaration,mathdb,external
+E1028,391476,erdos:1028,erdos:1028,FormalConjectures/ErdosProblems/1028.lean#erdos_1028,13744813-3b45-4a1c-8371-695468e51246,f6e67799e1a2f853,problems/formal-conjectures/391476/E1028.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,f6e67799e1a2f8531a2676f2efedd88f0be154344a14d84d03681d6c93ab7545,"abbrev Target : Prop :=
+    (fun n => (H n : ℝ)) =Θ[atTop]
+      fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ)",target_declaration,mathdb,external
+E1188,315649,erdos:1188,erdos:1188,FormalConjectures/ErdosProblems/1188.lean#erdos_1188,b1d569c6-39cf-4ed3-911c-70a11786ccab,2d54bf7562571566,problems/formal-conjectures/315649/E1188.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,2d54bf7562571566bc83fc683b9121eb14393e3199581405317d6b2005ed84aa,"abbrev Target : Prop :=
+    Tendsto (fun x : ℕ => Real.log (Real.log (coveringCount x : ℝ)) / Real.log (x : ℝ))
+      atTop (𝓝 1)",target_declaration,mathdb,external
+E694,315818,erdos:694,erdos:694,FormalConjectures/ErdosProblems/694.lean#erdos_694,3767adff-6880-4e84-bad6-63047da06565,898a70830faf7126,problems/formal-conjectures/315818/E694.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,898a70830faf7126125d4eea4b64c9ae494ef0e5e3138d9027bae7a6e460b670,"abbrev Target : Prop :=
+    ∀ᵉ (fmax : ℕ → ℕ) (fmin : ℕ → ℕ),
+          (∀ n, (∃ m, Nat.totient m = n) → IsGreatest (Nat.totient ⁻¹' {n}) (fmax n)) →
+          (∀ n, (∃ m, Nat.totient m = n) → IsLeast (Nat.totient ⁻¹' {n}) (fmin n)) →
+          ∃ o : ℕ → ℝ, Tendsto o atTop (𝓝 0) ∧
+            ∀ᶠ x : ℕ in atTop,
+              sSup { (fmax n : ℝ) / fmin n | (n : ℕ) (_ : n ≤ x) (_ : ∃ m, Nat.totient m = n) } =
+                (exp eulerMascheroniConstant + o x) * log (log (x : ℝ))",target_declaration,mathdb,external
+E31,31,erdos:31,erdos:31,FormalConjectures/ErdosProblems/31.lean#erdos_31,ee697612-8868-4bbf-afa9-301689e78869,0e53ea5943ad0fcf,problems/formal-conjectures/31/E31.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,0e53ea5943ad0fcf9041cecc61bb7fc3dbaa3fa569c78a3f6375bfb3a4e4e0d4,"abbrev Target : Prop :=
+    ∀ A : Set ℕ, A.Infinite →
+        ∃ B : Set ℕ, B.HasDensity 0 ∧ ∀ᶠ n in atTop, n ∈ A + B",target_declaration,mathdb,external
+E535,391052,erdos:535,erdos:535,FormalConjectures/ErdosProblems/535.lean#erdos_535,0b5aa71f-4bb0-4371-89d3-fe9f90615a07,a0748e7d17ed9020,problems/formal-conjectures/391052/E535.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,a0748e7d17ed90204b35568c54e624ada5afe4eb413e94227974664bcf555969,"abbrev Target : Prop :=
+    ∀ r ≥ 3, ∃ c > (0 : ℝ),
+        ∀ᶠ (N : ℕ) in atTop,
+          (f r N : ℝ) ≤ (N : ℝ) ^ (c / log (log (N : ℝ)))",target_declaration,mathdb,external
+E932,391398,erdos:932,erdos:932,FormalConjectures/ErdosProblems/932.lean#erdos_932,0ede34d7-1952-4a2c-8d23-495972ee1d05,91c1ad825839e24f,problems/formal-conjectures/391398/E932.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,91c1ad825839e24ff7a83f6831bb0db8e6bc9e74f500c90391dd34efa5643edd,"abbrev Target : Prop :=
+    { r : ℕ | 2 ≤ (Finset.Ioo (r.nth Nat.Prime) (r.succ.nth Nat.Prime) |>.filter
+      (fun m => m.maxPrimeFac < r.succ.nth Nat.Prime - r.nth Nat.Prime)).card }.Infinite",target_declaration,mathdb,external
+E1094,391524,erdos:1094,erdos:1094,FormalConjectures/ErdosProblems/1094.lean#erdos_1094,aefb156e-7e88-4009-9ed1-983bccbd971a,9db92dd67d2270b7,problems/formal-conjectures/391524/E1094.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,9db92dd67d2270b7d2d52b9d433a8827361733a43fe17de150f80e15c6637e91,"abbrev Target : Prop :=
+    {(n, k) : ℕ × ℕ | 0 < k ∧ 2 * k ≤ n ∧ (n.choose k).minFac > max (n / k) k}.Finite",target_declaration,mathdb,external
+E254,315638,erdos:254,erdos:254,FormalConjectures/ErdosProblems/254.lean#erdos_254,4bdfbf1e-e292-4ec6-aee1-7a10e7cc875e,7c52828790b3fe57,problems/formal-conjectures/315638/E254.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,7c52828790b3fe5791020d4d462f8a0bac63471de464ecff228135680f403167,"abbrev Target : Prop :=
+    ∀ (A : Set ℕ),
+      (Tendsto (fun x : ℕ ↦ (A ∩ Icc 1 (2 * x)).ncard - (A ∩ Icc 1 x).ncard) atTop atTop) ∧
+      (∀ θ : ℝ, 0 < θ → θ < 1 → ¬ Summable (fun n : A ↦ distToNearestInt (θ * (n : ℝ)))) →
+        ∀ᶠ m in atTop, IsSumOfDistinct A m",target_declaration,mathdb,external
+E484,391009,erdos:484,erdos:484,FormalConjectures/ErdosProblems/484.lean#erdos_484,9ef483cd-e2f8-4554-9351-aa032a7dcc04,7fb5b4bbc2546e03,problems/formal-conjectures/391009/E484.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,7fb5b4bbc2546e03cdeade0410952f4d5ca827dc27f457046447eddc541e0a16,"abbrev Target : Prop :=
+    ∃ c : ℝ, 0 < c ∧ ∀ k : ℕ, 0 < k → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → ∀ f : ℕ → Fin k,
+      c * N ≤ (((Finset.Icc 1 N).filter fun n =>
+        ∃ a ∈ Finset.Icc 1 N, ∃ b ∈ Finset.Icc 1 N,
+          a ≠ b ∧ f a = f b ∧ a + b = n).card : ℝ)",target_declaration,mathdb,external
+E974,391432,erdos:974,erdos:974,FormalConjectures/ErdosProblems/974.lean#erdos_974,e4f3021a-b866-422d-962f-5828ea804ff5,4d0c4cf629f99eb0,problems/formal-conjectures/391432/E974.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,4d0c4cf629f99eb04ab2487f5a807ab199e864e5decb5d57a81786c77dde90d1,"abbrev Target : Prop :=
+    ∀ {n : ℕ} [NeZero n] (z : Fin n → ℂ) (hz : z 0 = 1)
+        (hs : Set.Infinite {k : ℕ | ∀ j < n - 1, ∑ i, z i ^ (k + j) = 0}),
+      IsTuranConfiguration z",target_declaration,mathdb,external
+E459,390988,erdos:459,erdos:459,FormalConjectures/ErdosProblems/459.lean#erdos_459,c0c2f972-722d-479f-a08b-87eaf2fc668c,cb9e0054d6d149ca,problems/formal-conjectures/390988/E459.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,cb9e0054d6d149caf833c4c8a0c98fb8d149c70df0870a32df3a80f39beecb39,"abbrev Target : Prop :=
+    ∀ {u : ℕ} (hu : 2 ≤ u),
+      u + 2 ≤ f u ∧ f u ≤ u ^ 2",target_declaration,mathdb,external
+E101,390708,erdos:101,erdos:101,FormalConjectures/ErdosProblems/101.lean#erdos_101,348b15a8-02a9-4eae-8cf8-dfd15c456640,8fd0b2a1732ac3a1,problems/formal-conjectures/390708/E101.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,8fd0b2a1732ac3a193d5d7225ede680064f3407ee85dfb686f45bff592c4aa53,"abbrev Target : Prop :=
+    (fun n => (numLinesWithFourPointMax n : ℝ)) =o[atTop] (fun n => (n : ℝ)^2)",target_declaration,mathdb,external
+E1121,391545,erdos:1121,erdos:1121,FormalConjectures/ErdosProblems/1121.lean#erdos_1121,70623bc5-b41d-4d60-bc4a-04592f9f22a6,c8d3d728cbcd1f4d,problems/formal-conjectures/391545/E1121.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,c8d3d728cbcd1f4d7db3401dc18cc1e9303be23a04af1daa3ce865c4dd213471,"abbrev Target : Prop :=
+    ∀ {n : ℕ} (c : Fin n → ℝ²) (r : Fin n → ℝ) (hr : ∀ i, 0 < r i)
+        (hsep : ∀ (v : ℝ²) (t : ℝ), v ≠ 0 →
+          (∀ i, ∀ p ∈ Metric.closedBall (c i) (r i), inner ℝ v p ≠ t) →
+          (∀ i, inner ℝ v (c i) < t) ∨ (∀ i, t < inner ℝ v (c i))),
+      ∃ z : ℝ², (⋃ i, Metric.closedBall (c i) (r i)) ⊆ Metric.closedBall z (∑ i, r i)",target_declaration,mathdb,external
+E236,390808,erdos:236,erdos:236,FormalConjectures/ErdosProblems/236.lean#erdos_236,0a5c2d33-cf3c-451a-a3e3-ed5e8ed9acc5,ef3e3efdf6f644fd,problems/formal-conjectures/390808/E236.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,ef3e3efdf6f644fd2e4ff250ff7076512ba861de8f38a8f9b7f06e1bba658984,"abbrev Target : Prop :=
+    (fun n => (f n : ℝ)) =o[atTop] (fun n => Real.log (n : ℝ))",target_declaration,mathdb,external
+E57,390667,erdos:57,erdos:57,FormalConjectures/ErdosProblems/57.lean#erdos_57,32f10e59-6ba1-4aa4-ae01-bff66ddc1755,ceafade7a6b3c6e4,problems/formal-conjectures/390667/E57.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,ceafade7a6b3c6e4109a1b31ad9fa77a5a22efd72c2e1c1bafd608c018ec0912,"abbrev Target : Prop :=
+    ∀ {V : Type*} (G : SimpleGraph V), G.chromaticNumber = ⊤ →
+      ¬ Summable (fun (a : G.oddCycleLengths) ↦ 1 / (a : ℝ))",target_declaration,mathdb,external
+E617,391124,erdos:617,erdos:617,FormalConjectures/ErdosProblems/617.lean#erdos_617,03105bdb-28e2-41d8-8b56-55cb85ff3fc3,283ad84d3f6c306c,problems/formal-conjectures/391124/E617.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,283ad84d3f6c306cd21a9a4ef00eef3405a6a15b26bfb7b84567ab3506574c59,"abbrev Target : Prop :=
+    ∀ (r : ℕ) (hr : r ≥ 3) {V : Type} [Fintype V] [DecidableEq V]
+        (hV : Fintype.card V = r^2 + 1) (coloring : Sym2 V → Fin r),
+      ∃ (S : Finset V) (k : Fin r),
+        S.card = r + 1 ∧
+        ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k",target_declaration,mathdb,external
+E371,390913,erdos:371,erdos:371,FormalConjectures/ErdosProblems/371.lean#erdos_371,32d1fb18-5a4b-4498-86ca-28aa477f28ff,5ed7c663b2a9689c,problems/formal-conjectures/390913/E371.lean,924bd70ab97fcf6f1eda41dac7ee1be7e0bc8bda,5ed7c663b2a9689c993ae22d6a40c582b2d597fce0f06f5cb358ca49f8a4cae3,"abbrev Target : Prop :=
+    { n | Nat.maxPrimeFac (n + 1) > Nat.maxPrimeFac n }.HasDensity (1/2)",target_declaration,mathdb,external

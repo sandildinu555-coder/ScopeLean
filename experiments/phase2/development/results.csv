@@ -1,0 +1,49 @@
+﻿record_id,group,engine,text,status,math,task,category,reason,question,match,quantifiers,domains,median_ns
+P01,controlled,current,"For every natural number n, a(n) is at most 1",translated,"∀ n ∈ ℕ, (a(n) ≤ 1)",proposition,,,,match,True,True,160000
+P01,controlled,legacy,"For every natural number n, a(n) is at most 1",translated,"∀ n : ℕ, a(n) ≤ 1",,,,,match,True,True,126300
+P02,short,legacy,Is a(n) ≤ 1 for all n?,translated,"∀ n : ℕ, a(n) ≤ 1",,,,,match,True,True,125200
+P02,short,current,Is a(n) ≤ 1 for all n?,translated,"∀ n ∈ ℕ, (a(n) ≤ 1)",decision,,,,match,True,True,117300
+P03,controlled,current,"For all natural n != 0, a(n) != 0",translated,"∀ n ∈ ℕ, ((n ≠ 0) → (a(n) ≠ 0))",proposition,,,,match,True,True,211700
+P03,controlled,legacy,"For all natural n != 0, a(n) != 0",translated,"∀ n : ℕ, n ≠ 0 → a(n) ≠ 0",,,,,match,True,True,110500
+P04,short,legacy,No term is zero.,review,,,legacy_review,Does the sequence start at n = 0 or n = 1? State the lower bound.,Does the sequence start at n = 0 or n = 1? State the lower bound.,deferred,,,9900
+P04,short,current,No term is zero.,clarify,,proposition,missing_context,Sequence start missing.,Does the sequence begin at n = 0 or n = 1?,deferred,,,22300
+P05,controlled,current,"For each natural n > 15, a(n) is greater than 0",translated,"∀ n ∈ ℕ, ((n > 15) → (a(n) > 0))",proposition,,,,match,True,True,211100
+P05,controlled,legacy,"For each natural n > 15, a(n) is greater than 0",translated,"∀ n : ℕ, 15 < n → a(n) > 0",,,,,match,True,True,113900
+P06,short,legacy,a(n) > 0 for n > 15.,translated,"∀ n : ℕ, 15 < n → a(n) > 0",,,,,match,True,True,108200
+P06,short,current,a(n) > 0 for n > 15.,translated,"∀ n ∈ ℕ, ((n > 15) → (a(n) > 0))",proposition,,,,match,True,True,155400
+P07,controlled,current,"For each positive natural m, there exists a positive natural n such that a(n) equals m",translated,"∀ m ∈ ℕ, ((m > 0) → ∃ n ∈ ℕ, ((n > 0) ∧ (a(n) = m)))",proposition,,,,match,True,True,213200
+P07,controlled,legacy,"For each positive natural m, there exists a positive natural n such that a(n) equals m",translated,"∀ m : ℕ, 0 < m → ∃ n : ℕ, 0 < n ∧ a(n) = m",,,,,match,True,True,178200
+P08,short,legacy,Does every positive integer occur?,review,,,legacy_review,Can the witness index be zero? Specify the index domain.,Can the witness index be zero? Specify the index domain.,deferred,,,13000
+P08,short,current,Does every positive integer occur?,clarify,,decision,missing_context,Sequence start missing.,Does the sequence begin at n = 0 or n = 1?,deferred,,,26600
+P09,controlled,current,There exists a natural n > 250000 such that a(n) > 0,translated,"∃ n ∈ ℕ, ((n > 250000) ∧ (a(n) > 0))",proposition,,,,match,True,True,205400
+P09,controlled,legacy,There exists a natural n > 250000 such that a(n) > 0,translated,"∃ n : ℕ, 250000 < n ∧ a(n) > 0",,,,,match,True,True,118200
+P10,short,legacy,Can a(n) be positive for some n above 250000?,review,,,legacy_review,"Which variables are quantified, in which order and over which domains?","Which variables are quantified, in which order and over which domains?",deferred,,,71200
+P10,short,current,Can a(n) be positive for some n above 250000?,translated,"∃ n ∈ ℕ, ((n > 250000) ∧ (a(n) > 0))",decision,,,,match,True,True,107000
+P11,controlled,current,"There is an integer B, for every natural n, B <= a(n)",translated,"∃ B ∈ ℤ, ∀ n ∈ ℕ, (B ≤ a(n))",proposition,,,,match,True,True,434900
+P11,controlled,legacy,"There is an integer B, for every natural n, B <= a(n)",translated,"∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",,,,,match,True,True,220800
+P12,short,legacy,Is a(n) bounded below?,translated,"∃ B : ℤ, ∀ n : ℕ, B ≤ a(n)",,,,,match,True,True,160800
+P12,short,current,Is a(n) bounded below?,translated,"∃ B ∈ ℤ, ∀ n ∈ ℕ, (B ≤ a(n))",decision,,,,match,True,True,51600
+P13,controlled,current,"There exists an integer B, for each natural number n, a(n) <= B",translated,"∃ B ∈ ℤ, ∀ n ∈ ℕ, (a(n) ≤ B)",proposition,,,,match,True,True,166200
+P13,controlled,legacy,"There exists an integer B, for each natural number n, a(n) <= B",translated,"∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",,,,,match,True,True,177500
+P14,short,legacy,Is a(n) bounded above?,translated,"∃ B : ℤ, ∀ n : ℕ, a(n) ≤ B",,,,,match,True,True,161000
+P14,short,current,Is a(n) bounded above?,translated,"∃ B ∈ ℤ, ∀ n ∈ ℕ, (a(n) ≤ B)",decision,,,,match,True,True,52700
+P15,controlled,current,"For every natural k, for any natural N, there exists a natural i such that i > N and a(i) = k",translated,"∀ k ∈ ℕ, ∀ N ∈ ℕ, ∃ i ∈ ℕ, ((i > N) ∧ (a(i) = k))",proposition,,,,match,True,True,272600
+P15,controlled,legacy,"For every natural k, for any natural N, there exists a natural i such that i > N and a(i) = k",translated,"∀ k : ℕ, ∀ N : ℕ, ∃ i : ℕ, i > N ∧ a(i) = k",,,,,match,True,True,487700
+P16,short,legacy,Every number occurs infinitely often.,review,,,legacy_review,Which values must recur? Give a threshold and a later index.,Which values must recur? Give a threshold and a later index.,deferred,,,31500
+P16,short,current,Every number occurs infinitely often.,clarify,,proposition,missing_context,The range of values is unspecified.,Which values must recur at arbitrarily large indices?,deferred,,,54100
+P17,controlled,current,"For all natural n, a(n) = n implies n = 1 or n = 32",translated,"∀ n ∈ ℕ, ((a(n) = n) → ((n = 1) ∨ (n = 32)))",proposition,,,,match,True,True,568600
+P17,controlled,legacy,"For all natural n, a(n) = n implies n = 1 or n = 32",translated,"∀ n : ℕ, a(n) = n → n = 1 ∨ n = 32",,,,,match,True,True,148200
+P18,short,legacy,Are 1 and 32 the only fixed points?,review,,,legacy_review,"Do you mean every fixed point belongs to the list, or also the converse?","Do you mean every fixed point belongs to the list, or also the converse?",deferred,,,14900
+P18,short,current,Are 1 and 32 the only fixed points?,clarify,,decision,ambiguity,‘Only’ can express necessity or an exact list.,Must every listed value also be a fixed point?,deferred,,,23300
+P19,stress,current,"For every number x, x = x",clarify,,proposition,missing_context,Unspecified number domain.,"Should the variable range over naturals, integers, rationals or reals?",unscored,,,40800
+P19,stress,legacy,"For every number x, x = x",review,,,legacy_review,Which domain applies? Specify natural number or integer.,Which domain applies? Specify natural number or integer.,unscored,,,11100
+P20,stress,legacy,"For all natural x, x > y",review,,,legacy_review,What binds y?,What binds y?,unscored,,,133900
+P20,stress,current,"For all natural x, x > y",clarify,,proposition,missing_context,y is unbound.,"What binds y, and over which domain?",unscored,,,219100
+P21,stress,current,"For all natural x, there exists a natural x, x = x",clarify,,proposition,binding_conflict,Repeated binder x.,Which fresh name should distinguish the second x?,unscored,,,163200
+P21,stress,legacy,"For all natural x, there exists a natural x, x = x",review,,,legacy_review,Use fresh variable names. The name a is reserved for a sequence.,,unscored,,,179300
+P22,stress,legacy,"For all natural n, there exists a distinct integer x, x > n",review,,,legacy_review,Is distinctness or uniqueness required? This constraint needs an extension.,Is distinctness or uniqueness required? This constraint needs an extension.,unscored,,,34000
+P22,stress,current,"For all natural n, there exists a distinct integer x, x > n",unsupported,,proposition,unsupported_syntax,Explicit distinctness constraints are outside the current binder grammar.,,unscored,,,61600
+P23,stress,current,"Some integer B works for all natural n, a(n) <= B",unsupported,,proposition,unsupported_syntax,Unsupported trailing quantifier. State the binders in order before the condition.,,unscored,,,81100
+P23,stress,legacy,"Some integer B works for all natural n, a(n) <= B",review,,,legacy_review,Is the witness fixed or may it depend on the other variable? Put binders first.,Is the witness fixed or may it depend on the other variable? Put binders first.,unscored,,,11400
+P24,stress,legacy,"For evry natural x, x = x",review,,,legacy_review,"Check the binder. Did you mean ""for every"" (∀)? IMO model suggests ∀. Confirm the intended scope?","Check the binder. Did you mean ""for every"" (∀)? IMO model suggests ∀. Confirm the intended scope?",unscored,,,541200
+P24,stress,current,"For evry natural x, x = x",clarify,,proposition,uncertain_wording,Unrecognized quantifier spelling.,Did you mean ‘for every’? Please confirm the binder.,unscored,,,263100

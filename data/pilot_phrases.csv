@@ -1,0 +1,17 @@
+﻿english_phrase,mathematical_symbol,count,source_id,count_source_id
+for all,∀,5,pilot,archive
+for any,∀,3,pilot,archive
+for each,∀,5,pilot,archive
+for every,∀,2,pilot,archive
+there are,∃,5,pilot,archive
+there exist,∃,1,pilot,archive
+there exists,∃,5,pilot,archive
+every,∀,,pilot,
+each,∀,,pilot,
+any,∀,,pilot,
+given any,∀,,pilot,
+for arbitrary,∀,,pilot,
+some,∃,,pilot,
+there is,∃,,pilot,
+there is some,∃,,pilot,
+for some,∃,,pilot,
